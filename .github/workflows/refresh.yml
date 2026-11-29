@@ -233,6 +233,9 @@ jobs:
         with:
           path: _site
 
+      - name: Wait for artifact to propagate
+        run: sleep 10
+
       - id: deploy
         uses: actions/deploy-pages@v4
 
