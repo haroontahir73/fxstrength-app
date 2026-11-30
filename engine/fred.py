@@ -110,7 +110,17 @@ def build():
                            "chg_20": _move(rows, 20), "chg_250": _move(rows, 250),
                            "n": len(rows)}
         except Exception as e:                                   # noqa: BLE001
-            failed.append(f"{sid} ({type(e).__name__})")
+            detail = type(e).__name__
+            code = getattr(e, "code", None)
+            if code is not None:
+                detail += f" {code}"
+                try:                                             # FRED explains 4xx in JSON
+                    msg = json.loads(e.read().decode("utf-8", "replace")).get("error_message")
+                    if msg:
+                        detail += f": {msg[:120]}"
+                except Exception:                                # noqa: BLE001
+                    pass
+            failed.append(f"{sid} ({detail})")
     if failed:
         print(f"  dropped: {', '.join(failed)}")
 
