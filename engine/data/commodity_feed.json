@@ -1,5 +1,61 @@
 [
  {
+  "when": "30 Nov 13:32 UTC",
+  "iso": "2026-11-30T13:32:52.849368+00:00",
+  "cat": "rates_up",
+  "title": "GOLD STRONG SHORT | FED - leaning toward higher rates",
+  "body": "\ud83d\udcb5 FED \u2014 leaning toward higher rates\n\nDollar Index Rises 0.3% as Investors Price Possible December Fed Hike - www.tokenpost.com  (www.tokenpost.com)\n\nWHY: Higher US rates make cash and bonds pay more. Gold pays you nothing to hold it, so it becomes less attractive and money leaves it.\n\nGOLD   \u2193\u2193\u2193  STRONG \u2014 go hunt shorts - rates up = gold's worst enemy\n        [NOT TESTED - no history to judge this on]\nSILVER \u2193    mild short bias - same hit as gold, only bigger (eased by self-check)\n        [NOT TESTED - no history to judge this on]\nOIL    \u2193    mild short bias - only indirectly, via slower growth\n        [NOT TESTED - no history to judge this on]\n\nNOW  Gold 3,670 (+0.8%)   Silver 43.84 (+1.5%)   WTI 84.19 (+1.3%)   DXY 104.34 (+0.3%)   US10Y 4.94 (+1.8%)\n\nFLIP: a weak US jobs or inflation number takes this straight back off",
+  "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFA0RjNrcGJqR2t5OWsyalhnM1hvdXpDalpyS2pTWGt3bG9OUjhZaWpUME5SSE5CQ0NYZXE3OEZybEZkOFVOWWxDVXRLS29ROXQ1WWRuTW93M3BhQQ?oc=5",
+  "talk": false,
+  "pushed": true,
+  "queued_for_retry": false,
+  "push_error": "",
+  "px": {
+   "Gold": 3670.0,
+   "Silver": 43.835,
+   "WTI": 84.19
+  },
+  "parts": {
+   "emoji": "\ud83d\udcb5",
+   "label": "FED \u2014 leaning toward higher rates",
+   "headline": "Dollar Index Rises 0.3% as Investors Price Possible December Fed Hike - www.tokenpost.com",
+   "src": "www.tokenpost.com",
+   "why": "Higher US rates make cash and bonds pay more. Gold pays you nothing to hold it, so it becomes less attractive and money leaves it.",
+   "leans": [
+    {
+     "label": "GOLD",
+     "arrow": "\u2193\u2193\u2193",
+     "dir": "down",
+     "strength": 3,
+     "call": "STRONG \u2014 go hunt shorts",
+     "reason": "rates up = gold's worst enemy",
+     "record": "NOT TESTED - no history to judge this on"
+    },
+    {
+     "label": "SILVER",
+     "arrow": "\u2193",
+     "dir": "down",
+     "strength": 1,
+     "call": "mild short bias",
+     "reason": "same hit as gold, only bigger (eased by self-check)",
+     "record": "NOT TESTED - no history to judge this on"
+    },
+    {
+     "label": "OIL",
+     "arrow": "\u2193",
+     "dir": "down",
+     "strength": 1,
+     "call": "mild short bias",
+     "reason": "only indirectly, via slower growth",
+     "record": "NOT TESTED - no history to judge this on"
+    }
+   ],
+   "snap": "NOW  Gold 3,670 (+0.8%)   Silver 43.84 (+1.5%)   WTI 84.19 (+1.3%)   DXY 104.34 (+0.3%)   US10Y 4.94 (+1.8%)",
+   "reality": "",
+   "flip": "a weak US jobs or inflation number takes this straight back off"
+  }
+ },
+ {
   "when": "30 Nov 10:37 UTC",
   "iso": "2026-11-30T10:37:02.303540+00:00",
   "cat": "rates_up",
@@ -3301,62 +3357,6 @@
    "snap": "NOW  Gold 3,593 (+1.6%)   Silver 41.59 (+3.8%)   WTI 83.80 (+0.1%)   DXY 103.73 (+0.1%)   US10Y 4.85 (-1.1%)",
    "reality": "",
    "flip": "if the disruption turns out to be small or short, it fades within days"
-  }
- },
- {
-  "when": "26 Nov 07:10 UTC",
-  "iso": "2026-11-26T07:10:56.824265+00:00",
-  "cat": "rates_up",
-  "title": "GOLD STRONG SHORT | FED - leaning toward higher rates",
-  "body": "\ud83d\udcb5 FED \u2014 leaning toward higher rates\n\nGold falls further as strong US inflation boosts expectations of Fed rate hike - FlipItMoney  (FlipItMoney)\n\nWHY: Higher US rates make cash and bonds pay more. Gold pays you nothing to hold it, so it becomes less attractive and money leaves it.\n\nGOLD   \u2193\u2193\u2193  STRONG \u2014 go hunt shorts - rates up = gold's worst enemy\n        [NOT TESTED - no history to judge this on]\nSILVER \u2193    mild short bias - same hit as gold, only bigger (eased by self-check)\n        [NOT TESTED - no history to judge this on]\nOIL    \u2193    mild short bias - only indirectly, via slower growth\n        [NOT TESTED - no history to judge this on]\n\nNOW  Gold 3,597 (+1.7%)   Silver 41.67 (+4.0%)   WTI 84.09 (+0.5%)   DXY 103.79 (+0.1%)   US10Y 4.85 (-1.1%)\n\nFLIP: a weak US jobs or inflation number takes this straight back off",
-  "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxORDV6N1g0NlVOOUF0Mlo3QUVJRTlMNFFzY0tKZTFpZkYtQUNGbXhJSGt5NlJfQW5nM3ZpMmlIbGtzNS1ZMUVsRmMteU9McXNxcEUyMEZDZV9weGR5S0hJbFliX2VJTXl3YzBhUnBFSFFDY2ZCLVlERkNsb1RuQS1rSkpIdG81S1dud19kWHFjdVBsVHNEYzRURC1uTW94OFhEc0VTZGxyNzc?oc=5",
-  "talk": false,
-  "pushed": true,
-  "queued_for_retry": false,
-  "push_error": "",
-  "px": {
-   "Gold": 3597.3,
-   "Silver": 41.67,
-   "WTI": 84.09
-  },
-  "parts": {
-   "emoji": "\ud83d\udcb5",
-   "label": "FED \u2014 leaning toward higher rates",
-   "headline": "Gold falls further as strong US inflation boosts expectations of Fed rate hike - FlipItMoney",
-   "src": "FlipItMoney",
-   "why": "Higher US rates make cash and bonds pay more. Gold pays you nothing to hold it, so it becomes less attractive and money leaves it.",
-   "leans": [
-    {
-     "label": "GOLD",
-     "arrow": "\u2193\u2193\u2193",
-     "dir": "down",
-     "strength": 3,
-     "call": "STRONG \u2014 go hunt shorts",
-     "reason": "rates up = gold's worst enemy",
-     "record": "NOT TESTED - no history to judge this on"
-    },
-    {
-     "label": "SILVER",
-     "arrow": "\u2193",
-     "dir": "down",
-     "strength": 1,
-     "call": "mild short bias",
-     "reason": "same hit as gold, only bigger (eased by self-check)",
-     "record": "NOT TESTED - no history to judge this on"
-    },
-    {
-     "label": "OIL",
-     "arrow": "\u2193",
-     "dir": "down",
-     "strength": 1,
-     "call": "mild short bias",
-     "reason": "only indirectly, via slower growth",
-     "record": "NOT TESTED - no history to judge this on"
-    }
-   ],
-   "snap": "NOW  Gold 3,597 (+1.7%)   Silver 41.67 (+4.0%)   WTI 84.09 (+0.5%)   DXY 103.79 (+0.1%)   US10Y 4.85 (-1.1%)",
-   "reality": "",
-   "flip": "a weak US jobs or inflation number takes this straight back off"
   }
  }
 ]
