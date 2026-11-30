@@ -1,5 +1,61 @@
 [
  {
+  "when": "30 Nov 01:22 UTC",
+  "iso": "2026-11-30T01:22:58.600165+00:00",
+  "cat": "oil_supply_loose",
+  "title": "OIL STRONG SHORT | OIL - more barrels coming",
+  "body": "\ud83d\udee2 OIL \u2014 more barrels coming\n\nOil prices set for nearly 20% monthly slump as supply glut overshadows Middle East risks - The Vibes  (The Vibes)\n\nWHY: More supply than the market expected. Too much oil chasing the same buyers means a lower price.\n\nGOLD   \u2192    no clean read - no direct link\nSILVER \u2192    no clean read - no direct link\nOIL    \u2193\u2193\u2193  STRONG \u2014 go hunt shorts - extra barrels push the price down\n        [NOT TESTED - no history to judge this on]\n\nNOW  Gold 3,703 (+1.7%)   Silver 44.48 (+3.1%)   WTI 82.90 (-0.2%)   DXY 104.19 (+0.2%)   US10Y 4.94 (+1.8%)\n\nFLIP: OPEC often says more than it actually pumps \u2014 watch the real exports",
+  "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPZ1BNMUFxaUxmVHBPdDJpZWk0eGtIRklNMmEyTkRkRUlEWFdyQU1WdmxYRG9ZUGV5RWYzNWRxVk5JeW1UZEh6eG1yTVJYSzVLcV9UdXEtM0RxaFVfMlphV09nbE50ZXVXWUlsRnN2VDVKb2NhSzF6N1J4YmltWHNyRGpLSkhubVE1d3VlbnFOVUFaQnl5VlUwcWNQWlhBTlZoZTg4RV9raXFNNjBKODR2NjVzbEZNLVZYcjhXajZ1cmFnRERLS1loMHZkbTFUbjZfOUY0?oc=5",
+  "talk": false,
+  "pushed": true,
+  "queued_for_retry": false,
+  "push_error": "",
+  "px": {
+   "Gold": 3702.9,
+   "Silver": 44.485,
+   "WTI": 82.9
+  },
+  "parts": {
+   "emoji": "\ud83d\udee2",
+   "label": "OIL \u2014 more barrels coming",
+   "headline": "Oil prices set for nearly 20% monthly slump as supply glut overshadows Middle East risks - The Vibes",
+   "src": "The Vibes",
+   "why": "More supply than the market expected. Too much oil chasing the same buyers means a lower price.",
+   "leans": [
+    {
+     "label": "GOLD",
+     "arrow": "\u2192",
+     "dir": "flat",
+     "strength": 0,
+     "call": "no clean read",
+     "reason": "no direct link",
+     "record": ""
+    },
+    {
+     "label": "SILVER",
+     "arrow": "\u2192",
+     "dir": "flat",
+     "strength": 0,
+     "call": "no clean read",
+     "reason": "no direct link",
+     "record": ""
+    },
+    {
+     "label": "OIL",
+     "arrow": "\u2193\u2193\u2193",
+     "dir": "down",
+     "strength": 3,
+     "call": "STRONG \u2014 go hunt shorts",
+     "reason": "extra barrels push the price down",
+     "record": "NOT TESTED - no history to judge this on"
+    }
+   ],
+   "snap": "NOW  Gold 3,703 (+1.7%)   Silver 44.48 (+3.1%)   WTI 82.90 (-0.2%)   DXY 104.19 (+0.2%)   US10Y 4.94 (+1.8%)",
+   "reality": "",
+   "flip": "OPEC often says more than it actually pumps \u2014 watch the real exports"
+  }
+ },
+ {
   "when": "29 Nov 23:13 UTC",
   "iso": "2026-11-29T23:13:39.249556+00:00",
   "cat": "oil_supply_tight",
@@ -3301,62 +3357,6 @@
    "snap": "NOW  Gold 3,605 (+1.2%)   Silver 41.42 (+1.6%)   WTI 84.14 (+2.5%)   DXY 103.70 (-0.1%)   US10Y 4.85 (-1.1%)",
    "reality": "",
    "flip": "OPEC often says more than it actually pumps \u2014 watch the real exports"
-  }
- },
- {
-  "when": "25 Nov 21:04 UTC",
-  "iso": "2026-11-25T21:04:58.298854+00:00",
-  "cat": "inflation_hot",
-  "title": "GOLD+SILVER SHORT | INFLATION - running hot",
-  "body": "\ud83c\udf21 INFLATION \u2014 running hot\n\n10-year Treasury yield slides despite sticky inflation data as investors buy bonds for protection\n\nWHY: You would think high inflation is good for gold. It is not, at first. High inflation makes the Fed keep rates high, and high rates hurt gold more than the inflation helps it.\n\nGOLD   \u2193\u2193   look for shorts - the rates reaction beats the hedge story\n        [some evidence - right 50% of 485 past cases]\nSILVER \u2193\u2193   look for shorts - same, amplified\n        [some evidence - right 52% of 485 past cases]\nOIL    \u2192    no clean read - usually a cause, not a victim\n\nNOW  Gold 3,602 (+1.1%)   Silver 41.35 (+1.4%)   WTI 84.01 (+2.4%)   DXY 103.69 (-0.1%)   US10Y 4.85 (-1.1%)\n\nFLIP: if inflation is coming from oil AND growth is dying, gold turns up instead",
-  "link": "https://www.cnbc.com/2026/11/25/treasury-yields-bonds-inflation.html",
-  "talk": false,
-  "pushed": true,
-  "queued_for_retry": false,
-  "push_error": "",
-  "px": {
-   "Gold": 3602.3,
-   "Silver": 41.35,
-   "WTI": 84.01
-  },
-  "parts": {
-   "emoji": "\ud83c\udf21",
-   "label": "INFLATION \u2014 running hot",
-   "headline": "10-year Treasury yield slides despite sticky inflation data as investors buy bonds for protection",
-   "src": "",
-   "why": "You would think high inflation is good for gold. It is not, at first. High inflation makes the Fed keep rates high, and high rates hurt gold more than the inflation helps it.",
-   "leans": [
-    {
-     "label": "GOLD",
-     "arrow": "\u2193\u2193",
-     "dir": "down",
-     "strength": 2,
-     "call": "look for shorts",
-     "reason": "the rates reaction beats the hedge story",
-     "record": "some evidence - right 50% of 485 past cases"
-    },
-    {
-     "label": "SILVER",
-     "arrow": "\u2193\u2193",
-     "dir": "down",
-     "strength": 2,
-     "call": "look for shorts",
-     "reason": "same, amplified",
-     "record": "some evidence - right 52% of 485 past cases"
-    },
-    {
-     "label": "OIL",
-     "arrow": "\u2192",
-     "dir": "flat",
-     "strength": 0,
-     "call": "no clean read",
-     "reason": "usually a cause, not a victim",
-     "record": ""
-    }
-   ],
-   "snap": "NOW  Gold 3,602 (+1.1%)   Silver 41.35 (+1.4%)   WTI 84.01 (+2.4%)   DXY 103.69 (-0.1%)   US10Y 4.85 (-1.1%)",
-   "reality": "",
-   "flip": "if inflation is coming from oil AND growth is dying, gold turns up instead"
   }
  }
 ]
