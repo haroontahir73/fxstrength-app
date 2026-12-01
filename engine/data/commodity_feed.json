@@ -1,5 +1,61 @@
 [
  {
+  "when": "01 Dec 02:37 UTC",
+  "iso": "2026-12-01T02:37:05.070133+00:00",
+  "cat": "oil_supply_tight",
+  "title": "OIL STRONG LONG | OIL - supply getting tighter",
+  "body": "\ud83d\udee2 OIL \u2014 supply getting tighter\n\nOil edges higher as Strait of Hormuz attacks fuel supply disruption fears - Business Standard  (Business Standard)\n\nWHY: Fewer barrels reaching the market than people expected. Buyers chase what is left, so the price goes up.\n\nGOLD   \u2192    no clean read - the inflation-hedge step does not hold up in the data\nSILVER \u2192    no clean read - measured against the call\nOIL    \u2191\u2191\u2191  STRONG \u2014 go hunt longs - the direct hit\n        [CONFIDENT - right 63% of 54 past cases]\n\nNOW  Gold 3,630 (-1.0%)   Silver 43.21 (+0.7%)   WTI 82.89 (+0.6%)   DXY 104.38 (-0.0%)   US10Y 4.92 (-0.3%)\n\nFLIP: if the disruption turns out to be small or short, it fades within days",
+  "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPbVFoQ0NsNnhXSVlHU0NPVXRDdlZLcXNSOTloYV92ODhEUXlFRnRhQXlCV0pXYV9WOFhqWGY0VzNXWGpab1BkTTgyX3QxS3hybVZDbTZMZXRvQ0ZBR3dBZ3kyWENaUWhQUzl1bFFwQ21TRFM1N0c2NUJCZW13ZXNtRUFrRnk1YWtJYVZtQWFIUjE4S1BsbFo2TmR2bUlCZDV5TTZhR29BTTFIRzdvNHJjYkM2Yi1ULVo0dlRWcEE0ZDkzZmhSaGhSRnBuZE9ZbzFjaEpncNIB2gFBVV95cUxQRHlKeDlTajNWU3FtTHk4S3c4VnZwaTRRZHlDYzNBS0JqdHNkOXBkUHAyNlVqSDZRYTVOLXozanRLclg3cjVjajJHOGtjTzZyWndlZGNXOXdzMHdnSnNJN1drX2U3cDRvMXBfek1fOEFMWG8yUDhKR0dZdUd4ZjMzd1N0NllnWFB1eElYS2pqZ3RaMDdLQ3FCWmVEbXVzN1h4V2hOU2pKMHdiRzJ0WkN6M0xmZDM4LXp1WUdOWktmWmdfOG9nUExQTmMwY0pvd1BEUnZ3enhQem43dw?oc=5",
+  "talk": false,
+  "pushed": true,
+  "queued_for_retry": false,
+  "push_error": "",
+  "px": {
+   "Gold": 3630.2,
+   "Silver": 43.21,
+   "WTI": 82.89
+  },
+  "parts": {
+   "emoji": "\ud83d\udee2",
+   "label": "OIL \u2014 supply getting tighter",
+   "headline": "Oil edges higher as Strait of Hormuz attacks fuel supply disruption fears - Business Standard",
+   "src": "Business Standard",
+   "why": "Fewer barrels reaching the market than people expected. Buyers chase what is left, so the price goes up.",
+   "leans": [
+    {
+     "label": "GOLD",
+     "arrow": "\u2192",
+     "dir": "flat",
+     "strength": 0,
+     "call": "no clean read",
+     "reason": "the inflation-hedge step does not hold up in the data",
+     "record": ""
+    },
+    {
+     "label": "SILVER",
+     "arrow": "\u2192",
+     "dir": "flat",
+     "strength": 0,
+     "call": "no clean read",
+     "reason": "measured against the call",
+     "record": ""
+    },
+    {
+     "label": "OIL",
+     "arrow": "\u2191\u2191\u2191",
+     "dir": "up",
+     "strength": 3,
+     "call": "STRONG \u2014 go hunt longs",
+     "reason": "the direct hit",
+     "record": "CONFIDENT - right 63% of 54 past cases"
+    }
+   ],
+   "snap": "NOW  Gold 3,630 (-1.0%)   Silver 43.21 (+0.7%)   WTI 82.89 (+0.6%)   DXY 104.38 (-0.0%)   US10Y 4.92 (-0.3%)",
+   "reality": "",
+   "flip": "if the disruption turns out to be small or short, it fades within days"
+  }
+ },
+ {
   "when": "30 Nov 23:27 UTC",
   "iso": "2026-11-30T23:27:39.257196+00:00",
   "cat": "rates_up",
@@ -3301,62 +3357,6 @@
    "snap": "NOW  Gold 3,593 (+1.6%)   Silver 41.75 (+4.2%)   WTI 84.91 (+1.5%)   DXY 103.78 (+0.1%)   US10Y 4.85 (-1.1%)",
    "reality": "",
    "flip": "any hint of a ceasefire and the whole premium comes straight out"
-  }
- },
- {
-  "when": "26 Nov 18:06 UTC",
-  "iso": "2026-11-26T18:06:24.122663+00:00",
-  "cat": "rates_up",
-  "title": "GOLD STRONG SHORT | FED - leaning toward higher rates",
-  "body": "\ud83d\udcb5 FED \u2014 leaning toward higher rates\n\nGold price stalls near $3,570 as Fed hike bets keep bulls at bay - FXStreet  (FXStreet)\n\nWHY: Higher US rates make cash and bonds pay more. Gold pays you nothing to hold it, so it becomes less attractive and money leaves it.\n\nGOLD   \u2193\u2193\u2193  STRONG \u2014 go hunt shorts - rates up = gold's worst enemy\n        [NOT TESTED - no history to judge this on]\nSILVER \u2193    mild short bias - same hit as gold, only bigger (eased by self-check)\n        [NOT TESTED - no history to judge this on]\nOIL    \u2193    mild short bias - only indirectly, via slower growth\n        [NOT TESTED - no history to judge this on]\n\nNOW  Gold 3,594 (+1.7%)   Silver 41.77 (+4.3%)   WTI 84.78 (+1.3%)   DXY 103.78 (+0.1%)   US10Y 4.85 (-1.1%)\n\nFLIP: a weak US jobs or inflation number takes this straight back off",
-  "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOb29vaFQ2a1Z3UmxfQzZKcnpMcGMtMmZwcGNZZkkxOGhDSWVqczlWbTV2eThPY3FvczlnQVI4aXg4UEx4UVIzcnlSNmNQT0dzT1JRRG1mVmcxUHVxNEY3bVZjc3RmUEZFY3lKcmV0cVpoWXdkSXJrWl9COXlUbTFKVEZLMjNtZEMycGdvZUhwRVFwU2cyak5wZlhIcmZ0X0QwZU02ZS1vZjh3Zw?oc=5",
-  "talk": false,
-  "pushed": true,
-  "queued_for_retry": false,
-  "push_error": "",
-  "px": {
-   "Gold": 3594.2,
-   "Silver": 41.77,
-   "WTI": 84.78
-  },
-  "parts": {
-   "emoji": "\ud83d\udcb5",
-   "label": "FED \u2014 leaning toward higher rates",
-   "headline": "Gold price stalls near $3,570 as Fed hike bets keep bulls at bay - FXStreet",
-   "src": "FXStreet",
-   "why": "Higher US rates make cash and bonds pay more. Gold pays you nothing to hold it, so it becomes less attractive and money leaves it.",
-   "leans": [
-    {
-     "label": "GOLD",
-     "arrow": "\u2193\u2193\u2193",
-     "dir": "down",
-     "strength": 3,
-     "call": "STRONG \u2014 go hunt shorts",
-     "reason": "rates up = gold's worst enemy",
-     "record": "NOT TESTED - no history to judge this on"
-    },
-    {
-     "label": "SILVER",
-     "arrow": "\u2193",
-     "dir": "down",
-     "strength": 1,
-     "call": "mild short bias",
-     "reason": "same hit as gold, only bigger (eased by self-check)",
-     "record": "NOT TESTED - no history to judge this on"
-    },
-    {
-     "label": "OIL",
-     "arrow": "\u2193",
-     "dir": "down",
-     "strength": 1,
-     "call": "mild short bias",
-     "reason": "only indirectly, via slower growth",
-     "record": "NOT TESTED - no history to judge this on"
-    }
-   ],
-   "snap": "NOW  Gold 3,594 (+1.7%)   Silver 41.77 (+4.3%)   WTI 84.78 (+1.3%)   DXY 103.78 (+0.1%)   US10Y 4.85 (-1.1%)",
-   "reality": "",
-   "flip": "a weak US jobs or inflation number takes this straight back off"
   }
  }
 ]
