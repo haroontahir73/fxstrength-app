@@ -1,5 +1,61 @@
 [
  {
+  "when": "02 Dec 15:06 UTC",
+  "iso": "2026-12-02T15:06:24.896951+00:00",
+  "cat": "geo_escalation",
+  "title": "OIL STRONG LONG | GEOPOLITICS - escalation",
+  "body": "\ud83d\udea8 GEOPOLITICS \u2014 escalation\n\nIran slips $1B in fuel, oil products past US naval blockade - Middle East Monitor  (Middle East Monitor)\n\nWHY: War scares people into buying safety, and it threatens the supply of oil coming out of the region.\n\nGOLD   \u2191    mild long bias - the classic panic buy\n        [often right (61% of 83) but the move is tiny]\nSILVER \u2192    no clean read - no measurable edge - it is half an industrial metal\nOIL    \u2191\u2191\u2191  STRONG \u2014 go hunt longs - supply at risk = price up fast\n        [CONFIDENT - right 63% of 83 past cases]\n\nNOW  Gold 3,684 (+1.6%)   Silver 44.97 (+5.1%)   WTI 87.85 (+1.7%)   DXY 104.75 (+0.0%)   US10Y 5.08 (+0.5%)\n\nFLIP: any hint of a ceasefire and the whole premium comes straight out",
+  "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQd1o0cFpacVJSR2NZaktwa19FdWdMUnNjejlidnM3bjVKa0U2MUs5TndhRzJURlNrTHJuNWp5X2RaRXpEMDIyYlFQdnpoVnBKVnJwOGh3a2lGdldzV0RIbmhyUzBYSE11eEZLY0tmbFZWaGEwSUpydWpLdnRVWXpWRk4zaEFJc2Z1YnVSOVBVRlJiRGZ3UjRsZDktYTh3TUE1N2pV0gGoAUFVX3lxTFBBMGlEU1gzTjFoSk5vdjc4TklHMFN4cTdfRTlRMWNJSVoyWEtKZWI0X3pZTlkyU25DRXo5c29PNml5a1JzbXBpOEVsY2JsT0dzSGNNa2xraXNKQ25SSFp3N3plVi00QzBEcEhRMGdwQlRfeVplV1J1c3lJVWVpSGJPanU3dWJxczhPNjFxVF9wVU0yWENKNXpZWUtVMGF2QS1PeHp3NFFJYQ?oc=5",
+  "talk": false,
+  "pushed": true,
+  "queued_for_retry": false,
+  "push_error": "",
+  "px": {
+   "Gold": 3684.1,
+   "Silver": 44.97,
+   "WTI": 87.85
+  },
+  "parts": {
+   "emoji": "\ud83d\udea8",
+   "label": "GEOPOLITICS \u2014 escalation",
+   "headline": "Iran slips $1B in fuel, oil products past US naval blockade - Middle East Monitor",
+   "src": "Middle East Monitor",
+   "why": "War scares people into buying safety, and it threatens the supply of oil coming out of the region.",
+   "leans": [
+    {
+     "label": "GOLD",
+     "arrow": "\u2191",
+     "dir": "up",
+     "strength": 1,
+     "call": "mild long bias",
+     "reason": "the classic panic buy",
+     "record": "often right (61% of 83) but the move is tiny"
+    },
+    {
+     "label": "SILVER",
+     "arrow": "\u2192",
+     "dir": "flat",
+     "strength": 0,
+     "call": "no clean read",
+     "reason": "no measurable edge - it is half an industrial metal",
+     "record": ""
+    },
+    {
+     "label": "OIL",
+     "arrow": "\u2191\u2191\u2191",
+     "dir": "up",
+     "strength": 3,
+     "call": "STRONG \u2014 go hunt longs",
+     "reason": "supply at risk = price up fast",
+     "record": "CONFIDENT - right 63% of 83 past cases"
+    }
+   ],
+   "snap": "NOW  Gold 3,684 (+1.6%)   Silver 44.97 (+5.1%)   WTI 87.85 (+1.7%)   DXY 104.75 (+0.0%)   US10Y 5.08 (+0.5%)",
+   "reality": "",
+   "flip": "any hint of a ceasefire and the whole premium comes straight out"
+  }
+ },
+ {
   "when": "02 Dec 13:53 UTC",
   "iso": "2026-12-02T13:53:09.698744+00:00",
   "cat": "geo_escalation",
@@ -3301,62 +3357,6 @@
    "snap": "NOW  Gold 3,659 (+3.5%)   Silver 43.52 (+8.7%)   WTI 82.66 (-1.2%)   DXY 104.03 (+0.3%)   US10Y 4.93 (+1.7%)",
    "reality": "",
    "flip": "any hint of a ceasefire and the whole premium comes straight out"
-  }
- },
- {
-  "when": "27 Nov 17:35 UTC",
-  "iso": "2026-11-27T17:35:11.300074+00:00",
-  "cat": "oil_supply_tight",
-  "title": "OIL STRONG LONG | OIL - supply getting tighter",
-  "body": "\ud83d\udee2 OIL \u2014 supply getting tighter\n\nIran\u2019s Revolutionary Guards Say Tanker Exploded After Hitting Mine Near Strait of Hormuz: 16 outlets compared - NewsCord  (NewsCord)\n\nWHY: Fewer barrels reaching the market than people expected. Buyers chase what is left, so the price goes up.\n\nGOLD   \u2192    no clean read - the inflation-hedge step does not hold up in the data\nSILVER \u2192    no clean read - measured against the call\nOIL    \u2191\u2191\u2191  STRONG \u2014 go hunt longs - the direct hit\n        [CONFIDENT - right 63% of 54 past cases]\n\nNOW  Gold 3,663 (+3.6%)   Silver 43.75 (+9.2%)   WTI 82.74 (-1.1%)   DXY 103.99 (+0.3%)   US10Y 4.93 (+1.7%)\n\nFLIP: if the disruption turns out to be small or short, it fades within days",
-  "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxOSk9NTlFNdnZKaTNNMG1Za3QxelVZVzdINElXWm1NLXFaT1I3b2w1eGhLOUYyUTA4Qy1BN2ZZM1RTQWJWSmdDRlY0OG9IeURFeElLUlhQYWlJd3ljbEg0SHpEUzlMXzdLbWF6bEJvWVVLbE5BLXVjWXFOeGFPRy1kNUMzVDZzaTdjUWhyWFhkR0RhZjFVVXRjLVB3dzkzNlUyR3BqTWcyYWVocXBNYW82TmJRQk1Tb195UzBhR2NSU0Y5Q1haUTRTbjYwODZ2WW5PcWxaY2FKQmwwYnpsUGgwMGpGWUV3VVQyb1E?oc=5",
-  "talk": false,
-  "pushed": true,
-  "queued_for_retry": false,
-  "push_error": "",
-  "px": {
-   "Gold": 3662.7,
-   "Silver": 43.75,
-   "WTI": 82.74
-  },
-  "parts": {
-   "emoji": "\ud83d\udee2",
-   "label": "OIL \u2014 supply getting tighter",
-   "headline": "Iran\u2019s Revolutionary Guards Say Tanker Exploded After Hitting Mine Near Strait of Hormuz: 16 outlets compared - NewsCord",
-   "src": "NewsCord",
-   "why": "Fewer barrels reaching the market than people expected. Buyers chase what is left, so the price goes up.",
-   "leans": [
-    {
-     "label": "GOLD",
-     "arrow": "\u2192",
-     "dir": "flat",
-     "strength": 0,
-     "call": "no clean read",
-     "reason": "the inflation-hedge step does not hold up in the data",
-     "record": ""
-    },
-    {
-     "label": "SILVER",
-     "arrow": "\u2192",
-     "dir": "flat",
-     "strength": 0,
-     "call": "no clean read",
-     "reason": "measured against the call",
-     "record": ""
-    },
-    {
-     "label": "OIL",
-     "arrow": "\u2191\u2191\u2191",
-     "dir": "up",
-     "strength": 3,
-     "call": "STRONG \u2014 go hunt longs",
-     "reason": "the direct hit",
-     "record": "CONFIDENT - right 63% of 54 past cases"
-    }
-   ],
-   "snap": "NOW  Gold 3,663 (+3.6%)   Silver 43.75 (+9.2%)   WTI 82.74 (-1.1%)   DXY 103.99 (+0.3%)   US10Y 4.93 (+1.7%)",
-   "reality": "",
-   "flip": "if the disruption turns out to be small or short, it fades within days"
   }
  }
 ]
