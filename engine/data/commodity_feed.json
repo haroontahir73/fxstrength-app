@@ -1,5 +1,61 @@
 [
  {
+  "when": "02 Dec 18:58 UTC",
+  "iso": "2026-12-02T18:58:18.177786+00:00",
+  "cat": "oil_supply_loose",
+  "title": "TALK | OIL SHORT | OIL - more barrels coming",
+  "body": "\ud83d\udee2 OIL \u2014 more barrels coming\n\nWhy Geopolitical Risks Could Outweigh Oil Supply Glut Fears - Seeking Alpha  (Seeking Alpha)\n\n^ This is TALK, not something that has happened yet. Conviction cut one notch.\n\nWHY: More supply than the market expected. Too much oil chasing the same buyers means a lower price.\n\nGOLD   \u2192    no clean read - no direct link\nSILVER \u2192    no clean read - no direct link\nOIL    \u2193\u2193   look for shorts - extra barrels push the price down (talk, not action yet)\n        [NOT TESTED - no history to judge this on]\n\nNOW  Gold 3,678 (+1.4%)   Silver 44.69 (+4.4%)   WTI 86.85 (+0.5%)   DXY 104.83 (+0.1%)   US10Y 5.07 (+0.3%)\n\nFLIP: OPEC often says more than it actually pumps \u2014 watch the real exports",
+  "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNMUhtNzc4aUlQbXQ5Z05OS1pwYVhLSDdzenkwc2hLdWhELXdfLW9tYVhGdHVRcV9xbVZrXzlfaS0xS0FEX09fTXNoX254MHVwak4zNThYclNPWGtaVDEwT0h5bTlCRFJNWDFoeURyNmtiaEpuLUkwR3pCeU9jODFWNlJ6ejJIM0VUdG1VZXJkbWFjeEpYTUdsVVZlYktCSlFabUVOREdDTjJKRHowd09WdGZ0WlBzUFktUEQ4VWM0TGVCaTA?oc=5",
+  "talk": true,
+  "pushed": true,
+  "queued_for_retry": false,
+  "push_error": "",
+  "px": {
+   "Gold": 3678.2,
+   "Silver": 44.69,
+   "WTI": 86.85
+  },
+  "parts": {
+   "emoji": "\ud83d\udee2",
+   "label": "OIL \u2014 more barrels coming",
+   "headline": "Why Geopolitical Risks Could Outweigh Oil Supply Glut Fears - Seeking Alpha",
+   "src": "Seeking Alpha",
+   "why": "More supply than the market expected. Too much oil chasing the same buyers means a lower price.",
+   "leans": [
+    {
+     "label": "GOLD",
+     "arrow": "\u2192",
+     "dir": "flat",
+     "strength": 0,
+     "call": "no clean read",
+     "reason": "no direct link",
+     "record": ""
+    },
+    {
+     "label": "SILVER",
+     "arrow": "\u2192",
+     "dir": "flat",
+     "strength": 0,
+     "call": "no clean read",
+     "reason": "no direct link",
+     "record": ""
+    },
+    {
+     "label": "OIL",
+     "arrow": "\u2193\u2193",
+     "dir": "down",
+     "strength": 2,
+     "call": "look for shorts",
+     "reason": "extra barrels push the price down (talk, not action yet)",
+     "record": "NOT TESTED - no history to judge this on"
+    }
+   ],
+   "snap": "NOW  Gold 3,678 (+1.4%)   Silver 44.69 (+4.4%)   WTI 86.85 (+0.5%)   DXY 104.83 (+0.1%)   US10Y 5.07 (+0.3%)",
+   "reality": "",
+   "flip": "OPEC often says more than it actually pumps \u2014 watch the real exports"
+  }
+ },
+ {
   "when": "02 Dec 18:18 UTC",
   "iso": "2026-12-02T18:18:32.922896+00:00",
   "cat": "rates_up",
@@ -3301,62 +3357,6 @@
    "snap": "NOW  Gold 3,668 (+3.8%)   Silver 43.70 (+9.1%)   WTI 83.08 (-0.7%)   DXY 104.01 (+0.3%)   US10Y 4.94 (+1.8%)",
    "reality": "",
    "flip": "any hint of a ceasefire and the whole premium comes straight out"
-  }
- },
- {
-  "when": "28 Nov 05:11 UTC",
-  "iso": "2026-11-28T05:11:49.660740+00:00",
-  "cat": "oil_supply_tight",
-  "title": "OIL STRONG LONG | OIL - supply getting tighter",
-  "body": "\ud83d\udee2 OIL \u2014 supply getting tighter\n\nIran Says Two Tankers Caught Fire After Hitting Naval Mines Near the Strait of Hormuz - Latin Times  (Latin Times)\n\nWHY: Fewer barrels reaching the market than people expected. Buyers chase what is left, so the price goes up.\n\nGOLD   \u2192    no clean read - the inflation-hedge step does not hold up in the data\nSILVER \u2192    no clean read - measured against the call\nOIL    \u2191\u2191\u2191  STRONG \u2014 go hunt longs - the direct hit\n        [CONFIDENT - right 63% of 54 past cases]\n\nNOW  Gold 3,668 (+3.8%)   Silver 43.70 (+9.1%)   WTI 83.08 (-0.7%)   DXY 104.01 (+0.3%)   US10Y 4.94 (+1.8%)\n^ MARKETS ARE SHUT - that is the last close, not a live price. Expect a gap in this direction when they reopen Sunday 22:00 UTC.\n\nFLIP: if the disruption turns out to be small or short, it fades within days",
-  "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBkenFuWlBXR0xIYTRjcWtvc1AySWkwSm8tRTFUOTV4VWZLVmNfUGd2SzdaTE9QVndsZ0l3WWVfWEZnVTRsVk9UQnNqQ01vZklvSWhxUHpGWDFLd3YteVZtMzFWa1hWY25waVRELXlZNUM2UmJ0RWlBcGpn?oc=5",
-  "talk": false,
-  "pushed": true,
-  "queued_for_retry": false,
-  "push_error": "",
-  "px": {
-   "Gold": 3668.5,
-   "Silver": 43.702,
-   "WTI": 83.08
-  },
-  "parts": {
-   "emoji": "\ud83d\udee2",
-   "label": "OIL \u2014 supply getting tighter",
-   "headline": "Iran Says Two Tankers Caught Fire After Hitting Naval Mines Near the Strait of Hormuz - Latin Times",
-   "src": "Latin Times",
-   "why": "Fewer barrels reaching the market than people expected. Buyers chase what is left, so the price goes up.",
-   "leans": [
-    {
-     "label": "GOLD",
-     "arrow": "\u2192",
-     "dir": "flat",
-     "strength": 0,
-     "call": "no clean read",
-     "reason": "the inflation-hedge step does not hold up in the data",
-     "record": ""
-    },
-    {
-     "label": "SILVER",
-     "arrow": "\u2192",
-     "dir": "flat",
-     "strength": 0,
-     "call": "no clean read",
-     "reason": "measured against the call",
-     "record": ""
-    },
-    {
-     "label": "OIL",
-     "arrow": "\u2191\u2191\u2191",
-     "dir": "up",
-     "strength": 3,
-     "call": "STRONG \u2014 go hunt longs",
-     "reason": "the direct hit",
-     "record": "CONFIDENT - right 63% of 54 past cases"
-    }
-   ],
-   "snap": "NOW  Gold 3,668 (+3.8%)   Silver 43.70 (+9.1%)   WTI 83.08 (-0.7%)   DXY 104.01 (+0.3%)   US10Y 4.94 (+1.8%)",
-   "reality": "",
-   "flip": "if the disruption turns out to be small or short, it fades within days"
   }
  }
 ]
