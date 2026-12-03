@@ -31337,5 +31337,27 @@
   "outcome": "loss",
   "talk": false,
   "at": "2026-12-02T15:06:24.896951+00:00"
+ },
+ {
+  "id": "2026-12-03T16:27:08.078397+00:00|GOLD",
+  "cat": "geo_escalation",
+  "instr": "GOLD",
+  "dir": "up",
+  "strength": 1,
+  "chg": -0.243,
+  "outcome": "loss",
+  "talk": false,
+  "at": "2026-12-03T16:27:08.078397+00:00"
+ },
+ {
+  "id": "2026-12-03T16:27:08.078397+00:00|OIL",
+  "cat": "geo_escalation",
+  "instr": "OIL",
+  "dir": "up",
+  "strength": 3,
+  "chg": -1.486,
+  "outcome": "loss",
+  "talk": false,
+  "at": "2026-12-03T16:27:08.078397+00:00"
  }
 ]
