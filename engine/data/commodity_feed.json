@@ -1,5 +1,61 @@
 [
  {
+  "when": "04 Dec 18:12 UTC",
+  "iso": "2026-12-04T18:12:36.742804+00:00",
+  "cat": "oil_supply_tight",
+  "title": "OIL STRONG LONG | OIL - supply getting tighter",
+  "body": "\ud83d\udee2 OIL \u2014 supply getting tighter\n\nFinancialJuice: US Military: CENTCOM forces struck another Iranian sea drone attempting to lay mines in the Strait of Hormuz, December 3rd\n\nWHY: Fewer barrels reaching the market than people expected. Buyers chase what is left, so the price goes up.\n\nGOLD   \u2192    no clean read - the inflation-hedge step does not hold up in the data\nSILVER \u2192    no clean read - measured against the call\nOIL    \u2191\u2191\u2191  STRONG \u2014 go hunt longs - the direct hit\n        [CONFIDENT - right 63% of 54 past cases]\n\nNOW  Gold 3,784 (+0.3%)   Silver 46.19 (+0.6%)   WTI 82.73 (-1.9%)   DXY 104.93 (-0.1%)   US10Y 5.01 (-1.3%)\n\nFLIP: if the disruption turns out to be small or short, it fades within days",
+  "link": "https://www.financialjuice.com/News/9880605/US-Military-CENTCOM-forces-struck-another-Iranian-sea-drone-attempting-to-lay-mines-in-the-Strait-of-Hormuz-December-3rd.aspx?xy=rss",
+  "talk": false,
+  "pushed": true,
+  "queued_for_retry": false,
+  "push_error": "",
+  "px": {
+   "Gold": 3784.0,
+   "Silver": 46.19,
+   "WTI": 82.73
+  },
+  "parts": {
+   "emoji": "\ud83d\udee2",
+   "label": "OIL \u2014 supply getting tighter",
+   "headline": "FinancialJuice: US Military: CENTCOM forces struck another Iranian sea drone attempting to lay mines in the Strait of Hormuz, December 3rd",
+   "src": "",
+   "why": "Fewer barrels reaching the market than people expected. Buyers chase what is left, so the price goes up.",
+   "leans": [
+    {
+     "label": "GOLD",
+     "arrow": "\u2192",
+     "dir": "flat",
+     "strength": 0,
+     "call": "no clean read",
+     "reason": "the inflation-hedge step does not hold up in the data",
+     "record": ""
+    },
+    {
+     "label": "SILVER",
+     "arrow": "\u2192",
+     "dir": "flat",
+     "strength": 0,
+     "call": "no clean read",
+     "reason": "measured against the call",
+     "record": ""
+    },
+    {
+     "label": "OIL",
+     "arrow": "\u2191\u2191\u2191",
+     "dir": "up",
+     "strength": 3,
+     "call": "STRONG \u2014 go hunt longs",
+     "reason": "the direct hit",
+     "record": "CONFIDENT - right 63% of 54 past cases"
+    }
+   ],
+   "snap": "NOW  Gold 3,784 (+0.3%)   Silver 46.19 (+0.6%)   WTI 82.73 (-1.9%)   DXY 104.93 (-0.1%)   US10Y 5.01 (-1.3%)",
+   "reality": "",
+   "flip": "if the disruption turns out to be small or short, it fades within days"
+  }
+ },
+ {
   "when": "04 Dec 14:21 UTC",
   "iso": "2026-12-04T14:21:22.360674+00:00",
   "cat": "rates_up",
@@ -3301,62 +3357,6 @@
    "snap": "NOW  Gold 3,715 (+2.1%)   Silver 44.76 (+3.7%)   WTI 82.96 (-0.1%)   DXY 104.19 (+0.2%)   US10Y 4.94 (+1.8%)",
    "reality": "",
    "flip": "any hint of a ceasefire and the whole premium comes straight out"
-  }
- },
- {
-  "when": "30 Nov 01:22 UTC",
-  "iso": "2026-11-30T01:22:58.600165+00:00",
-  "cat": "oil_supply_loose",
-  "title": "OIL STRONG SHORT | OIL - more barrels coming",
-  "body": "\ud83d\udee2 OIL \u2014 more barrels coming\n\nOil prices set for nearly 20% monthly slump as supply glut overshadows Middle East risks - The Vibes  (The Vibes)\n\nWHY: More supply than the market expected. Too much oil chasing the same buyers means a lower price.\n\nGOLD   \u2192    no clean read - no direct link\nSILVER \u2192    no clean read - no direct link\nOIL    \u2193\u2193\u2193  STRONG \u2014 go hunt shorts - extra barrels push the price down\n        [NOT TESTED - no history to judge this on]\n\nNOW  Gold 3,703 (+1.7%)   Silver 44.48 (+3.1%)   WTI 82.90 (-0.2%)   DXY 104.19 (+0.2%)   US10Y 4.94 (+1.8%)\n\nFLIP: OPEC often says more than it actually pumps \u2014 watch the real exports",
-  "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPZ1BNMUFxaUxmVHBPdDJpZWk0eGtIRklNMmEyTkRkRUlEWFdyQU1WdmxYRG9ZUGV5RWYzNWRxVk5JeW1UZEh6eG1yTVJYSzVLcV9UdXEtM0RxaFVfMlphV09nbE50ZXVXWUlsRnN2VDVKb2NhSzF6N1J4YmltWHNyRGpLSkhubVE1d3VlbnFOVUFaQnl5VlUwcWNQWlhBTlZoZTg4RV9raXFNNjBKODR2NjVzbEZNLVZYcjhXajZ1cmFnRERLS1loMHZkbTFUbjZfOUY0?oc=5",
-  "talk": false,
-  "pushed": true,
-  "queued_for_retry": false,
-  "push_error": "",
-  "px": {
-   "Gold": 3702.9,
-   "Silver": 44.485,
-   "WTI": 82.9
-  },
-  "parts": {
-   "emoji": "\ud83d\udee2",
-   "label": "OIL \u2014 more barrels coming",
-   "headline": "Oil prices set for nearly 20% monthly slump as supply glut overshadows Middle East risks - The Vibes",
-   "src": "The Vibes",
-   "why": "More supply than the market expected. Too much oil chasing the same buyers means a lower price.",
-   "leans": [
-    {
-     "label": "GOLD",
-     "arrow": "\u2192",
-     "dir": "flat",
-     "strength": 0,
-     "call": "no clean read",
-     "reason": "no direct link",
-     "record": ""
-    },
-    {
-     "label": "SILVER",
-     "arrow": "\u2192",
-     "dir": "flat",
-     "strength": 0,
-     "call": "no clean read",
-     "reason": "no direct link",
-     "record": ""
-    },
-    {
-     "label": "OIL",
-     "arrow": "\u2193\u2193\u2193",
-     "dir": "down",
-     "strength": 3,
-     "call": "STRONG \u2014 go hunt shorts",
-     "reason": "extra barrels push the price down",
-     "record": "NOT TESTED - no history to judge this on"
-    }
-   ],
-   "snap": "NOW  Gold 3,703 (+1.7%)   Silver 44.48 (+3.1%)   WTI 82.90 (-0.2%)   DXY 104.19 (+0.2%)   US10Y 4.94 (+1.8%)",
-   "reality": "",
-   "flip": "OPEC often says more than it actually pumps \u2014 watch the real exports"
   }
  }
 ]
