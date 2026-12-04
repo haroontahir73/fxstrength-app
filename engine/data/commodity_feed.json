@@ -1,5 +1,61 @@
 [
  {
+  "when": "04 Dec 21:55 UTC",
+  "iso": "2026-12-04T21:55:23.932542+00:00",
+  "cat": "oil_supply_loose",
+  "title": "OIL STRONG SHORT | OIL - more barrels coming",
+  "body": "\ud83d\udee2 OIL \u2014 more barrels coming\n\nOil Prices Fall Friday as U.S. Job Losses and Rising Inventories Fuel Oversupply Concerns \u2014 WTI Closes at $83.15, Brent at $91.63 - EnergyNow.com  (EnergyNow.com)\n\nWHY: More supply than the market expected. Too much oil chasing the same buyers means a lower price.\n\nGOLD   \u2192    no clean read - no direct link\nSILVER \u2192    no clean read - no direct link\nOIL    \u2193\u2193\u2193  STRONG \u2014 go hunt shorts - extra barrels push the price down\n        [NOT TESTED - no history to judge this on]\n\nNOW  Gold 3,816 (+1.2%)   Silver 46.43 (+1.1%)   WTI 83.05 (-1.6%)   DXY 104.95 (-0.1%)   US10Y 5.02 (-1.1%)\n^ MARKETS ARE SHUT - that is the last close, not a live price. Expect a gap in this direction when they reopen Sunday 22:00 UTC.\n\nFLIP: OPEC often says more than it actually pumps \u2014 watch the real exports",
+  "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPZ01BWE9VNTZ6c2tMdmpiX0hKWlpEcHlTZldMQ2tFRHdzTmQtOW1lRHc5Mk9CZkNfUlpqOHVjSXdzUjFYdE4wbnlCR3JkbExzakJ6TVExUEV5UTZpb1JheWJfNVhyOV9OOUFTTmVwc0N0QS0tTmZ6a0RVdGtQT1hyT0U5NVBPVVFjYmswUFZXZ1Nfck1zWVB6MnlOUVpYbXRyTnN1X0NoWmdVanh1bF81Zy1aWEhEcmQtOUZxdmI5VlloUzlUOWZsS3RfT1pwTFplaUExUGtBa010VGo3UG1kRmQ4RTEzUndMTXc?oc=5",
+  "talk": false,
+  "pushed": true,
+  "queued_for_retry": false,
+  "push_error": "",
+  "px": {
+   "Gold": 3815.7,
+   "Silver": 46.43,
+   "WTI": 83.05
+  },
+  "parts": {
+   "emoji": "\ud83d\udee2",
+   "label": "OIL \u2014 more barrels coming",
+   "headline": "Oil Prices Fall Friday as U.S. Job Losses and Rising Inventories Fuel Oversupply Concerns \u2014 WTI Closes at $83.15, Brent at $91.63 - EnergyNow.com",
+   "src": "EnergyNow.com",
+   "why": "More supply than the market expected. Too much oil chasing the same buyers means a lower price.",
+   "leans": [
+    {
+     "label": "GOLD",
+     "arrow": "\u2192",
+     "dir": "flat",
+     "strength": 0,
+     "call": "no clean read",
+     "reason": "no direct link",
+     "record": ""
+    },
+    {
+     "label": "SILVER",
+     "arrow": "\u2192",
+     "dir": "flat",
+     "strength": 0,
+     "call": "no clean read",
+     "reason": "no direct link",
+     "record": ""
+    },
+    {
+     "label": "OIL",
+     "arrow": "\u2193\u2193\u2193",
+     "dir": "down",
+     "strength": 3,
+     "call": "STRONG \u2014 go hunt shorts",
+     "reason": "extra barrels push the price down",
+     "record": "NOT TESTED - no history to judge this on"
+    }
+   ],
+   "snap": "NOW  Gold 3,816 (+1.2%)   Silver 46.43 (+1.1%)   WTI 83.05 (-1.6%)   DXY 104.95 (-0.1%)   US10Y 5.02 (-1.1%)",
+   "reality": "",
+   "flip": "OPEC often says more than it actually pumps \u2014 watch the real exports"
+  }
+ },
+ {
   "when": "04 Dec 20:31 UTC",
   "iso": "2026-12-04T20:31:15.969812+00:00",
   "cat": "rates_up",
@@ -3299,62 +3355,6 @@
     }
    ],
    "snap": "NOW  Gold 3,689 (+1.4%)   Silver 44.37 (+2.8%)   WTI 84.15 (+1.3%)   DXY 104.14 (+0.1%)   US10Y 4.94 (+1.8%)",
-   "reality": "",
-   "flip": "if the disruption turns out to be small or short, it fades within days"
-  }
- },
- {
-  "when": "30 Nov 04:12 UTC",
-  "iso": "2026-11-30T04:12:37.276061+00:00",
-  "cat": "oil_supply_tight",
-  "title": "TALK | OIL LONG | OIL - supply getting tighter",
-  "body": "\ud83d\udee2 OIL \u2014 supply getting tighter\n\nIran\u2019s \u2018two-day proposal\u2019 to open Strait of Hormuz on table, Araghchi says - Al Jazeera  (Al Jazeera)\n\n^ This is TALK, not something that has happened yet. Conviction cut one notch.\n\nWHY: Fewer barrels reaching the market than people expected. Buyers chase what is left, so the price goes up.\n\nGOLD   \u2192    no clean read - the inflation-hedge step does not hold up in the data\nSILVER \u2192    no clean read - measured against the call\nOIL    \u2191\u2191   look for longs - the direct hit (talk, not action yet)\n        [CONFIDENT - right 63% of 54 past cases]\n\nNOW  Gold 3,695 (+1.5%)   Silver 44.52 (+3.1%)   WTI 84.00 (+1.1%)   DXY 104.15 (+0.1%)   US10Y 4.94 (+1.8%)\n\nFLIP: if the disruption turns out to be small or short, it fades within days",
-  "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPNXlYck9Kb0RpbnpKd1V1eGRqM3FYRjlYLVR6X3VhX0YydTZrVmdlNWd5SjV2Zy1yanUwaUc0N1ZZdWUxMlhOLWRHUmgza242ejZIMGpCOVhOYy10U0g0NmYyNEhUMXM3aUFxb2xCQXVSV2ZjSmlwOTNrZXk2SDhTckhscVZqUllOTlVtenh6ZTBYX1FLS2YwTXVFTlh2TGFoVUNuSlhGZkVfR0lwRlM2UDBB0gG3AUFVX3lxTE42ZWQyTTZ6V2dERjFqOHhDZVVLUWZLa3VqVGgyekE3Rm1mWlZXTXhqYXltanNoaVNuNzFaX1dZT1JNQnR3T1hEZ3pNUmtZX050T0N3QzkzN2swNVFMTndZWlZ2UUx5OXQwUThKR1NmWG5FRFpSQkR3aEFhNl9CaVFBZkpKSTFQTlRIRkN6WXU0SHNaM3hELVZRcW5nNzJpbjNpRjhoRnN0MWRGUXFqUnA0MXpiTm9oWQ?oc=5",
-  "talk": true,
-  "pushed": true,
-  "queued_for_retry": false,
-  "push_error": "",
-  "px": {
-   "Gold": 3695.1,
-   "Silver": 44.515,
-   "WTI": 84.0
-  },
-  "parts": {
-   "emoji": "\ud83d\udee2",
-   "label": "OIL \u2014 supply getting tighter",
-   "headline": "Iran\u2019s \u2018two-day proposal\u2019 to open Strait of Hormuz on table, Araghchi says - Al Jazeera",
-   "src": "Al Jazeera",
-   "why": "Fewer barrels reaching the market than people expected. Buyers chase what is left, so the price goes up.",
-   "leans": [
-    {
-     "label": "GOLD",
-     "arrow": "\u2192",
-     "dir": "flat",
-     "strength": 0,
-     "call": "no clean read",
-     "reason": "the inflation-hedge step does not hold up in the data",
-     "record": ""
-    },
-    {
-     "label": "SILVER",
-     "arrow": "\u2192",
-     "dir": "flat",
-     "strength": 0,
-     "call": "no clean read",
-     "reason": "measured against the call",
-     "record": ""
-    },
-    {
-     "label": "OIL",
-     "arrow": "\u2191\u2191",
-     "dir": "up",
-     "strength": 2,
-     "call": "look for longs",
-     "reason": "the direct hit (talk, not action yet)",
-     "record": "CONFIDENT - right 63% of 54 past cases"
-    }
-   ],
-   "snap": "NOW  Gold 3,695 (+1.5%)   Silver 44.52 (+3.1%)   WTI 84.00 (+1.1%)   DXY 104.15 (+0.1%)   US10Y 4.94 (+1.8%)",
    "reality": "",
    "flip": "if the disruption turns out to be small or short, it fades within days"
   }
