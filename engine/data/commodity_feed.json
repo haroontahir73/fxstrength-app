@@ -1,5 +1,61 @@
 [
  {
+  "when": "05 Dec 05:30 UTC",
+  "iso": "2026-12-05T05:30:06.355408+00:00",
+  "cat": "rates_down",
+  "title": "GOLD STRONG LONG, SILVER LONG | FED - leaning toward rate cuts",
+  "body": "\ud83d\udcb8 FED \u2014 leaning toward rate cuts\n\nUS NFP Data Shock: Trump Demands Fed Rate Cuts as Gold Rallies - SMEStreet  (SMEStreet)\n\nWHY: Lower US rates mean cash pays you less, so holding gold costs you nothing in lost interest. The dollar usually weakens too, and everything priced in dollars gets cheaper for the rest of the world.\n\nGOLD   \u2191\u2191\u2191  STRONG \u2014 go hunt longs - cheaper money is gold's best friend\n        [NOT TESTED - no history to judge this on]\nSILVER \u2191\u2191   look for longs - follows gold up, only harder (eased by self-check)\n        [NOT TESTED - no history to judge this on]\nOIL    \u2191    mild long bias - weaker dollar + a bit more growth\n        [NOT TESTED - no history to judge this on]\n\nNOW  Gold 3,820 (+1.3%)   Silver 46.50 (+1.2%)   WTI 83.07 (-1.5%)   DXY 104.94 (-0.1%)   US10Y 5.02 (-1.1%)\n^ MARKETS ARE SHUT - that is the last close, not a live price. Expect a gap in this direction when they reopen Sunday 22:00 UTC.\n\nFLIP: a hot inflation print would kill the cut hopes",
+  "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNa2VLNFRWLWlqekdFSlhlOEVuVVp5VnRGVmN4Z052azNyV2ZVSDlEZ2ctRjlycVZiMVIxUy1RX28wTWRQOGtuMHpFWmlROFVldmdMaGtzUFV6SEE5VmdqcVVZM3hVWUxxdEZoTnhtbGJ6Vi14dGMzWEhaNUh4OWwybXpVS0hnTGdmQ1o4d0JGOXVNTWh4eHd6RTYwdG0zMG_SAZ8BQVVfeXFMTWtlSzRUVi1panpHRUpYZThFblVaeVZ0RlZjeGdOdmszcldmVUg5RGdnLUY5cnFWYjFSMVMtUV9vME1kUDhrbjB6RVppUThVZXZnTGhrc1BVekhBOVZnanFVWTN4VVlMcXRGaE54bWxielYteHRjM1hIWjVIeDlsMm16VUtIZ0xnZkNaOHdCRjl1TU1oeHh3ekU2MHRtMzBv?oc=5",
+  "talk": false,
+  "pushed": true,
+  "queued_for_retry": false,
+  "push_error": "",
+  "px": {
+   "Gold": 3820.1,
+   "Silver": 46.5,
+   "WTI": 83.07
+  },
+  "parts": {
+   "emoji": "\ud83d\udcb8",
+   "label": "FED \u2014 leaning toward rate cuts",
+   "headline": "US NFP Data Shock: Trump Demands Fed Rate Cuts as Gold Rallies - SMEStreet",
+   "src": "SMEStreet",
+   "why": "Lower US rates mean cash pays you less, so holding gold costs you nothing in lost interest. The dollar usually weakens too, and everything priced in dollars gets cheaper for the rest of the world.",
+   "leans": [
+    {
+     "label": "GOLD",
+     "arrow": "\u2191\u2191\u2191",
+     "dir": "up",
+     "strength": 3,
+     "call": "STRONG \u2014 go hunt longs",
+     "reason": "cheaper money is gold's best friend",
+     "record": "NOT TESTED - no history to judge this on"
+    },
+    {
+     "label": "SILVER",
+     "arrow": "\u2191\u2191",
+     "dir": "up",
+     "strength": 2,
+     "call": "look for longs",
+     "reason": "follows gold up, only harder (eased by self-check)",
+     "record": "NOT TESTED - no history to judge this on"
+    },
+    {
+     "label": "OIL",
+     "arrow": "\u2191",
+     "dir": "up",
+     "strength": 1,
+     "call": "mild long bias",
+     "reason": "weaker dollar + a bit more growth",
+     "record": "NOT TESTED - no history to judge this on"
+    }
+   ],
+   "snap": "NOW  Gold 3,820 (+1.3%)   Silver 46.50 (+1.2%)   WTI 83.07 (-1.5%)   DXY 104.94 (-0.1%)   US10Y 5.02 (-1.1%)",
+   "reality": "",
+   "flip": "a hot inflation print would kill the cut hopes"
+  }
+ },
+ {
   "when": "05 Dec 04:44 UTC",
   "iso": "2026-12-05T04:44:36.491383+00:00",
   "cat": "oil_supply_tight",
@@ -3299,62 +3355,6 @@
     }
    ],
    "snap": "NOW  Gold 3,670 (+0.8%)   Silver 43.84 (+1.5%)   WTI 84.19 (+1.3%)   DXY 104.34 (+0.3%)   US10Y 4.94 (+1.8%)",
-   "reality": "",
-   "flip": "a weak US jobs or inflation number takes this straight back off"
-  }
- },
- {
-  "when": "30 Nov 10:37 UTC",
-  "iso": "2026-11-30T10:37:02.303540+00:00",
-  "cat": "rates_up",
-  "title": "GOLD STRONG SHORT | FED - leaning toward higher rates",
-  "body": "\ud83d\udcb5 FED \u2014 leaning toward higher rates\n\nCore PCE at 3.3%: Is the December Fed Rate Hike Already Priced In? - KuCoin  (KuCoin)\n\nWHY: Higher US rates make cash and bonds pay more. Gold pays you nothing to hold it, so it becomes less attractive and money leaves it.\n\nGOLD   \u2193\u2193\u2193  STRONG \u2014 go hunt shorts - rates up = gold's worst enemy\n        [NOT TESTED - no history to judge this on]\nSILVER \u2193    mild short bias - same hit as gold, only bigger (eased by self-check)\n        [NOT TESTED - no history to judge this on]\nOIL    \u2193    mild short bias - only indirectly, via slower growth\n        [NOT TESTED - no history to judge this on]\n\nNOW  Gold 3,682 (+1.2%)   Silver 44.18 (+2.3%)   WTI 84.10 (+1.2%)   DXY 104.31 (+0.3%)   US10Y 4.94 (+1.8%)\n\nFLIP: a weak US jobs or inflation number takes this straight back off",
-  "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNUmVsbm1UUFZIN3JLT0c0U3ljcjlFclM5cGpiRzE3akZQSXBqVDdteHJFMjVUZl9mdmlKYThWZWxqM3pPQ0JGTk5TRHpBbnQzNGwxN01MbkxIZVJvenVJdG9VUmhDQkF1TUN0b1VhLTRwd3ltdXlTZ1l6bDJ0dl9JNW9WYWlTUzVFM3gwVTBFSU9TTmhUeUE?oc=5",
-  "talk": false,
-  "pushed": true,
-  "queued_for_retry": false,
-  "push_error": "",
-  "px": {
-   "Gold": 3682.5,
-   "Silver": 44.18,
-   "WTI": 84.1
-  },
-  "parts": {
-   "emoji": "\ud83d\udcb5",
-   "label": "FED \u2014 leaning toward higher rates",
-   "headline": "Core PCE at 3.3%: Is the December Fed Rate Hike Already Priced In? - KuCoin",
-   "src": "KuCoin",
-   "why": "Higher US rates make cash and bonds pay more. Gold pays you nothing to hold it, so it becomes less attractive and money leaves it.",
-   "leans": [
-    {
-     "label": "GOLD",
-     "arrow": "\u2193\u2193\u2193",
-     "dir": "down",
-     "strength": 3,
-     "call": "STRONG \u2014 go hunt shorts",
-     "reason": "rates up = gold's worst enemy",
-     "record": "NOT TESTED - no history to judge this on"
-    },
-    {
-     "label": "SILVER",
-     "arrow": "\u2193",
-     "dir": "down",
-     "strength": 1,
-     "call": "mild short bias",
-     "reason": "same hit as gold, only bigger (eased by self-check)",
-     "record": "NOT TESTED - no history to judge this on"
-    },
-    {
-     "label": "OIL",
-     "arrow": "\u2193",
-     "dir": "down",
-     "strength": 1,
-     "call": "mild short bias",
-     "reason": "only indirectly, via slower growth",
-     "record": "NOT TESTED - no history to judge this on"
-    }
-   ],
-   "snap": "NOW  Gold 3,682 (+1.2%)   Silver 44.18 (+2.3%)   WTI 84.10 (+1.2%)   DXY 104.31 (+0.3%)   US10Y 4.94 (+1.8%)",
    "reality": "",
    "flip": "a weak US jobs or inflation number takes this straight back off"
   }
