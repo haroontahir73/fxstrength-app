@@ -1,5 +1,61 @@
 [
  {
+  "when": "05 Dec 20:56 UTC",
+  "iso": "2026-12-05T20:56:14.833361+00:00",
+  "cat": "oil_supply_tight",
+  "title": "OIL STRONG LONG | OIL - supply getting tighter",
+  "body": "\ud83d\udee2 OIL \u2014 supply getting tighter\n\nIran claims 5 oil tankers exploded while trying to transit the Strait of Hormuz - WRTV  (WRTV)\n\nWHY: Fewer barrels reaching the market than people expected. Buyers chase what is left, so the price goes up.\n\nGOLD   \u2192    no clean read - the inflation-hedge step does not hold up in the data\nSILVER \u2192    no clean read - measured against the call\nOIL    \u2191\u2191\u2191  STRONG \u2014 go hunt longs - the direct hit\n        [CONFIDENT - right 63% of 54 past cases]\n\nNOW  Gold 3,783 (+0.3%)   Silver 46.12 (+0.4%)   WTI 83.15 (-1.4%)   DXY 104.94 (-0.1%)   US10Y 5.02 (-1.1%)\n^ MARKETS ARE SHUT - that is the last close, not a live price. Expect a gap in this direction when they reopen Sunday 22:00 UTC.\n\nFLIP: if the disruption turns out to be small or short, it fades within days",
+  "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOUGtwLWV5T1FCbUw2VnV0WDJlbEFPenI4R09mUzNPdHhVMkJuaUt2eGVnZnozbUd4cVZZZDdETEZLdndqNEg0SWtUSjFDdlJVT2laeW5Uc2RKRXN3M20tNVlXT0lKb3FvLWRudDJ6YmRxUW14YVdKOW56Y1hFSHhXNnJxOXBKcVk4TGNQalFQckJldU1XRjRxdVNfWWlJZkk?oc=5",
+  "talk": false,
+  "pushed": true,
+  "queued_for_retry": false,
+  "push_error": "",
+  "px": {
+   "Gold": 3783.3,
+   "Silver": 46.123,
+   "WTI": 83.15
+  },
+  "parts": {
+   "emoji": "\ud83d\udee2",
+   "label": "OIL \u2014 supply getting tighter",
+   "headline": "Iran claims 5 oil tankers exploded while trying to transit the Strait of Hormuz - WRTV",
+   "src": "WRTV",
+   "why": "Fewer barrels reaching the market than people expected. Buyers chase what is left, so the price goes up.",
+   "leans": [
+    {
+     "label": "GOLD",
+     "arrow": "\u2192",
+     "dir": "flat",
+     "strength": 0,
+     "call": "no clean read",
+     "reason": "the inflation-hedge step does not hold up in the data",
+     "record": ""
+    },
+    {
+     "label": "SILVER",
+     "arrow": "\u2192",
+     "dir": "flat",
+     "strength": 0,
+     "call": "no clean read",
+     "reason": "measured against the call",
+     "record": ""
+    },
+    {
+     "label": "OIL",
+     "arrow": "\u2191\u2191\u2191",
+     "dir": "up",
+     "strength": 3,
+     "call": "STRONG \u2014 go hunt longs",
+     "reason": "the direct hit",
+     "record": "CONFIDENT - right 63% of 54 past cases"
+    }
+   ],
+   "snap": "NOW  Gold 3,783 (+0.3%)   Silver 46.12 (+0.4%)   WTI 83.15 (-1.4%)   DXY 104.94 (-0.1%)   US10Y 5.02 (-1.1%)",
+   "reality": "",
+   "flip": "if the disruption turns out to be small or short, it fades within days"
+  }
+ },
+ {
   "when": "05 Dec 18:59 UTC",
   "iso": "2026-12-05T18:59:08.933193+00:00",
   "cat": "oil_supply_tight",
@@ -3301,62 +3357,6 @@
    "snap": "NOW  Gold 3,642 (-0.6%)   Silver 43.40 (+1.1%)   WTI 83.05 (+0.8%)   DXY 104.37 (-0.0%)   US10Y 4.92 (-0.3%)",
    "reality": "",
    "flip": "a weak US jobs or inflation number takes this straight back off"
-  }
- },
- {
-  "when": "01 Dec 02:37 UTC",
-  "iso": "2026-12-01T02:37:05.070133+00:00",
-  "cat": "oil_supply_tight",
-  "title": "OIL STRONG LONG | OIL - supply getting tighter",
-  "body": "\ud83d\udee2 OIL \u2014 supply getting tighter\n\nOil edges higher as Strait of Hormuz attacks fuel supply disruption fears - Business Standard  (Business Standard)\n\nWHY: Fewer barrels reaching the market than people expected. Buyers chase what is left, so the price goes up.\n\nGOLD   \u2192    no clean read - the inflation-hedge step does not hold up in the data\nSILVER \u2192    no clean read - measured against the call\nOIL    \u2191\u2191\u2191  STRONG \u2014 go hunt longs - the direct hit\n        [CONFIDENT - right 63% of 54 past cases]\n\nNOW  Gold 3,630 (-1.0%)   Silver 43.21 (+0.7%)   WTI 82.89 (+0.6%)   DXY 104.38 (-0.0%)   US10Y 4.92 (-0.3%)\n\nFLIP: if the disruption turns out to be small or short, it fades within days",
-  "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPbVFoQ0NsNnhXSVlHU0NPVXRDdlZLcXNSOTloYV92ODhEUXlFRnRhQXlCV0pXYV9WOFhqWGY0VzNXWGpab1BkTTgyX3QxS3hybVZDbTZMZXRvQ0ZBR3dBZ3kyWENaUWhQUzl1bFFwQ21TRFM1N0c2NUJCZW13ZXNtRUFrRnk1YWtJYVZtQWFIUjE4S1BsbFo2TmR2bUlCZDV5TTZhR29BTTFIRzdvNHJjYkM2Yi1ULVo0dlRWcEE0ZDkzZmhSaGhSRnBuZE9ZbzFjaEpncNIB2gFBVV95cUxQRHlKeDlTajNWU3FtTHk4S3c4VnZwaTRRZHlDYzNBS0JqdHNkOXBkUHAyNlVqSDZRYTVOLXozanRLclg3cjVjajJHOGtjTzZyWndlZGNXOXdzMHdnSnNJN1drX2U3cDRvMXBfek1fOEFMWG8yUDhKR0dZdUd4ZjMzd1N0NllnWFB1eElYS2pqZ3RaMDdLQ3FCWmVEbXVzN1h4V2hOU2pKMHdiRzJ0WkN6M0xmZDM4LXp1WUdOWktmWmdfOG9nUExQTmMwY0pvd1BEUnZ3enhQem43dw?oc=5",
-  "talk": false,
-  "pushed": true,
-  "queued_for_retry": false,
-  "push_error": "",
-  "px": {
-   "Gold": 3630.2,
-   "Silver": 43.21,
-   "WTI": 82.89
-  },
-  "parts": {
-   "emoji": "\ud83d\udee2",
-   "label": "OIL \u2014 supply getting tighter",
-   "headline": "Oil edges higher as Strait of Hormuz attacks fuel supply disruption fears - Business Standard",
-   "src": "Business Standard",
-   "why": "Fewer barrels reaching the market than people expected. Buyers chase what is left, so the price goes up.",
-   "leans": [
-    {
-     "label": "GOLD",
-     "arrow": "\u2192",
-     "dir": "flat",
-     "strength": 0,
-     "call": "no clean read",
-     "reason": "the inflation-hedge step does not hold up in the data",
-     "record": ""
-    },
-    {
-     "label": "SILVER",
-     "arrow": "\u2192",
-     "dir": "flat",
-     "strength": 0,
-     "call": "no clean read",
-     "reason": "measured against the call",
-     "record": ""
-    },
-    {
-     "label": "OIL",
-     "arrow": "\u2191\u2191\u2191",
-     "dir": "up",
-     "strength": 3,
-     "call": "STRONG \u2014 go hunt longs",
-     "reason": "the direct hit",
-     "record": "CONFIDENT - right 63% of 54 past cases"
-    }
-   ],
-   "snap": "NOW  Gold 3,630 (-1.0%)   Silver 43.21 (+0.7%)   WTI 82.89 (+0.6%)   DXY 104.38 (-0.0%)   US10Y 4.92 (-0.3%)",
-   "reality": "",
-   "flip": "if the disruption turns out to be small or short, it fades within days"
   }
  }
 ]
