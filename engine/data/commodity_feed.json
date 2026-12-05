@@ -1,5 +1,61 @@
 [
  {
+  "when": "05 Dec 04:44 UTC",
+  "iso": "2026-12-05T04:44:36.491383+00:00",
+  "cat": "oil_supply_tight",
+  "title": "OIL STRONG LONG | OIL - supply getting tighter",
+  "body": "\ud83d\udee2 OIL \u2014 supply getting tighter\n\nIRGC Navy reports damage to three oil tankers in Strait of Hormuz - ABNA English  (ABNA English)\n\nWHY: Fewer barrels reaching the market than people expected. Buyers chase what is left, so the price goes up.\n\nGOLD   \u2192    no clean read - the inflation-hedge step does not hold up in the data\nSILVER \u2192    no clean read - measured against the call\nOIL    \u2191\u2191\u2191  STRONG \u2014 go hunt longs - the direct hit\n        [CONFIDENT - right 63% of 54 past cases]\n\nNOW  Gold 3,783 (+0.3%)   Silver 46.12 (+0.4%)   WTI 83.07 (-1.5%)   DXY 104.94 (-0.1%)   US10Y 5.02 (-1.1%)\n^ MARKETS ARE SHUT - that is the last close, not a live price. Expect a gap in this direction when they reopen Sunday 22:00 UTC.\n\nFLIP: if the disruption turns out to be small or short, it fades within days",
+  "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPTUZDaVFOMmxzT0UtU2J0Ri1aWEcyU1RRLS1HU3NjYldDLXN1UC1GU0FPTHd1cnVjdnJLa0YtcEhwa0RTdm5Td3hDaHV6UkI1MlRzYzczN29lS001UzNCcTZCS25yUURlcUc0VkVZZ1FtN0szN1hTVklDOFJoam53UVJQMllPNm90dUxQTjE5MS1jbUh1Z0JLUGJCZ0Y0azRSTlE?oc=5",
+  "talk": false,
+  "pushed": true,
+  "queued_for_retry": false,
+  "push_error": "",
+  "px": {
+   "Gold": 3783.3,
+   "Silver": 46.123,
+   "WTI": 83.07
+  },
+  "parts": {
+   "emoji": "\ud83d\udee2",
+   "label": "OIL \u2014 supply getting tighter",
+   "headline": "IRGC Navy reports damage to three oil tankers in Strait of Hormuz - ABNA English",
+   "src": "ABNA English",
+   "why": "Fewer barrels reaching the market than people expected. Buyers chase what is left, so the price goes up.",
+   "leans": [
+    {
+     "label": "GOLD",
+     "arrow": "\u2192",
+     "dir": "flat",
+     "strength": 0,
+     "call": "no clean read",
+     "reason": "the inflation-hedge step does not hold up in the data",
+     "record": ""
+    },
+    {
+     "label": "SILVER",
+     "arrow": "\u2192",
+     "dir": "flat",
+     "strength": 0,
+     "call": "no clean read",
+     "reason": "measured against the call",
+     "record": ""
+    },
+    {
+     "label": "OIL",
+     "arrow": "\u2191\u2191\u2191",
+     "dir": "up",
+     "strength": 3,
+     "call": "STRONG \u2014 go hunt longs",
+     "reason": "the direct hit",
+     "record": "CONFIDENT - right 63% of 54 past cases"
+    }
+   ],
+   "snap": "NOW  Gold 3,783 (+0.3%)   Silver 46.12 (+0.4%)   WTI 83.07 (-1.5%)   DXY 104.94 (-0.1%)   US10Y 5.02 (-1.1%)",
+   "reality": "",
+   "flip": "if the disruption turns out to be small or short, it fades within days"
+  }
+ },
+ {
   "when": "05 Dec 04:08 UTC",
   "iso": "2026-12-05T04:08:53.502735+00:00",
   "cat": "geo_escalation",
@@ -3301,62 +3357,6 @@
    "snap": "NOW  Gold 3,682 (+1.2%)   Silver 44.18 (+2.3%)   WTI 84.10 (+1.2%)   DXY 104.31 (+0.3%)   US10Y 4.94 (+1.8%)",
    "reality": "",
    "flip": "a weak US jobs or inflation number takes this straight back off"
-  }
- },
- {
-  "when": "30 Nov 10:37 UTC",
-  "iso": "2026-11-30T10:37:01.749890+00:00",
-  "cat": "geo_escalation",
-  "title": "OIL STRONG LONG | GEOPOLITICS - escalation",
-  "body": "\ud83d\udea8 GEOPOLITICS \u2014 escalation\n\nIran live updates: CENTCOM claims strike on Iranian minelaying drone - KVNU News Talk  (KVNU News Talk)\n\nWHY: War scares people into buying safety, and it threatens the supply of oil coming out of the region.\n\nGOLD   \u2191    mild long bias - the classic panic buy\n        [often right (61% of 83) but the move is tiny]\nSILVER \u2192    no clean read - no measurable edge - it is half an industrial metal\nOIL    \u2191\u2191\u2191  STRONG \u2014 go hunt longs - supply at risk = price up fast\n        [CONFIDENT - right 63% of 83 past cases]\n\nNOW  Gold 3,682 (+1.2%)   Silver 44.18 (+2.3%)   WTI 84.10 (+1.2%)   DXY 104.31 (+0.3%)   US10Y 4.94 (+1.8%)\n\nFLIP: any hint of a ceasefire and the whole premium comes straight out",
-  "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNelB5NlV2Q1lrZGlGYzBuQmtmQ0s1QmlXaFhycnVWTzJhSFpDd2FvRm50eVBvOVB6aE5lY2JkQ0F5a2ZDaXhNNlJRUEhzRGw5QnFCWkZBZWRkMGU5TDNvQzQ2akR1RVhIQjZ5QWs0ZThOT0VOeXNBcHlzcVVWTXBpazdJZzlfanMtbGo1TWJRQjJYM3M?oc=5",
-  "talk": false,
-  "pushed": true,
-  "queued_for_retry": false,
-  "push_error": "",
-  "px": {
-   "Gold": 3682.5,
-   "Silver": 44.18,
-   "WTI": 84.1
-  },
-  "parts": {
-   "emoji": "\ud83d\udea8",
-   "label": "GEOPOLITICS \u2014 escalation",
-   "headline": "Iran live updates: CENTCOM claims strike on Iranian minelaying drone - KVNU News Talk",
-   "src": "KVNU News Talk",
-   "why": "War scares people into buying safety, and it threatens the supply of oil coming out of the region.",
-   "leans": [
-    {
-     "label": "GOLD",
-     "arrow": "\u2191",
-     "dir": "up",
-     "strength": 1,
-     "call": "mild long bias",
-     "reason": "the classic panic buy",
-     "record": "often right (61% of 83) but the move is tiny"
-    },
-    {
-     "label": "SILVER",
-     "arrow": "\u2192",
-     "dir": "flat",
-     "strength": 0,
-     "call": "no clean read",
-     "reason": "no measurable edge - it is half an industrial metal",
-     "record": ""
-    },
-    {
-     "label": "OIL",
-     "arrow": "\u2191\u2191\u2191",
-     "dir": "up",
-     "strength": 3,
-     "call": "STRONG \u2014 go hunt longs",
-     "reason": "supply at risk = price up fast",
-     "record": "CONFIDENT - right 63% of 83 past cases"
-    }
-   ],
-   "snap": "NOW  Gold 3,682 (+1.2%)   Silver 44.18 (+2.3%)   WTI 84.10 (+1.2%)   DXY 104.31 (+0.3%)   US10Y 4.94 (+1.8%)",
-   "reality": "",
-   "flip": "any hint of a ceasefire and the whole premium comes straight out"
   }
  }
 ]
