@@ -1,5 +1,61 @@
 [
  {
+  "when": "05 Dec 04:08 UTC",
+  "iso": "2026-12-05T04:08:53.502735+00:00",
+  "cat": "geo_escalation",
+  "title": "OIL STRONG LONG | GEOPOLITICS - escalation",
+  "body": "\ud83d\udea8 GEOPOLITICS \u2014 escalation\n\nTrump claims US blockade has brought Iran's oil exports to zero - Madhyamam  (Madhyamam)\n\nWHY: War scares people into buying safety, and it threatens the supply of oil coming out of the region.\n\nGOLD   \u2191    mild long bias - the classic panic buy\n        [often right (61% of 83) but the move is tiny]\nSILVER \u2192    no clean read - no measurable edge - it is half an industrial metal\nOIL    \u2191\u2191\u2191  STRONG \u2014 go hunt longs - supply at risk = price up fast\n        [CONFIDENT - right 63% of 83 past cases]\n\nNOW  Gold 3,820 (+1.3%)   Silver 46.50 (+1.2%)   WTI 83.07 (-1.5%)   DXY 104.94 (-0.1%)   US10Y 5.02 (-1.1%)\n^ MARKETS ARE SHUT - that is the last close, not a live price. Expect a gap in this direction when they reopen Sunday 22:00 UTC.\n\nFLIP: any hint of a ceasefire and the whole premium comes straight out",
+  "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNSVNxYTBHUnFfd1pPa3FncHFhd0hIN2NNQ0YwclNFZVppa3I0TDJ5Sk9UeGdNUnZmWXViTF9WUjVCQ0Rpd2ZxRWw5czJFZXNMdHF6UnhncUJ3TzdGZHE1dkxtaE1JRXpaVXlKTHVzcVdPQ0gyRVFzZGI4VlUwYk1KR0FEWm9GMXRzUnVNNl9JSXJTc1BNRmpYTmtfV1dLa3hiUjFaQ0ZxZ9IBrAFBVV95cUxQVzZzWWJ4ZU5CbHM0b2xNWV9ya1JKRVRvWXhxZ1lvX2dWLVVoTTU0RlNBNzVkOFZPNEdlZVBNQmxFbUF1ektDZG9SQzlYTm1qd0YydlZZakJXd3lWUkJRRUhFWll1bW5iampnbWhPNHAwckNCZGwzb3VYbWkzM0FxdTdZSlpZZTB1ZGNZUEtjSThOdkJDWDVyZUVzZjVJcU5FNndfZDRKSzQ3WDFE?oc=5",
+  "talk": false,
+  "pushed": true,
+  "queued_for_retry": false,
+  "push_error": "",
+  "px": {
+   "Gold": 3820.1,
+   "Silver": 46.5,
+   "WTI": 83.07
+  },
+  "parts": {
+   "emoji": "\ud83d\udea8",
+   "label": "GEOPOLITICS \u2014 escalation",
+   "headline": "Trump claims US blockade has brought Iran's oil exports to zero - Madhyamam",
+   "src": "Madhyamam",
+   "why": "War scares people into buying safety, and it threatens the supply of oil coming out of the region.",
+   "leans": [
+    {
+     "label": "GOLD",
+     "arrow": "\u2191",
+     "dir": "up",
+     "strength": 1,
+     "call": "mild long bias",
+     "reason": "the classic panic buy",
+     "record": "often right (61% of 83) but the move is tiny"
+    },
+    {
+     "label": "SILVER",
+     "arrow": "\u2192",
+     "dir": "flat",
+     "strength": 0,
+     "call": "no clean read",
+     "reason": "no measurable edge - it is half an industrial metal",
+     "record": ""
+    },
+    {
+     "label": "OIL",
+     "arrow": "\u2191\u2191\u2191",
+     "dir": "up",
+     "strength": 3,
+     "call": "STRONG \u2014 go hunt longs",
+     "reason": "supply at risk = price up fast",
+     "record": "CONFIDENT - right 63% of 83 past cases"
+    }
+   ],
+   "snap": "NOW  Gold 3,820 (+1.3%)   Silver 46.50 (+1.2%)   WTI 83.07 (-1.5%)   DXY 104.94 (-0.1%)   US10Y 5.02 (-1.1%)",
+   "reality": "",
+   "flip": "any hint of a ceasefire and the whole premium comes straight out"
+  }
+ },
+ {
   "when": "05 Dec 03:52 UTC",
   "iso": "2026-12-05T03:52:36.602885+00:00",
   "cat": "geo_escalation",
@@ -3301,62 +3357,6 @@
    "snap": "NOW  Gold 3,682 (+1.2%)   Silver 44.18 (+2.3%)   WTI 84.10 (+1.2%)   DXY 104.31 (+0.3%)   US10Y 4.94 (+1.8%)",
    "reality": "",
    "flip": "any hint of a ceasefire and the whole premium comes straight out"
-  }
- },
- {
-  "when": "30 Nov 10:30 UTC",
-  "iso": "2026-11-30T10:30:24.944211+00:00",
-  "cat": "silver_squeeze",
-  "title": "SILVER STRONG LONG | SILVER - physical squeeze",
-  "body": "\u26a1 SILVER \u2014 physical squeeze\n\nFinancialJuice: IEA's Birol: Don\u2019t expect a physical shortage on gas.\n\nWHY: There is not enough real silver where it is needed. Anyone who sold silver they do not hold has to buy it back fast, which forces the price up.\n\nGOLD   \u2191    mild long bias - gets pulled along\n        [NOT TESTED - no history to judge this on]\nSILVER \u2191\u2191\u2191  STRONG \u2014 go hunt longs - this is silver's own violent move\n        [NOT TESTED - no history to judge this on]\nOIL    \u2192    no clean read\n\nNOW  Gold 3,681 (+1.1%)   Silver 44.15 (+2.3%)   WTI 83.93 (+1.0%)   DXY 104.33 (+0.3%)   US10Y 4.94 (+1.8%)\n\nFLIP: squeezes end abruptly and give most of it back \u2014 do not chase late",
-  "link": "https://www.financialjuice.com/News/9872561/IEAs-Birol-Dont-expect-a-physical-shortage-on-gas.aspx?xy=rss",
-  "talk": false,
-  "pushed": true,
-  "queued_for_retry": false,
-  "push_error": "",
-  "px": {
-   "Gold": 3680.6,
-   "Silver": 44.15,
-   "WTI": 83.93
-  },
-  "parts": {
-   "emoji": "\u26a1",
-   "label": "SILVER \u2014 physical squeeze",
-   "headline": "FinancialJuice: IEA's Birol: Don\u2019t expect a physical shortage on gas.",
-   "src": "",
-   "why": "There is not enough real silver where it is needed. Anyone who sold silver they do not hold has to buy it back fast, which forces the price up.",
-   "leans": [
-    {
-     "label": "GOLD",
-     "arrow": "\u2191",
-     "dir": "up",
-     "strength": 1,
-     "call": "mild long bias",
-     "reason": "gets pulled along",
-     "record": "NOT TESTED - no history to judge this on"
-    },
-    {
-     "label": "SILVER",
-     "arrow": "\u2191\u2191\u2191",
-     "dir": "up",
-     "strength": 3,
-     "call": "STRONG \u2014 go hunt longs",
-     "reason": "this is silver's own violent move",
-     "record": "NOT TESTED - no history to judge this on"
-    },
-    {
-     "label": "OIL",
-     "arrow": "\u2192",
-     "dir": "flat",
-     "strength": 0,
-     "call": "no clean read",
-     "reason": "",
-     "record": ""
-    }
-   ],
-   "snap": "NOW  Gold 3,681 (+1.1%)   Silver 44.15 (+2.3%)   WTI 83.93 (+1.0%)   DXY 104.33 (+0.3%)   US10Y 4.94 (+1.8%)",
-   "reality": "",
-   "flip": "squeezes end abruptly and give most of it back \u2014 do not chase late"
   }
  }
 ]
