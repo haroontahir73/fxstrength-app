@@ -35,5 +35,18 @@
    "excess": -12.3,
    "why": "excess -12.3pp over 20 calls"
   }
+ ],
+ "rates_down.gold": [
+  {
+   "at": "2026-12-06T23:26:39.066856+00:00",
+   "action": "downgrade",
+   "drop_before": 0,
+   "drop_after": 1,
+   "n": 20,
+   "hit": 25.0,
+   "base": 46.3,
+   "excess": -21.3,
+   "why": "excess -21.3pp over 20 calls"
+  }
  ]
 }

@@ -16,5 +16,15 @@
   "at": "2026-10-30T10:28:34.743347+00:00",
   "direction": "downgraded",
   "prev_n": null
+ },
+ "rates_down.gold": {
+  "drop": 1,
+  "n": 20,
+  "hit": 25.0,
+  "base": 46.3,
+  "excess": -21.3,
+  "at": "2026-12-06T23:26:39.066832+00:00",
+  "direction": "downgraded",
+  "prev_n": null
  }
 }
