@@ -1,5 +1,61 @@
 [
  {
+  "when": "06 Dec 17:12 UTC",
+  "iso": "2026-12-06T17:12:17.165882+00:00",
+  "cat": "rates_down",
+  "title": "TALK | GOLD LONG | FED - leaning toward rate cuts",
+  "body": "\ud83d\udcb8 FED \u2014 leaning toward rate cuts\n\nTrump calls for a 'giant' Fed rate cut this week - TradingView  (TradingView)\n\n^ This is TALK, not something that has happened yet. Conviction cut one notch.\n\nWHY: Lower US rates mean cash pays you less, so holding gold costs you nothing in lost interest. The dollar usually weakens too, and everything priced in dollars gets cheaper for the rest of the world.\n\nGOLD   \u2191\u2191   look for longs - cheaper money is gold's best friend (talk, not action yet)\n        [NOT TESTED - no history to judge this on]\nSILVER \u2191    mild long bias - follows gold up, only harder (eased by self-check) (talk, not action yet)\n        [NOT TESTED - no history to judge this on]\nOIL    \u2191    mild long bias - weaker dollar + a bit more growth\n        [NOT TESTED - no history to judge this on]\n\nNOW  Gold 3,783 (+0.3%)   Silver 46.12 (+0.4%)   WTI 83.15 (-1.4%)   DXY 104.94 (-0.1%)   US10Y 5.02 (-1.1%)\n^ MARKETS ARE SHUT - that is the last close, not a live price. Expect a gap in this direction when they reopen Sunday 22:00 UTC.\n\nFLIP: a hot inflation print would kill the cut hopes",
+  "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQa01QdEVaNUNibHlMamEzeE8zUGJUYzNDNmJjR0N0ajh6Y09CZzM4MFpXcDJjQ0xSV3JsemdLdzNXQ2JNclQ2TThkYUwxVjVwcHQ1bzlFUG14eFl3bmdFUDB3RWRYeDNqLUFCNlY0bUVCaXF3ZkxZRDlmc3JNc3pVMGNKSDFjNGhrdUdfMngybzJfeTh6RGViOXlYWTd1U25TbUE0QWh0MHVYenM0alE?oc=5",
+  "talk": true,
+  "pushed": true,
+  "queued_for_retry": false,
+  "push_error": "",
+  "px": {
+   "Gold": 3783.3,
+   "Silver": 46.123,
+   "WTI": 83.15
+  },
+  "parts": {
+   "emoji": "\ud83d\udcb8",
+   "label": "FED \u2014 leaning toward rate cuts",
+   "headline": "Trump calls for a 'giant' Fed rate cut this week - TradingView",
+   "src": "TradingView",
+   "why": "Lower US rates mean cash pays you less, so holding gold costs you nothing in lost interest. The dollar usually weakens too, and everything priced in dollars gets cheaper for the rest of the world.",
+   "leans": [
+    {
+     "label": "GOLD",
+     "arrow": "\u2191\u2191",
+     "dir": "up",
+     "strength": 2,
+     "call": "look for longs",
+     "reason": "cheaper money is gold's best friend (talk, not action yet)",
+     "record": "NOT TESTED - no history to judge this on"
+    },
+    {
+     "label": "SILVER",
+     "arrow": "\u2191",
+     "dir": "up",
+     "strength": 1,
+     "call": "mild long bias",
+     "reason": "follows gold up, only harder (eased by self-check) (talk, not action yet)",
+     "record": "NOT TESTED - no history to judge this on"
+    },
+    {
+     "label": "OIL",
+     "arrow": "\u2191",
+     "dir": "up",
+     "strength": 1,
+     "call": "mild long bias",
+     "reason": "weaker dollar + a bit more growth",
+     "record": "NOT TESTED - no history to judge this on"
+    }
+   ],
+   "snap": "NOW  Gold 3,783 (+0.3%)   Silver 46.12 (+0.4%)   WTI 83.15 (-1.4%)   DXY 104.94 (-0.1%)   US10Y 5.02 (-1.1%)",
+   "reality": "",
+   "flip": "a hot inflation print would kill the cut hopes"
+  }
+ },
+ {
   "when": "06 Dec 16:33 UTC",
   "iso": "2026-12-06T16:33:04.632477+00:00",
   "cat": "geo_escalation",
@@ -3301,62 +3357,6 @@
    "snap": "NOW  Gold 3,634 (-0.9%)   Silver 43.41 (+1.1%)   WTI 86.35 (+4.8%)   DXY 104.71 (+0.3%)   US10Y 5.05 (+2.6%)",
    "reality": "",
    "flip": "if the disruption turns out to be small or short, it fades within days"
-  }
- },
- {
-  "when": "01 Dec 18:01 UTC",
-  "iso": "2026-12-01T18:01:56.991590+00:00",
-  "cat": "geo_escalation",
-  "title": "OIL STRONG LONG | GEOPOLITICS - escalation",
-  "body": "\ud83d\udea8 GEOPOLITICS \u2014 escalation\n\nAP report: Netanyahu backed off from striking Iran after failing to get U.S. support, officials say - PBS  (PBS)\n\nWHY: War scares people into buying safety, and it threatens the supply of oil coming out of the region.\n\nGOLD   \u2191    mild long bias - the classic panic buy\n        [often right (61% of 83) but the move is tiny]\nSILVER \u2192    no clean read - no measurable edge - it is half an industrial metal\nOIL    \u2191\u2191\u2191  STRONG \u2014 go hunt longs - supply at risk = price up fast\n        [CONFIDENT - right 63% of 83 past cases]\n\nNOW  Gold 3,630 (-1.0%)   Silver 43.37 (+1.0%)   WTI 85.95 (+4.3%)   DXY 104.69 (+0.3%)   US10Y 5.05 (+2.6%)\n\nFLIP: any hint of a ceasefire and the whole premium comes straight out",
-  "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQdW9kRTR1RzZIUS1oOVJrNnJGcXVab25xSHNodWg0NkRnajJrUk9YdkRRUXdENG5FaFlLQlk4bGtOREhGRFpULXV1TlRQYnpNRVU0VU5td3J1dW1RN3JRUVVIOExfVXNKTGFtdThIUkFFNDNNODNEM1FNdVYta05yZTdOekJiaFFqSHZSeE1KT0FDTXZYRkRJZGp5RHN6RjhQN1U0WXNsa0FjeGtkNGRIbjVLUWhyR3pRbklsSC00Z0hZTll2UnVpbGNSSdIB0AFBVV95cUxQcTFrY2tHRWdtSy1aeXVydmhjRnpsaGR5ZnYyU3pWbkhrU1c5Y2hEQ3lxTWZJMjRlTGxYeFczVUZWblltR01Gcm9EZWZYMEstLUtPMmFEd1lleFJrc19MUU1QZDBNMjBVN1Rkd3dJNDE2UUZ1SVVWVy1pZkZaMHl6b2hzeHRxR1FjeTFPMHlPeEsxOHNYd1VzSWZWd0wzSU1FSW56cUx4S2JnV2pPOW1pQUhEZ2w0ZFRYSGxhdGYtNE9MMTRDcVltNDNNVFBCVjRR?oc=5",
-  "talk": false,
-  "pushed": true,
-  "queued_for_retry": false,
-  "push_error": "",
-  "px": {
-   "Gold": 3630.1,
-   "Silver": 43.365,
-   "WTI": 85.95
-  },
-  "parts": {
-   "emoji": "\ud83d\udea8",
-   "label": "GEOPOLITICS \u2014 escalation",
-   "headline": "AP report: Netanyahu backed off from striking Iran after failing to get U.S. support, officials say - PBS",
-   "src": "PBS",
-   "why": "War scares people into buying safety, and it threatens the supply of oil coming out of the region.",
-   "leans": [
-    {
-     "label": "GOLD",
-     "arrow": "\u2191",
-     "dir": "up",
-     "strength": 1,
-     "call": "mild long bias",
-     "reason": "the classic panic buy",
-     "record": "often right (61% of 83) but the move is tiny"
-    },
-    {
-     "label": "SILVER",
-     "arrow": "\u2192",
-     "dir": "flat",
-     "strength": 0,
-     "call": "no clean read",
-     "reason": "no measurable edge - it is half an industrial metal",
-     "record": ""
-    },
-    {
-     "label": "OIL",
-     "arrow": "\u2191\u2191\u2191",
-     "dir": "up",
-     "strength": 3,
-     "call": "STRONG \u2014 go hunt longs",
-     "reason": "supply at risk = price up fast",
-     "record": "CONFIDENT - right 63% of 83 past cases"
-    }
-   ],
-   "snap": "NOW  Gold 3,630 (-1.0%)   Silver 43.37 (+1.0%)   WTI 85.95 (+4.3%)   DXY 104.69 (+0.3%)   US10Y 5.05 (+2.6%)",
-   "reality": "",
-   "flip": "any hint of a ceasefire and the whole premium comes straight out"
   }
  }
 ]
