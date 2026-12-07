@@ -1948,7 +1948,7 @@ def seasonality_panel():
     most of the reason the walk-forward result above is what it is.</p>
     {block("fx", "Currency pairs", "28 crosses of the eight majors, quoted the way the market quotes them.")}
     {block("commodity", "Metals &amp; energy", "Front-month futures &mdash; the same contracts the commodity track scores.")}
-    {block("index", "Equity indices", "The clearest seasonal pattern on the desk, which is why it earns a scoring leg on the Indices tab and not on the FX board.")}
+    {block("index", "Equity indices", "The clearest seasonal pattern on the desk.")}
   </section>"""
 
 
