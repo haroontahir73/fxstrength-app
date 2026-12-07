@@ -195,14 +195,14 @@ td.num{text-align:right;font-variant-numeric:tabular-nums}
 /* A merged tab stacks two or three sections. Give them a divider so the seam is obvious and
    the reader knows where one subject ends and the next begins. */
 .panel > section + section{border-top:1px solid var(--line);padding-top:26px}
-/* Phone: every tab visible at once as a grid of buttons, three per row, so nothing has to be
+/* Phone: every tab visible at once as a grid of small buttons, four per row, so nothing has to be
    scrolled sideways to be found (the owner's choice over a one-line scrolling strip). */
 @media (max-width:720px){
-  .tabs{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:6px;border-bottom:none}
-  .tabs label{padding:9px 4px;font-size:13.5px;line-height:1.2;text-align:center;
-    white-space:normal;margin-bottom:0;border:1px solid var(--line);border-radius:8px;
+  .tabs{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:4px;border-bottom:none}
+  .tabs label{padding:5px 2px;font-size:11.5px;line-height:1.15;text-align:center;
+    white-space:normal;margin-bottom:0;border:1px solid var(--line);border-radius:6px;
     background:var(--surface);color:var(--ink2);display:flex;align-items:center;
-    justify-content:center;min-height:40px}
+    justify-content:center;min-height:30px}
   #tab-cot:checked~.tabs label[for="tab-cot"],
   #tab-rtl:checked~.tabs label[for="tab-rtl"],
   #tab-oi:checked~.tabs label[for="tab-oi"],
