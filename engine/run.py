@@ -144,15 +144,23 @@ def run(mode):
     print("Calendar:")
     cal = fetch_calendar.main()
 
-    # Policy rates move rarely and cost several paged calls, so refresh at most every 3 days.
+    # Policy rates move rarely and cost six paged calls, so they are not fetched every run:
+    # daily, the same run a decision lands on the calendar (a Fed move must not wait days),
+    # and every 2 h while the last fetch had to carry a rate from the cache.
     rfile = DATA / "rates.json"
-    stale = True
+    stale, why = True, "no cache"
     if rfile.exists():
         rates = json.loads(rfile.read_text(encoding="utf-8"))
-        age = (now - dt.datetime.fromisoformat(rates["fetched_at"])).days
-        stale = age >= 3 or mode == "cot"
+        fetched = dt.datetime.fromisoformat(rates["fetched_at"])
+        age_h = (now - fetched).total_seconds() / 3600
+        new = fetch_rates.decisions_since(cal, fetched)
+        reasons = [r for r, hit in (
+            ("daily refresh", age_h >= 24), ("cot mode", mode == "cot"),
+            (f"new decision: {', '.join(new)}", bool(new)),
+            ("last fetch carried rates", bool(rates.get("degraded")) and age_h >= 2)) if hit]
+        stale, why = bool(reasons), "; ".join(reasons)
     if stale:
-        print("Policy rates:")
+        print(f"Policy rates: ({why})")
         rates = fetch_rates.main()
         print("  " + "  ".join(f"{c} {d['rate']}" for c, d in rates["currencies"].items()
                                if d.get("rate") is not None))
