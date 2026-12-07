@@ -303,6 +303,37 @@ def test_arrows_and_render():
               cm.band(score)[1] == label)
 
 
+def test_live_layer():
+    g = "live MT4 layer"
+    now = T("2026-12-07T05:45:00")
+    with tempfile.TemporaryDirectory() as d:
+        snap = cm.load(now=now, fetch=lambda: (_board(), {}), cache=Path(d) / "cm.json")
+    off = cm.render(snap, now=now, live_url="")
+    check(g, "no live URL -> Yahoo table only, no script", "<script" not in off
+          and "cms-live" not in off and off.count('<td class="csm-ccy">') == 8)
+    url = "https://fxstrength-live-default-rtdb.europe-west1.firebasedatabase.app"
+    on = cm.render(snap, now=now, live_url=url)
+    check(g, "live URL -> live table, status line and script", all(
+        x in on for x in ('id="cms-live" hidden', 'id="cms-status"', "<script", "EventSource")))
+    check(g, "Yahoo table is kept underneath as the fallback",
+          'id="cms-yahoo"' in on and on.split('id="cms-yahoo"')[1].split("<script")[0]
+          .count('<td class="csm-ccy">') == 8)
+    check(g, "reads <url>/csm/live.json", f'"{url}"' in on and "/csm/live.json" in on)
+    check(g, "offline wording is there for the page to use", "MT4 offline" in on
+          and "MT4 not connected" in on)
+    check(g, "stale window is the configured one", f"STALE={cm.LIVE_STALE_S * 1000}" in on)
+    check(g, "old firebaseio.com URLs accepted", cm.valid_live_url("https://my-db.firebaseio.com"))
+    for bad in ("http://my-db.firebaseio.com", "https://evil.example.com",
+                "https://x.firebaseio.com/\"</script>", "javascript:alert(1)",
+                "https://x.firebaseio.com.evil.com"):
+        check(g, f"rejected: {bad[:40]}", not cm.valid_live_url(bad)
+              and "<script" not in cm.render(snap, now=now, live_url=bad))
+    check(g, "live URL is off until it is set", cm.LIVE_URL == "" or cm.valid_live_url(cm.LIVE_URL))
+    un = cm.render({"unavailable": True, "reason": "x"}, now=now, live_url=url)
+    check(g, "Yahoo unavailable still leaves the live layer working",
+          "Not available" in un and "EventSource" in un)
+
+
 def test_wiring():
     g = "wiring"
     src = Path("build_dashboard.py").read_text(encoding="utf-8")
@@ -320,7 +351,7 @@ def test_wiring():
 if __name__ == "__main__":
     for fn in (test_buckets, test_hand_example, test_matches_mt4, test_day_start,
                test_pair_reading, test_parse_chart, test_load_and_fallback,
-               test_arrows_and_render, test_wiring):
+               test_arrows_and_render, test_live_layer, test_wiring):
         fn()
     print(f"CM Strength suite: {COUNT - len(FAILS)}/{COUNT} checks passed")
     sys.exit(1 if FAILS else 0)
