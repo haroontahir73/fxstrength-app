@@ -245,9 +245,10 @@ backup: refresh.yml still refreshes its cache, but it is not rendered.
 
 **Live from MT4.** With `cm_strength.LIVE_URL` set to a Firebase Realtime Database URL, the
 tab streams `csm/live.json`, written every few seconds by the "CM Strength Live" EA in MT4
-(the indicator's own scores on the broker's prices). While the last MT4 send is under
-`LIVE_STALE_S` (15 min) old the tab shows it; otherwise it shows the Yahoo table with "MT4
-offline since …" and switches back by itself when MT4 sends again. The page only reads; the
+(the indicator's own scores on the broker's prices). The EA sends at least every 60 s, so
+after `LIVE_STALE_S` (3 min) of silence the status turns amber ("MT4 offline since …") and
+the tab shows whichever is newer: MT4's last values or the Yahoo table's prices. It goes
+live again by itself when MT4 sends. The page only reads; the
 database secret lives in the EA's inputs on the PC.
 
 ## The 31-indicator checklist
@@ -394,7 +395,7 @@ python test_reliability.py        # freshness, outages, delivery, corrections - 
 python test_publish_state.py      # feed publishing against real git - 88 checks
 python test_cot_table.py          # Legacy COT tables + 50-week reports - 142 checks
 python ../pi/test_pi_check.py     # the Raspberry Pi report trigger - 35 checks
-python test_cm_strength.py        # the CSM tab (CM Strength meter) - 107 checks
+python test_cm_strength.py        # the CSM tab (CM Strength meter) - 110 checks
 ```
 
 All are stdlib-only and run offline. `test_reliability.py` works against a temporary

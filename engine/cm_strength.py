@@ -29,9 +29,11 @@ WHERE IT DIFFERS FROM MT4
 LIVE FROM MT4 (when LIVE_URL is set)
 The "CM Strength Live" EA in MT4 writes the indicator's own 8 scores (your broker's prices,
 every few seconds) to a Firebase Realtime Database at LIVE_URL/csm/live.json. The page
-streams that node and shows it in place of the Yahoo table while its Firebase timestamp is
-under LIVE_STALE_S old. Older than that (PC or MT4 off) the Yahoo table comes back with an
-"MT4 offline since" line, and the page switches to live again by itself when MT4 sends.
+streams that node. The EA sends every few seconds, and at least every 60 s even when nothing
+moved, so no send for LIVE_STALE_S (3 min) means MT4, the PC or the line is down: the status
+turns amber ("MT4 offline since ..."). The page then shows whichever is NEWER - MT4's last
+values or the Yahoo table's prices (themselves 5-30 min old) - and goes live again by itself
+when MT4 sends.
 Read-only for the page; only the EA, holding the database secret, can write.
 
 FAILURES (the desk rule: never present old data as current, never throw away good data)
@@ -75,7 +77,7 @@ CLOSED_AFTER_MIN = 90     # latest price older than this -> say the market is cl
 # Live MT4 feed. Empty = Yahoo only. The URL is public by design (the page reads it); the
 # write secret lives only in the EA's inputs on the PC.
 LIVE_URL = ""
-LIVE_STALE_S = 900        # no MT4 send for 15 min -> treat MT4 as offline
+LIVE_STALE_S = 180        # 3 missed 60 s heartbeats -> MT4 counts as offline
 _LIVE_RE = re.compile(r"^https://[a-z0-9-]+(\.[a-z0-9-]+)*\.(firebaseio\.com|firebasedatabase\.app)$")
 
 HOSTS = ("https://query1.finance.yahoo.com", "https://query2.finance.yahoo.com")
@@ -317,7 +319,15 @@ def render(snap: dict, now: dt.datetime | None = None, live_url: str | None = No
             + '<tbody id="cms-live-body"></tbody></table></div>'
             + '<div id="cms-yahoo"><p class="sub"><b>Yahoo version</b> (used while MT4 is '
               'off)</p>' + _yahoo_block(snap, now) + '</div>'
-            + _live_js(live_url) + '</section>')
+            + _live_js(live_url, _yahoo_ms(snap)) + '</section>')
+
+
+def _yahoo_ms(snap: dict) -> int:
+    """Epoch ms of the Yahoo table's prices (0 = no Yahoo table), for the newer-wins rule."""
+    try:
+        return int(dt.datetime.fromisoformat(snap["as_of"]).timestamp() * 1000)
+    except (KeyError, TypeError, ValueError):
+        return 0
 
 
 def _yahoo_block(snap: dict, now: dt.datetime | None = None) -> str:
@@ -361,11 +371,11 @@ def _yahoo_block(snap: dict, now: dt.datetime | None = None) -> str:
             f'<table class="csm-table">{_THEAD}<tbody>{"".join(rows)}</tbody></table>')
 
 
-def _live_js(url: str) -> str:
+def _live_js(url: str, yahoo_ms: int = 0) -> str:
     """Streams LIVE_URL/csm/live.json (Firebase REST, EventSource) with a 5 s poll as backstop.
     ES5 only: it runs in the Android app's WebView too."""
     return ("<script>(function(){"
-            f"var BASE={json.dumps(url)},STALE={LIVE_STALE_S * 1000};"
+            f"var BASE={json.dumps(url)},STALE={LIVE_STALE_S * 1000},YAHOO={int(yahoo_ms)};"
             "var ORDER=['USD','EUR','GBP','JPY','AUD','NZD','CAD','CHF'];"
             "var live=document.getElementById('cms-live'),yah=document.getElementById('cms-yahoo'),"
             "st=document.getElementById('cms-status'),body=document.getElementById('cms-live-body');"
@@ -377,7 +387,9 @@ def _live_js(url: str) -> str:
             "if(s>7)return['#16a34a','Strong'];if(s>6)return['#65a30d','Firm'];"
             "if(s>5)return['#ca8a04','Mild'];return['#8b8d98','Neutral'];}"
             "function hm(ms){var d=new Date(ms);function z(n){return(n<10?'0':'')+n;}"
-            "return z(d.getUTCHours())+':'+z(d.getUTCMinutes())+' UTC';}"
+            "var t=z(d.getUTCHours())+':'+z(d.getUTCMinutes())+' UTC';"
+            "return(Date.now()-ms>72e6)?['Sun','Mon','Tue','Wed','Thu','Fri','Sat'][d.getUTCDay()]"
+            "+' '+d.getUTCDate()+' '+t:t;}"
             "function draw(d){var r=[];ORDER.forEach(function(c,i){var v=d.ccy[c];"
             "if(v&&typeof v.s==='number')r.push([c,v,i]);});"
             "r.sort(function(a,b){return(b[1].s-a[1].s)||(a[2]-b[2]);});var h='';"
@@ -392,15 +404,19 @@ def _live_js(url: str) -> str:
             "+'<td class=\"num\">'+ar+'</td><td class=\"csm-label\" style=\"color:'+b[0]+'\">'"
             "+b[1]+'</td></tr>';});body.innerHTML=h;}"
             "function tick(){var fresh=!!(last&&last.ts&&(Date.now()-last.ts)<STALE);"
-            "live.hidden=!fresh;yah.hidden=fresh;"
+            "var useMt4=!!(last&&last.ts&&(fresh||last.ts>YAHOO));"
+            "live.hidden=!useMt4;yah.hidden=useMt4;"
             "if(fresh){var sec=Math.max(0,Math.round((Date.now()-last.ts)/1000)),"
             "ago=sec<90?sec+'s':Math.round(sec/60)+' min';"
             "st.innerHTML='<b style=\"color:var(--pos)\">&#9679; Live from MT4</b> &middot; '"
             "+esc(last.broker||'')+' &middot; updated '+ago+' ago &middot; broker time '"
             "+esc(last.server_time||'');}"
+            "else if(useMt4){st.innerHTML='<span style=\"color:var(--warn)\">MT4 offline since '"
+            "+hm(last.ts)+'</span> &middot; showing its last values (newer than this page\\'s "
+            "Yahoo prices). Live again by itself when MT4 is on.';}"
             "else if(last&&last.ts){st.innerHTML='<span style=\"color:var(--warn)\">MT4 offline "
-            "since '+hm(last.ts)+'</span> &middot; showing the Yahoo version. It switches back to "
-            "live by itself when MT4 is on.';}"
+            "since '+hm(last.ts)+'</span> &middot; showing the Yahoo version (newer). Live again "
+            "by itself when MT4 is on.';}"
             "else{st.innerHTML='MT4 not connected &middot; showing the Yahoo version.';}}"
             "function apply(d){if(d&&d.ccy&&typeof d.ts==='number'){last=d;draw(d);}tick();}"
             "function poll(){if(!window.fetch){tick();return;}"

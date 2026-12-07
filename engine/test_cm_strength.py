@@ -321,7 +321,10 @@ def test_live_layer():
     check(g, "reads <url>/csm/live.json", f'"{url}"' in on and "/csm/live.json" in on)
     check(g, "offline wording is there for the page to use", "MT4 offline" in on
           and "MT4 not connected" in on)
-    check(g, "stale window is the configured one", f"STALE={cm.LIVE_STALE_S * 1000}" in on)
+    check(g, "stale window is 3 min", cm.LIVE_STALE_S == 180 and "STALE=180000" in on)
+    yms = int(dt.datetime.fromisoformat(snap["as_of"]).timestamp() * 1000)
+    check(g, "page carries the Yahoo price time for the newer-wins rule", f"YAHOO={yms};" in on)
+    check(g, "newer-wins rule is in the page", "last.ts>YAHOO" in on)
     check(g, "old firebaseio.com URLs accepted", cm.valid_live_url("https://my-db.firebaseio.com"))
     for bad in ("http://my-db.firebaseio.com", "https://evil.example.com",
                 "https://x.firebaseio.com/\"</script>", "javascript:alert(1)",
@@ -332,6 +335,7 @@ def test_live_layer():
     un = cm.render({"unavailable": True, "reason": "x"}, now=now, live_url=url)
     check(g, "Yahoo unavailable still leaves the live layer working",
           "Not available" in un and "EventSource" in un)
+    check(g, "no Yahoo table -> Yahoo time 0, so MT4's last values always win", "YAHOO=0;" in un)
 
 
 def test_wiring():
