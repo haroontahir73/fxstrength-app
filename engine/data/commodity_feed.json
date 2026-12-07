@@ -1,5 +1,61 @@
 [
  {
+  "when": "07 Dec 08:22 UTC",
+  "iso": "2026-12-07T08:22:02.898779+00:00",
+  "cat": "rates_down",
+  "title": "GOLD+SILVER LONG | FED - leaning toward rate cuts",
+  "body": "\ud83d\udcb8 FED \u2014 leaning toward rate cuts\n\nTrump demands massive interest rate cut from FED - AzerNews  (AzerNews)\n\nWHY: Lower US rates mean cash pays you less, so holding gold costs you nothing in lost interest. The dollar usually weakens too, and everything priced in dollars gets cheaper for the rest of the world.\n\nGOLD   \u2191\u2191   look for longs - cheaper money is gold's best friend (eased by self-check)\n        [NOT TESTED - no history to judge this on]\nSILVER \u2191\u2191   look for longs - follows gold up, only harder (eased by self-check)\n        [NOT TESTED - no history to judge this on]\nOIL    \u2191    mild long bias - weaker dollar + a bit more growth\n        [NOT TESTED - no history to judge this on]\n\nNOW  Gold 3,812 (+0.8%)   Silver 46.27 (+1.3%)   WTI 84.46 (+1.6%)   DXY 104.82 (-0.1%)   US10Y 5.02 (-1.1%)\n\nFLIP: a hot inflation print would kill the cut hopes",
+  "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE45dVNJY0tCTDNhNDFPQTkxbElCeWlaOHJ1UW5naWdoRUZVaFFnV2FRdU45WnhKUlZrUzlHSWdDeV85NDB5RkFvRG8wbkF3bTFmSDctLQ?oc=5",
+  "talk": false,
+  "pushed": true,
+  "queued_for_retry": false,
+  "push_error": "",
+  "px": {
+   "Gold": 3811.9,
+   "Silver": 46.265,
+   "WTI": 84.46
+  },
+  "parts": {
+   "emoji": "\ud83d\udcb8",
+   "label": "FED \u2014 leaning toward rate cuts",
+   "headline": "Trump demands massive interest rate cut from FED - AzerNews",
+   "src": "AzerNews",
+   "why": "Lower US rates mean cash pays you less, so holding gold costs you nothing in lost interest. The dollar usually weakens too, and everything priced in dollars gets cheaper for the rest of the world.",
+   "leans": [
+    {
+     "label": "GOLD",
+     "arrow": "\u2191\u2191",
+     "dir": "up",
+     "strength": 2,
+     "call": "look for longs",
+     "reason": "cheaper money is gold's best friend (eased by self-check)",
+     "record": "NOT TESTED - no history to judge this on"
+    },
+    {
+     "label": "SILVER",
+     "arrow": "\u2191\u2191",
+     "dir": "up",
+     "strength": 2,
+     "call": "look for longs",
+     "reason": "follows gold up, only harder (eased by self-check)",
+     "record": "NOT TESTED - no history to judge this on"
+    },
+    {
+     "label": "OIL",
+     "arrow": "\u2191",
+     "dir": "up",
+     "strength": 1,
+     "call": "mild long bias",
+     "reason": "weaker dollar + a bit more growth",
+     "record": "NOT TESTED - no history to judge this on"
+    }
+   ],
+   "snap": "NOW  Gold 3,812 (+0.8%)   Silver 46.27 (+1.3%)   WTI 84.46 (+1.6%)   DXY 104.82 (-0.1%)   US10Y 5.02 (-1.1%)",
+   "reality": "",
+   "flip": "a hot inflation print would kill the cut hopes"
+  }
+ },
+ {
   "when": "07 Dec 07:17 UTC",
   "iso": "2026-12-07T07:17:07.867556+00:00",
   "cat": "geo_escalation",
@@ -3299,62 +3355,6 @@
     }
    ],
    "snap": "NOW  Gold 3,663 (-2.9%)   Silver 43.49 (-5.3%)   WTI 83.36 (-1.2%)   DXY 105.17 (+0.1%)   US10Y 5.08 (-0.0%)",
-   "reality": "",
-   "flip": "any hint of a ceasefire and the whole premium comes straight out"
-  }
- },
- {
-  "when": "03 Dec 21:49 UTC",
-  "iso": "2026-12-03T21:49:31.746667+00:00",
-  "cat": "geo_escalation",
-  "title": "OIL STRONG LONG | GEOPOLITICS - escalation",
-  "body": "\ud83d\udea8 GEOPOLITICS \u2014 escalation\n\nLive - More tankers hit in Hormuz as US touts \u2018ironclad\u2019 Iran blockade - Iran International  (Iran International)\n\nWHY: War scares people into buying safety, and it threatens the supply of oil coming out of the region.\n\nGOLD   \u2191    mild long bias - the classic panic buy\n        [often right (61% of 83) but the move is tiny]\nSILVER \u2192    no clean read - no measurable edge - it is half an industrial metal\nOIL    \u2191\u2191\u2191  STRONG \u2014 go hunt longs - supply at risk = price up fast\n        [CONFIDENT - right 63% of 83 past cases]\n\nNOW  Gold 3,760 (+2.2%)   Silver 46.15 (+4.3%)   WTI 84.32 (-3.1%)   DXY 105.04 (+0.2%)   US10Y 5.08 (-0.0%)\n\nFLIP: any hint of a ceasefire and the whole premium comes straight out",
-  "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5yRllyeVpYc2Nwa0dOamg2Tng0bWVvS2ZCam4zSHdpbDVjZWs1RHM0MUJNRWRJNGlmWlAyNjNtUmw1bjViUUNnbDByaHRjZ3djSWhIdy1QSnVTaWRKT2c?oc=5",
-  "talk": false,
-  "pushed": true,
-  "queued_for_retry": false,
-  "push_error": "",
-  "px": {
-   "Gold": 3759.5,
-   "Silver": 46.145,
-   "WTI": 84.32
-  },
-  "parts": {
-   "emoji": "\ud83d\udea8",
-   "label": "GEOPOLITICS \u2014 escalation",
-   "headline": "Live - More tankers hit in Hormuz as US touts \u2018ironclad\u2019 Iran blockade - Iran International",
-   "src": "Iran International",
-   "why": "War scares people into buying safety, and it threatens the supply of oil coming out of the region.",
-   "leans": [
-    {
-     "label": "GOLD",
-     "arrow": "\u2191",
-     "dir": "up",
-     "strength": 1,
-     "call": "mild long bias",
-     "reason": "the classic panic buy",
-     "record": "often right (61% of 83) but the move is tiny"
-    },
-    {
-     "label": "SILVER",
-     "arrow": "\u2192",
-     "dir": "flat",
-     "strength": 0,
-     "call": "no clean read",
-     "reason": "no measurable edge - it is half an industrial metal",
-     "record": ""
-    },
-    {
-     "label": "OIL",
-     "arrow": "\u2191\u2191\u2191",
-     "dir": "up",
-     "strength": 3,
-     "call": "STRONG \u2014 go hunt longs",
-     "reason": "supply at risk = price up fast",
-     "record": "CONFIDENT - right 63% of 83 past cases"
-    }
-   ],
-   "snap": "NOW  Gold 3,760 (+2.2%)   Silver 46.15 (+4.3%)   WTI 84.32 (-3.1%)   DXY 105.04 (+0.2%)   US10Y 5.08 (-0.0%)",
    "reality": "",
    "flip": "any hint of a ceasefire and the whole premium comes straight out"
   }
