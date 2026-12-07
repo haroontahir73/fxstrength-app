@@ -748,8 +748,8 @@ a{color:var(--accent)}
   <nav class="tabs" role="tablist" aria-label="Dashboard views">
     <label for="tab-mx">Matrix</label>
     <label for="tab-cot">COT</label>
-    <label for="tab-rtl">Myfxbook retail</label>
     <label for="tab-oi">Open interest</label>
+    <label for="tab-rtl">Myfxbook retail</label>
     <label for="tab-csm">CSM</label>
     <label for="tab-yld">Rates</label>
     <label for="tab-seas">Seasonality</label>
