@@ -44,6 +44,8 @@ body{
 .pos{color:var(--pos)} .neg{color:var(--neg)}
 
 header.top{display:flex;flex-direction:column;gap:14px;border-bottom:1px solid var(--line);padding-bottom:22px}
+.thanks{margin:0;font-size:14px;color:var(--ink2);border-left:3px solid var(--accent);padding:4px 0 4px 10px}
+.thanks b{color:var(--ink);font-weight:600}
 .eyebrow{font-family:"IBM Plex Mono",monospace;font-size:11px;letter-spacing:.14em;
   text-transform:uppercase;color:var(--mut)}
 h1{font-family:"IBM Plex Sans Condensed","IBM Plex Sans",sans-serif;font-weight:700;
@@ -193,13 +195,26 @@ td.num{text-align:right;font-variant-numeric:tabular-nums}
 /* A merged tab stacks two or three sections. Give them a divider so the seam is obvious and
    the reader knows where one subject ends and the next begins. */
 .panel > section + section{border-top:1px solid var(--line);padding-top:26px}
-/* eleven tabs no longer fit one line on a phone - let the strip scroll rather than wrap into
-   a three-deep block that pushes the content off the first screen */
+/* Phone: every tab visible at once as a grid of buttons, three per row, so nothing has to be
+   scrolled sideways to be found (the owner's choice over a one-line scrolling strip). */
 @media (max-width:720px){
-  .tabs{flex-wrap:nowrap;overflow-x:auto;-webkit-overflow-scrolling:touch;
-    scrollbar-width:none}
-  .tabs::-webkit-scrollbar{display:none}
-  .tabs label{padding:10px 12px;font-size:14px}
+  .tabs{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:6px;border-bottom:none}
+  .tabs label{padding:9px 4px;font-size:13.5px;line-height:1.2;text-align:center;
+    white-space:normal;margin-bottom:0;border:1px solid var(--line);border-radius:8px;
+    background:var(--surface);color:var(--ink2);display:flex;align-items:center;
+    justify-content:center;min-height:40px}
+  #tab-cot:checked~.tabs label[for="tab-cot"],
+  #tab-rtl:checked~.tabs label[for="tab-rtl"],
+  #tab-oi:checked~.tabs label[for="tab-oi"],
+  #tab-csm:checked~.tabs label[for="tab-csm"],
+  #tab-macro:checked~.tabs label[for="tab-macro"],
+  #tab-micro:checked~.tabs label[for="tab-micro"],
+  #tab-mx:checked~.tabs label[for="tab-mx"],
+  #tab-yld:checked~.tabs label[for="tab-yld"],
+  #tab-seas:checked~.tabs label[for="tab-seas"],
+  #tab-idx:checked~.tabs label[for="tab-idx"],
+  #tab-board:checked~.tabs label[for="tab-board"]{color:var(--bg);background:var(--accent);
+    border-color:var(--accent)}
 }
 .tabin:focus-visible~.tabs{outline:2px solid var(--accent);outline-offset:3px;border-radius:3px}
 .cotgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(280px,100%),1fr));gap:14px}
@@ -708,6 +723,8 @@ a{color:var(--accent)}
     <p class="tagline">One blended bias per currency, built from the 31-indicator checklist, CFTC
     positioning, open-interest flow and released economic surprises. Rebuilt on every COT release,
     every daily refresh, and after each scheduled data print.</p>
+    <p class="thanks">With thanks to my teacher, <b>Sajid Ahmad</b> &mdash; this desk is built on
+    his teachings.</p>
     <p class="navlink" style="margin:6px 0 0"><a href="https://haroontahir73.github.io/fxstrength-app/economic-calendar.html" style="color:inherit;font-weight:600;text-decoration:none;border-bottom:1px solid currentColor">📅 Economic calendar</a></p>
     <div class="stats">
       <div class="stat"><span class="k">Strongest</span>
