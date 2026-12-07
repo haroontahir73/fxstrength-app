@@ -395,7 +395,7 @@ python test_reliability.py        # freshness, outages, delivery, corrections - 
 python test_publish_state.py      # feed publishing against real git - 88 checks
 python test_cot_table.py          # Legacy COT tables + 50-week reports - 142 checks
 python ../pi/test_pi_check.py     # the Raspberry Pi report trigger - 35 checks
-python test_cm_strength.py        # the CSM tab (CM Strength meter) - 110 checks
+python test_cm_strength.py        # the CSM tab (CM Strength meter) - 111 checks
 ```
 
 All are stdlib-only and run offline. `test_reliability.py` works against a temporary

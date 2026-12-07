@@ -76,7 +76,7 @@ CLOSED_AFTER_MIN = 90     # latest price older than this -> say the market is cl
 
 # Live MT4 feed. Empty = Yahoo only. The URL is public by design (the page reads it); the
 # write secret lives only in the EA's inputs on the PC.
-LIVE_URL = ""
+LIVE_URL = "https://fxstrength-live-default-rtdb.europe-west1.firebasedatabase.app"
 LIVE_STALE_S = 180        # 3 missed 60 s heartbeats -> MT4 counts as offline
 _LIVE_RE = re.compile(r"^https://[a-z0-9-]+(\.[a-z0-9-]+)*\.(firebaseio\.com|firebasedatabase\.app)$")
 
