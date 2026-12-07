@@ -173,14 +173,14 @@ td.num{text-align:right;font-variant-numeric:tabular-nums}
   border-bottom:2px solid transparent;margin-bottom:-1px;white-space:nowrap}
 .tabs label:hover{color:var(--ink2)}
 .panel{display:none;flex-direction:column;gap:34px}
-/* Ten tabs (Myfxbook retail added after COT). Fed Watch is folded into Rates; COT and Open interest are their own tabs again
+/* Nine tabs (Strength desk and Indices removed at the owner's request). Fed Watch is folded into Rates; COT and Open interest are their own tabs again
    (Retail sentiment rides along on the COT tab). The id `tab-yld` is kept for the merged
    Rates pair rather than renamed - internal wiring, churning it buys nothing. */
 #tab-cot:checked~#p-cot,#tab-oi:checked~#p-oi,#tab-csm:checked~#p-csm,#tab-rtl:checked~#p-rtl,
 #tab-macro:checked~#p-macro,
-#tab-micro:checked~#p-micro,#tab-board:checked~#p-board,
+#tab-micro:checked~#p-micro,
 #tab-mx:checked~#p-mx,#tab-yld:checked~#p-yld,
-#tab-seas:checked~#p-seas,#tab-idx:checked~#p-idx{display:flex}
+#tab-seas:checked~#p-seas{display:flex}
 #tab-cot:checked~.tabs label[for="tab-cot"],
 #tab-rtl:checked~.tabs label[for="tab-rtl"],
 #tab-oi:checked~.tabs label[for="tab-oi"],
@@ -189,16 +189,14 @@ td.num{text-align:right;font-variant-numeric:tabular-nums}
 #tab-micro:checked~.tabs label[for="tab-micro"],
 #tab-mx:checked~.tabs label[for="tab-mx"],
 #tab-yld:checked~.tabs label[for="tab-yld"],
-#tab-seas:checked~.tabs label[for="tab-seas"],
-#tab-idx:checked~.tabs label[for="tab-idx"],
-#tab-board:checked~.tabs label[for="tab-board"]{color:var(--accent);border-bottom-color:var(--accent)}
+#tab-seas:checked~.tabs label[for="tab-seas"]{color:var(--accent);border-bottom-color:var(--accent)}
 /* A merged tab stacks two or three sections. Give them a divider so the seam is obvious and
    the reader knows where one subject ends and the next begins. */
 .panel > section + section{border-top:1px solid var(--line);padding-top:26px}
-/* Phone: every tab visible at once as a grid of small buttons, four per row, so nothing has to be
+/* Phone: every tab visible at once as a grid of small buttons, three per row (nine tabs, three rows), so nothing has to be
    scrolled sideways to be found (the owner's choice over a one-line scrolling strip). */
 @media (max-width:720px){
-  .tabs{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:4px;border-bottom:none}
+  .tabs{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:4px;border-bottom:none}
   .tabs label{padding:5px 2px;font-size:11.5px;line-height:1.15;text-align:center;
     white-space:normal;margin-bottom:0;border:1px solid var(--line);border-radius:6px;
     background:var(--surface);color:var(--ink2);display:flex;align-items:center;
@@ -211,9 +209,7 @@ td.num{text-align:right;font-variant-numeric:tabular-nums}
   #tab-micro:checked~.tabs label[for="tab-micro"],
   #tab-mx:checked~.tabs label[for="tab-mx"],
   #tab-yld:checked~.tabs label[for="tab-yld"],
-  #tab-seas:checked~.tabs label[for="tab-seas"],
-  #tab-idx:checked~.tabs label[for="tab-idx"],
-  #tab-board:checked~.tabs label[for="tab-board"]{color:var(--bg);background:var(--accent);
+  #tab-seas:checked~.tabs label[for="tab-seas"]{color:var(--bg);background:var(--accent);
     border-color:var(--accent)}
 }
 .tabin:focus-visible~.tabs{outline:2px solid var(--accent);outline-offset:3px;border-radius:3px}
@@ -745,26 +741,22 @@ a{color:var(--accent)}
 
   <div class="tabwrap">
   <input type="radio" name="tab" id="tab-mx" class="tabin" checked>
-  <input type="radio" name="tab" id="tab-board" class="tabin">
   <input type="radio" name="tab" id="tab-cot" class="tabin">
   <input type="radio" name="tab" id="tab-rtl" class="tabin">
   <input type="radio" name="tab" id="tab-oi" class="tabin">
   <input type="radio" name="tab" id="tab-csm" class="tabin">
   <input type="radio" name="tab" id="tab-yld" class="tabin">
   <input type="radio" name="tab" id="tab-seas" class="tabin">
-  <input type="radio" name="tab" id="tab-idx" class="tabin">
   <input type="radio" name="tab" id="tab-macro" class="tabin">
   <input type="radio" name="tab" id="tab-micro" class="tabin">
   <nav class="tabs" role="tablist" aria-label="Dashboard views">
     <label for="tab-mx">Matrix</label>
-    <label for="tab-board">Strength desk</label>
     <label for="tab-cot">COT</label>
     <label for="tab-rtl">Myfxbook retail</label>
     <label for="tab-oi">Open interest</label>
     <label for="tab-csm">CSM</label>
     <label for="tab-yld">Rates</label>
     <label for="tab-seas">Seasonality</label>
-    <label for="tab-idx">Indices</label>
     <label for="tab-macro">Brief</label>
     <label for="tab-micro">News</label>
   </nav>
@@ -776,84 +768,10 @@ a{color:var(--accent)}
   <div class="panel" id="p-csm">{{CSM_PANEL}}</div>
   <div class="panel" id="p-yld">{{RATES_PANEL}}</div>
   <div class="panel" id="p-seas">{{SEASONALITY_PANEL}}</div>
-  <div class="panel" id="p-idx">{{INDICES_PANEL}}</div>
   <div class="panel" id="p-macro">{{MACRO_PANEL}}</div>
   <div class="panel" id="p-micro">{{MICRO_PANEL}}</div>
   {{COT_DRILLDOWN}}
 
-  <div class="panel" id="p-board">
-  <section>
-    <h2>Strength meter</h2>
-    <p class="sub">Blended score from &minus;100 to +100. Bars diverge from the centre line: right is
-    bullish, left is bearish. The score is a medium-term bias; the chip beside it reads it against
-    the last 5 trading days &mdash; <b class="pos">on&nbsp;trend</b> when price confirms the bias,
-    <b class="warn">poss.&nbsp;retracement</b> when price is pulling back against it (a continuation
-    watch, not a reversal call). <em>Crowded</em> = speculative net above 35% of open interest;
-    <b class="warn">COT&nbsp;extreme</b> = speculative net at a multi-year high or low;
-    <b class="warn">COT&nbsp;level</b> = net back on a price it has reversed from before (the
-    horizontal support/resistance of positioning &mdash; strongest where it has held 3+ times);
-    <b class="neg">COT&nbsp;turning</b> once the net actually rolls over. Each pulls the score
-    a few points <em>toward the reversal</em> &mdash; crowded longs down, crowded shorts up
-    &mdash; shown in the breakdown below.
-    Gold, silver and crude sit below the rule &mdash; own model, wider score range, not in the
-    currency centring or pair ranking.</p>
-    <div class="meter">{{METER}}</div>
-  </section>
-
-  <section>
-    <h2>What moved each score</h2>
-    <p class="sub">Each input is scored &minus;100 to +100 on its own, then weighted. The right-hand
-    column is the weighted contribution. A stretched or turning <b>COT extreme</b> adds a
-    contrarian <em>pull toward reversal</em>, applied after the blend; for currencies a
-    <em>Centring</em> row then shifts the board to average zero. Every row in the right-hand
-    column adds up to the headline score.</p>
-    <div class="grid">{{CARDS}}</div>
-  </section>
-
-  <section>
-    <h2>Commodities <span class="mut" style="font-weight:400;font-size:14px">&mdash; gold, silver, crude</span></h2>
-    <p class="sub">A separate track, not part of the currency board. Commodities have no central
-    bank, no rate path and no macro checklist, and are not zero-sum against each other &mdash; so
-    this is a lighter blend of what does carry over: CFTC <em>Managed Money</em> positioning,
-    open-interest conviction, the trend against the 50-day average, and a manual macro overlay
-    (real yields, the dollar, OPEC+) held neutral until set. Gold/silver ratio {{GSRATIO}};
-    prices to {{PXDATE}}.</p>
-    <div class="meter">{{COMMODITY_METER}}</div>
-    <div class="grid">{{COMMODITY_CARDS}}</div>
-  </section>
-
-  <section>
-    <h2>Central bank commentary</h2>
-    <p class="sub">Speeches carry no number, so the numeric pipeline cannot see them at all.
-    These are weighted by <em>speaker seniority</em> rather than the feed's impact tag, because
-    that tag is unreliable for commentary &mdash; a mismatch is flagged below. Tone is read
-    separately and feeds the checklist's CB-stance indicator.</p>
-    <div class="tw"><table>
-      <thead><tr><th>When</th><th>Ccy</th><th class="num">Weight</th><th>Feed tier</th><th>Event</th><th>Tone</th></tr></thead>
-      <tbody>{{SPEAKERS}}</tbody>
-    </table></div>
-  </section>
-
-  <section>
-    <h2>Pair ranking</h2>
-    <p class="sub">Sorted by strength differential. A wide spread is a starting shortlist, not a
-    signal &mdash; location on the chart still decides the trade.</p>
-    <div class="tw"><table>
-      <thead><tr><th>Pair</th><th>Long</th><th>Short</th><th class="num">Spread</th><th>Warnings</th></tr></thead>
-      <tbody>{{PAIRS}}</tbody>
-    </table></div>
-  </section>
-
-  <section>
-    <h2>Release schedule</h2>
-    <p class="sub">These are the refresh triggers. The scheduled job wakes shortly after each print,
-    scores the surprise against forecast, and rebuilds this page.</p>
-    <div class="tw"><table>
-      <thead><tr><th>When</th><th>Relative</th><th>Ccy</th><th>Event</th><th class="num">Forecast</th></tr></thead>
-      <tbody>{{UPCOMING}}</tbody>
-    </table></div>
-  </section>
-  </div><!-- /p-board -->
   </div><!-- /tabwrap -->
 
   <footer>

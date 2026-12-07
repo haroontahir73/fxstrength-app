@@ -2237,7 +2237,6 @@ def build():
         **{k: _safe_panel(fn, name) for k, fn, name in (
             ("{{MATRIX_PANEL}}", matrix_panel, "Signal matrix"),
             ("{{SEASONALITY_PANEL}}", seasonality_panel, "Seasonality"),
-            ("{{INDICES_PANEL}}", indices_panel, "Indices"),
         )},
     }.items():
         html = html.replace(k, str(v))
