@@ -282,7 +282,10 @@ def main():
     # When that structure is present, injecting the standalone block on top of the header
     # would just duplicate it - so skip the inject and only refresh commodity-news.html.
     try:
-        has_tabs = 'id="p-macro"' in Path(target).read_text(encoding="utf-8")
+        # The Brief (macro) tab was removed at the owner's request; the News tab (p-micro)
+        # still marks the tabbed layout, so never inject the standalone block on top.
+        page = Path(target).read_text(encoding="utf-8")
+        has_tabs = 'id="p-micro"' in page or 'id="p-macro"' in page
     except Exception:                                             # noqa: BLE001
         has_tabs = False
     if has_tabs:
