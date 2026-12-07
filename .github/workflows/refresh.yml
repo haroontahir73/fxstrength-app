@@ -178,13 +178,15 @@ jobs:
         continue-on-error: true
         run: python oi.py --render-only dashboard.html
 
-      # Currency Strength Meter - fetches livecharts.co.uk and caches scores.
-      # Falls back to committed cache if the live fetch fails.
+      # BACKUP ONLY. The CSM tab now shows the CM Strength meter (cm_strength.py), rendered
+      # by build_dashboard.py in the pipeline step. This keeps the old livecharts.co.uk
+      # meter's cache (data/csm_cache.json) fresh so it can be switched back in; it is no
+      # longer injected into the page.
       # continue-on-error: a flaky external site must never take the deploy down.
-      - name: Currency strength meter (livecharts)
+      - name: Currency strength meter backup (livecharts, not shown)
         working-directory: engine
         continue-on-error: true
-        run: python csm.py dashboard.html
+        run: python csm.py
 
       # Refresh TradingView calendar (upcoming events + surprise scores) so
       # econ_cal.py has forward-looking events for the day tabs + countdown timers.
