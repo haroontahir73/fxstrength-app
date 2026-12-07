@@ -1,5 +1,61 @@
 [
  {
+  "when": "07 Dec 12:03 UTC",
+  "iso": "2026-12-07T12:03:13.987235+00:00",
+  "cat": "oil_supply_tight",
+  "title": "OIL STRONG LONG | OIL - supply getting tighter",
+  "body": "\ud83d\udee2 OIL \u2014 supply getting tighter\n\nIran Hits 5 Tankers Off Fujairah, Strait Of Hormuz Bypass - houseofsaud.com  (houseofsaud.com)\n\nWHY: Fewer barrels reaching the market than people expected. Buyers chase what is left, so the price goes up.\n\nGOLD   \u2192    no clean read - the inflation-hedge step does not hold up in the data\nSILVER \u2192    no clean read - measured against the call\nOIL    \u2191\u2191\u2191  STRONG \u2014 go hunt longs - the direct hit\n        [CONFIDENT - right 63% of 54 past cases]\n\nNOW  Gold 3,789 (+0.1%)   Silver 45.60 (-0.2%)   WTI 83.20 (+0.1%)   DXY 104.60 (-0.3%)   US10Y 5.02 (-1.1%)\n\nFLIP: if the disruption turns out to be small or short, it fades within days",
+  "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9GSWJaTWFITVZoNTVSSGlpZUYyOXFFTDlRNWhrUWZGNFpEa084bENlRktTZkFnT2xWdXRXR0VjMkdQU0hvczRsaENkX3F5c1BfRE8tZGxXZWZBSzR1?oc=5",
+  "talk": false,
+  "pushed": true,
+  "queued_for_retry": false,
+  "push_error": "",
+  "px": {
+   "Gold": 3788.7,
+   "Silver": 45.605,
+   "WTI": 83.2
+  },
+  "parts": {
+   "emoji": "\ud83d\udee2",
+   "label": "OIL \u2014 supply getting tighter",
+   "headline": "Iran Hits 5 Tankers Off Fujairah, Strait Of Hormuz Bypass - houseofsaud.com",
+   "src": "houseofsaud.com",
+   "why": "Fewer barrels reaching the market than people expected. Buyers chase what is left, so the price goes up.",
+   "leans": [
+    {
+     "label": "GOLD",
+     "arrow": "\u2192",
+     "dir": "flat",
+     "strength": 0,
+     "call": "no clean read",
+     "reason": "the inflation-hedge step does not hold up in the data",
+     "record": ""
+    },
+    {
+     "label": "SILVER",
+     "arrow": "\u2192",
+     "dir": "flat",
+     "strength": 0,
+     "call": "no clean read",
+     "reason": "measured against the call",
+     "record": ""
+    },
+    {
+     "label": "OIL",
+     "arrow": "\u2191\u2191\u2191",
+     "dir": "up",
+     "strength": 3,
+     "call": "STRONG \u2014 go hunt longs",
+     "reason": "the direct hit",
+     "record": "CONFIDENT - right 63% of 54 past cases"
+    }
+   ],
+   "snap": "NOW  Gold 3,789 (+0.1%)   Silver 45.60 (-0.2%)   WTI 83.20 (+0.1%)   DXY 104.60 (-0.3%)   US10Y 5.02 (-1.1%)",
+   "reality": "",
+   "flip": "if the disruption turns out to be small or short, it fades within days"
+  }
+ },
+ {
   "when": "07 Dec 11:59 UTC",
   "iso": "2026-12-07T11:59:44.985944+00:00",
   "cat": "rates_up",
@@ -3301,62 +3357,6 @@
    "snap": "NOW  Gold 3,754 (-0.4%)   Silver 45.67 (-0.5%)   WTI 82.36 (-2.4%)   DXY 104.86 (-0.2%)   US10Y 5.04 (-0.6%)",
    "reality": "",
    "flip": "a weak US jobs or inflation number takes this straight back off"
-  }
- },
- {
-  "when": "04 Dec 13:35 UTC",
-  "iso": "2026-12-04T13:35:36.932721+00:00",
-  "cat": "us_data_weak",
-  "title": "US DATA - came in weak",
-  "body": "\ud83d\udcca US DATA \u2014 came in weak\n\nUS Nonfarm Payrolls Private: 6 vs 86 expected - a MISS (-93%)  (economic calendar)\n\nWHY: A weaker US economy pushes the Fed toward cutting rates. Cheaper money and a softer dollar are what gold wants. Silver is torn - it likes cheap money but it needs factories busy.\n\nGOLD   \u2191    mild long bias - brings rate cuts back into view\n        [some evidence - right 58% of 327 past cases]\nSILVER \u2191    mild long bias - cuts help, weaker industry hurts - nets to nothing measurable\n        [weak - 51% of 327 past cases, no better than chance]\nOIL    \u2193    mild short bias - a slower economy burns less fuel\n        [weak - 45% of 327 past cases, no better than chance]\n\nNOW  Gold 3,658 (-3.0%)   Silver 43.62 (-5.0%)   WTI 82.34 (-2.4%)   DXY 105.19 (+0.1%)   US10Y 5.08 (+0.0%)\n\nFLIP: one number is not a trend - watch the next jobs print",
-  "link": "",
-  "talk": false,
-  "pushed": true,
-  "queued_for_retry": false,
-  "push_error": "",
-  "px": {
-   "Gold": 3658.0,
-   "Silver": 43.625,
-   "WTI": 82.34
-  },
-  "parts": {
-   "emoji": "\ud83d\udcca",
-   "label": "US DATA \u2014 came in weak",
-   "headline": "US Nonfarm Payrolls Private: 6 vs 86 expected - a MISS (-93%)",
-   "src": "economic calendar",
-   "why": "A weaker US economy pushes the Fed toward cutting rates. Cheaper money and a softer dollar are what gold wants. Silver is torn - it likes cheap money but it needs factories busy.",
-   "leans": [
-    {
-     "label": "GOLD",
-     "arrow": "\u2191",
-     "dir": "up",
-     "strength": 1,
-     "call": "mild long bias",
-     "reason": "brings rate cuts back into view",
-     "record": "some evidence - right 58% of 327 past cases"
-    },
-    {
-     "label": "SILVER",
-     "arrow": "\u2191",
-     "dir": "up",
-     "strength": 1,
-     "call": "mild long bias",
-     "reason": "cuts help, weaker industry hurts - nets to nothing measurable",
-     "record": "weak - 51% of 327 past cases, no better than chance"
-    },
-    {
-     "label": "OIL",
-     "arrow": "\u2193",
-     "dir": "down",
-     "strength": 1,
-     "call": "mild short bias",
-     "reason": "a slower economy burns less fuel",
-     "record": "weak - 45% of 327 past cases, no better than chance"
-    }
-   ],
-   "snap": "NOW  Gold 3,658 (-3.0%)   Silver 43.62 (-5.0%)   WTI 82.34 (-2.4%)   DXY 105.19 (+0.1%)   US10Y 5.08 (+0.0%)",
-   "reality": "",
-   "flip": "one number is not a trend - watch the next jobs print"
   }
  }
 ]
