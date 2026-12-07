@@ -161,6 +161,12 @@ jobs:
         working-directory: engine
         run: python test_cm_strength.py
 
+      # Policy rates: TradingView's plain "Interest Rate" titles (Fed/BoE/BoJ/BoC), look-alike
+      # US series excluded, a full board confirmed, and the same-day refresh trigger. Offline.
+      - name: Policy rates suite (35 checks)
+        working-directory: engine
+        run: python test_rates.py
+
       - name: Economic calendar suite (PR #14)
         working-directory: engine
         run: python test_econ_cal.py
@@ -241,3 +247,4 @@ jobs:
           python /tmp/no_push.py test_voi_totals_oi.py
           python /tmp/no_push.py test_nudge_refresh.py
           python /tmp/no_push.py test_cm_strength.py
+          python /tmp/no_push.py test_rates.py

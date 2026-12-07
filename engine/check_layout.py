@@ -278,7 +278,10 @@ def divergence_phone(pg, url, label, out):
                 over: S ? [...S.querySelectorAll('*')].filter(e => { const r = e.getBoundingClientRect();
                           return r.width > 0 && (r.right > W + 1 || r.left < -1); }).length : 0,
                 links: S ? [...S.querySelectorAll('a.dvsc')].map(a => a.getAttribute('href').slice(1)) : [],
-                first: S ? (document.querySelector('#p-cot > *') === S || document.querySelector('#p-cot').firstElementChild === S) : false}; }""")
+                // The COT positioning reading card (section.crr-sec) sits above the scanner by
+                // design; the scanner is "at the top" when it is first, or first after that card.
+                first: S ? (function(){ const P = document.getElementById('p-cot'); let f = P.firstElementChild;
+                    if (f && f.classList.contains('crr-sec')) f = f.nextElementSibling; return f === S; })() : false}; }""")
     if not on:
         ok(not m["scan"] and m["cards"] == 0, f"{label}: divergence switched off with Myfxbook - no scanner, no card", m)
         return
@@ -387,13 +390,15 @@ def history_phone(pg, url, label, out, tag=""):
         let overlap = 0; for (let i = 1; i < hs.length; i++) if (hs[i].top < hs[i - 1].bottom - 1) overlap++;
         const P = document.getElementById('p-cot');
         return {W, sw: document.documentElement.scrollWidth, over, boxes, overlap,
-                scanFirst: P.firstElementChild && P.firstElementChild.classList.contains('dvscan'),
+                scanFirst: (function(){ let f = P.firstElementChild;
+                    if (f && f.classList.contains('crr-sec')) f = f.nextElementSibling;
+                    return !!f && f.classList.contains('dvscan'); })(),
                 head: (S.querySelector('.hphead') || {}).textContent || '', bad: S.querySelector('.hpbad') ? 1 : 0,
                 nan: /NaN|Infinity/.test(S.textContent)}; }""")
     ok(m["sw"] <= m["W"] + 1 and m["over"] == 0, f"{label}{tag}: historical section causes no horizontal page scroll", m)
     ok(all(b[0] >= -1 and b[1] <= m["W"] + 1 for b in m["boxes"]), f"{label}{tag}: wide tables stay inside the screen (scroll in their box)", m["boxes"])
     ok(m["overlap"] == 0 and not m["nan"], f"{label}{tag}: headings do not overlap, no NaN / Infinity", m)
-    ok(m["scanFirst"] is not False, f"{label}{tag}: the divergence scanner is still first on the COT tab")
+    ok(m["scanFirst"] is not False, f"{label}{tag}: the divergence scanner is still first on the COT tab (after the positioning reading)")
     if m["bad"]:
         ok(True, f"{label}{tag}: section shows its unavailable state (no published result here)")
         pg.locator("#hist-perf").screenshot(path=str(out / f"{label}{tag}_history.png"))

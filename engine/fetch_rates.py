@@ -17,6 +17,34 @@ from fetch_calendar import fetch
 
 LOOKBACK_DAYS = 220
 TITLES = ("interest rate decision", "cash rate", "official cash rate", "ocr decision")
+# TradingView now titles the Fed, BoE, BoJ and BoC decisions plainly "Interest Rate"
+# (seen Dec 2026), which none of TITLES matches - so those four were silently carried from
+# the cache. The bare title is matched EXACTLY: "Interest Rate on Reserve Balances" and
+# "Interest Rate Projection - ..." are not the policy rate and must not be taken for it.
+EXACT_TITLES = ("interest rate",)
+
+
+def is_decision(title):
+    """True for a central-bank policy-rate decision event title."""
+    t = (title or "").strip().lower()
+    return t in EXACT_TITLES or any(x in t for x in TITLES)
+
+
+def decisions_since(cal, since):
+    """Currencies with a rate decision on the calendar released after `since` (aware
+    datetime). Lets run.py fetch a new policy rate the same day it is announced instead
+    of waiting for the routine refresh."""
+    out = set()
+    for ev in (cal or {}).get("released") or []:
+        if not is_decision(ev.get("title")) or ev.get("actual_raw") is None:
+            continue
+        try:
+            when = dt.datetime.fromisoformat(ev["when"])
+        except Exception:                                      # noqa: BLE001
+            continue
+        if when > since:
+            out.add(ev.get("ccy"))
+    return sorted(c for c in out if c)
 COUNTRY = {"US": "USD", "GB": "GBP", "JP": "JPY", "EU": "EUR",
            "AU": "AUD", "NZ": "NZD", "CA": "CAD", "CH": "CHF"}
 
@@ -63,7 +91,7 @@ def main():
         ccy = COUNTRY.get(ev.get("country"))
         if not ccy or ev.get("actualRaw") is None:
             continue
-        if any(t in ev["title"].lower() for t in TITLES):
+        if is_decision(ev.get("title")):
             latest[ccy] = {"rate": ev["actualRaw"], "title": ev["title"],
                            "when": ev["date"][:10],
                            "previous": ev.get("previousRaw")}
