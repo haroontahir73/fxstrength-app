@@ -1,5 +1,61 @@
 [
  {
+  "when": "07 Dec 09:13 UTC",
+  "iso": "2026-12-07T09:13:48.911517+00:00",
+  "cat": "geo_escalation",
+  "title": "OIL STRONG LONG | GEOPOLITICS - escalation",
+  "body": "\ud83d\udea8 GEOPOLITICS \u2014 escalation\n\nIran dismisses US assertions of sanctions and naval blockade effectiveness - Iran International  (Iran International)\n\nWHY: War scares people into buying safety, and it threatens the supply of oil coming out of the region.\n\nGOLD   \u2191    mild long bias - the classic panic buy\n        [often right (61% of 83) but the move is tiny]\nSILVER \u2192    no clean read - no measurable edge - it is half an industrial metal\nOIL    \u2191\u2191\u2191  STRONG \u2014 go hunt longs - supply at risk = price up fast\n        [CONFIDENT - right 63% of 83 past cases]\n\nNOW  Gold 3,817 (+0.9%)   Silver 46.24 (+1.2%)   WTI 84.79 (+2.0%)   DXY 104.69 (-0.2%)   US10Y 5.02 (-1.1%)\n\nFLIP: any hint of a ceasefire and the whole premium comes straight out",
+  "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE56cmtaaThSUEc2SkVvSlBVYS1hWEprUzNTNkk3UHJjdjdqYmNzZEI4S2QzTW9HZVdJZXZ4M2w5VDdueGUwOFR6RFo5NUQ?oc=5",
+  "talk": false,
+  "pushed": true,
+  "queued_for_retry": false,
+  "push_error": "",
+  "px": {
+   "Gold": 3817.2,
+   "Silver": 46.24,
+   "WTI": 84.79
+  },
+  "parts": {
+   "emoji": "\ud83d\udea8",
+   "label": "GEOPOLITICS \u2014 escalation",
+   "headline": "Iran dismisses US assertions of sanctions and naval blockade effectiveness - Iran International",
+   "src": "Iran International",
+   "why": "War scares people into buying safety, and it threatens the supply of oil coming out of the region.",
+   "leans": [
+    {
+     "label": "GOLD",
+     "arrow": "\u2191",
+     "dir": "up",
+     "strength": 1,
+     "call": "mild long bias",
+     "reason": "the classic panic buy",
+     "record": "often right (61% of 83) but the move is tiny"
+    },
+    {
+     "label": "SILVER",
+     "arrow": "\u2192",
+     "dir": "flat",
+     "strength": 0,
+     "call": "no clean read",
+     "reason": "no measurable edge - it is half an industrial metal",
+     "record": ""
+    },
+    {
+     "label": "OIL",
+     "arrow": "\u2191\u2191\u2191",
+     "dir": "up",
+     "strength": 3,
+     "call": "STRONG \u2014 go hunt longs",
+     "reason": "supply at risk = price up fast",
+     "record": "CONFIDENT - right 63% of 83 past cases"
+    }
+   ],
+   "snap": "NOW  Gold 3,817 (+0.9%)   Silver 46.24 (+1.2%)   WTI 84.79 (+2.0%)   DXY 104.69 (-0.2%)   US10Y 5.02 (-1.1%)",
+   "reality": "",
+   "flip": "any hint of a ceasefire and the whole premium comes straight out"
+  }
+ },
+ {
   "when": "07 Dec 08:54 UTC",
   "iso": "2026-12-07T08:54:23.837631+00:00",
   "cat": "rates_up",
@@ -3301,62 +3357,6 @@
    "snap": "NOW  Gold 3,660 (-2.9%)   Silver 43.37 (-5.6%)   WTI 82.78 (-1.9%)   DXY 105.24 (+0.2%)   US10Y 5.08 (-0.0%)",
    "reality": "",
    "flip": "if the disruption turns out to be small or short, it fades within days"
-  }
- },
- {
-  "when": "04 Dec 08:59 UTC",
-  "iso": "2026-12-04T08:59:23.614755+00:00",
-  "cat": "rates_up",
-  "title": "GOLD STRONG SHORT | FED - leaning toward higher rates",
-  "body": "\ud83d\udcb5 FED \u2014 leaning toward higher rates\n\nLabor Data Strengthens Case for Fed Rate Hike - Wisevoter  (Wisevoter)\n\nWHY: Higher US rates make cash and bonds pay more. Gold pays you nothing to hold it, so it becomes less attractive and money leaves it.\n\nGOLD   \u2193\u2193\u2193  STRONG \u2014 go hunt shorts - rates up = gold's worst enemy\n        [NOT TESTED - no history to judge this on]\nSILVER \u2193    mild short bias - same hit as gold, only bigger (eased by self-check)\n        [NOT TESTED - no history to judge this on]\nOIL    \u2193    mild short bias - only indirectly, via slower growth\n        [NOT TESTED - no history to judge this on]\n\nNOW  Gold 3,663 (-2.9%)   Silver 43.49 (-5.3%)   WTI 83.36 (-1.2%)   DXY 105.17 (+0.1%)   US10Y 5.08 (-0.0%)\n\nFLIP: a weak US jobs or inflation number takes this straight back off",
-  "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPdWdwbGRIME1LUmNMQXprdTNheFA5ZGN6TXJzY05zM01LT0FzSTROYWxCank4R1BIT1BjbWJyZTBUa1BnNEZwbzVsVTA3Ml81M010WENTVGhOcjVERGVvOHBObkpSVU0yNmFoQWRxVFBsSndTSW9pZmRsRXRjSDdhRFpCcnJ6b3dXQTBZ?oc=5",
-  "talk": false,
-  "pushed": true,
-  "queued_for_retry": false,
-  "push_error": "",
-  "px": {
-   "Gold": 3662.8,
-   "Silver": 43.495,
-   "WTI": 83.36
-  },
-  "parts": {
-   "emoji": "\ud83d\udcb5",
-   "label": "FED \u2014 leaning toward higher rates",
-   "headline": "Labor Data Strengthens Case for Fed Rate Hike - Wisevoter",
-   "src": "Wisevoter",
-   "why": "Higher US rates make cash and bonds pay more. Gold pays you nothing to hold it, so it becomes less attractive and money leaves it.",
-   "leans": [
-    {
-     "label": "GOLD",
-     "arrow": "\u2193\u2193\u2193",
-     "dir": "down",
-     "strength": 3,
-     "call": "STRONG \u2014 go hunt shorts",
-     "reason": "rates up = gold's worst enemy",
-     "record": "NOT TESTED - no history to judge this on"
-    },
-    {
-     "label": "SILVER",
-     "arrow": "\u2193",
-     "dir": "down",
-     "strength": 1,
-     "call": "mild short bias",
-     "reason": "same hit as gold, only bigger (eased by self-check)",
-     "record": "NOT TESTED - no history to judge this on"
-    },
-    {
-     "label": "OIL",
-     "arrow": "\u2193",
-     "dir": "down",
-     "strength": 1,
-     "call": "mild short bias",
-     "reason": "only indirectly, via slower growth",
-     "record": "NOT TESTED - no history to judge this on"
-    }
-   ],
-   "snap": "NOW  Gold 3,663 (-2.9%)   Silver 43.49 (-5.3%)   WTI 83.36 (-1.2%)   DXY 105.17 (+0.1%)   US10Y 5.08 (-0.0%)",
-   "reality": "",
-   "flip": "a weak US jobs or inflation number takes this straight back off"
   }
  }
 ]
