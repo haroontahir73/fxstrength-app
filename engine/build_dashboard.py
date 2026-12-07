@@ -1198,12 +1198,11 @@ def micro_panel():
         body = p.cw.render_block(feed)
     except Exception as e:                                       # noqa: BLE001
         return f'<section><h2>News</h2><p class="sub">News feed failed: {esc(e)}</p></section>'
-    # p.JS (the tab switcher + the "X min ago" ticker) is already emitted by macro_panel() and
-    # runs page-wide, so it is not repeated here - a second copy just double-registers the
-    # setInterval. p.CSS is kept (cheap, and micro must still be styled if macro failed).
+    # p.JS (the tab switcher + the "X min ago" ticker) used to come with the Brief tab's
+    # macro_panel(). The Brief tab was removed, so News now carries it (once per page).
     return (f'<section>{p.CSS}<h2>News <span class="mut" style="font-weight:400;font-size:14px">'
             f'&mdash; breaking news, decoded</span></h2>'
-            f'<div class="pg-wrap" style="margin-top:4px">{body}</div></section>')
+            f'<div class="pg-wrap" style="margin-top:4px">{body}</div>{p.JS}</section>')
 
 
 def load_commodities():
@@ -2206,7 +2205,7 @@ def build():
         "{{NEXTHIGH_EVENT}}": esc(nh_event),
         "{{BUILT}}": built, "{{OISRC}}": d.get("oi_cadence", ""),
         "{{TICKER}}": ticker_strip(),
-        "{{MACRO_PANEL}}": macro_panel(), "{{MICRO_PANEL}}": micro_panel(),
+        "{{MICRO_PANEL}}": micro_panel(),
         # COT and Open interest are their own tabs. Retail sentiment rides on the COT tab -
         # it is positioning data and does not warrant a tab of its own. Rates puts the policy
         # path next to the curve it prices. Each section is still built by its own function

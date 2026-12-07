@@ -173,11 +173,10 @@ td.num{text-align:right;font-variant-numeric:tabular-nums}
   border-bottom:2px solid transparent;margin-bottom:-1px;white-space:nowrap}
 .tabs label:hover{color:var(--ink2)}
 .panel{display:none;flex-direction:column;gap:34px}
-/* Nine tabs (Strength desk and Indices removed at the owner's request). Fed Watch is folded into Rates; COT and Open interest are their own tabs again
+/* Eight tabs (Strength desk, Indices and Brief removed at the owner's request). Fed Watch is folded into Rates; COT and Open interest are their own tabs again
    (Retail sentiment rides along on the COT tab). The id `tab-yld` is kept for the merged
    Rates pair rather than renamed - internal wiring, churning it buys nothing. */
 #tab-cot:checked~#p-cot,#tab-oi:checked~#p-oi,#tab-csm:checked~#p-csm,#tab-rtl:checked~#p-rtl,
-#tab-macro:checked~#p-macro,
 #tab-micro:checked~#p-micro,
 #tab-mx:checked~#p-mx,#tab-yld:checked~#p-yld,
 #tab-seas:checked~#p-seas{display:flex}
@@ -185,7 +184,6 @@ td.num{text-align:right;font-variant-numeric:tabular-nums}
 #tab-rtl:checked~.tabs label[for="tab-rtl"],
 #tab-oi:checked~.tabs label[for="tab-oi"],
 #tab-csm:checked~.tabs label[for="tab-csm"],
-#tab-macro:checked~.tabs label[for="tab-macro"],
 #tab-micro:checked~.tabs label[for="tab-micro"],
 #tab-mx:checked~.tabs label[for="tab-mx"],
 #tab-yld:checked~.tabs label[for="tab-yld"],
@@ -193,10 +191,10 @@ td.num{text-align:right;font-variant-numeric:tabular-nums}
 /* A merged tab stacks two or three sections. Give them a divider so the seam is obvious and
    the reader knows where one subject ends and the next begins. */
 .panel > section + section{border-top:1px solid var(--line);padding-top:26px}
-/* Phone: every tab visible at once as a grid of small buttons, three per row (nine tabs, three rows), so nothing has to be
+/* Phone: every tab visible at once as a grid of small buttons, four per row (eight tabs, two rows), so nothing has to be
    scrolled sideways to be found (the owner's choice over a one-line scrolling strip). */
 @media (max-width:720px){
-  .tabs{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:4px;border-bottom:none}
+  .tabs{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:4px;border-bottom:none}
   .tabs label{padding:5px 2px;font-size:11.5px;line-height:1.15;text-align:center;
     white-space:normal;margin-bottom:0;border:1px solid var(--line);border-radius:6px;
     background:var(--surface);color:var(--ink2);display:flex;align-items:center;
@@ -205,7 +203,6 @@ td.num{text-align:right;font-variant-numeric:tabular-nums}
   #tab-rtl:checked~.tabs label[for="tab-rtl"],
   #tab-oi:checked~.tabs label[for="tab-oi"],
   #tab-csm:checked~.tabs label[for="tab-csm"],
-  #tab-macro:checked~.tabs label[for="tab-macro"],
   #tab-micro:checked~.tabs label[for="tab-micro"],
   #tab-mx:checked~.tabs label[for="tab-mx"],
   #tab-yld:checked~.tabs label[for="tab-yld"],
@@ -747,7 +744,6 @@ a{color:var(--accent)}
   <input type="radio" name="tab" id="tab-csm" class="tabin">
   <input type="radio" name="tab" id="tab-yld" class="tabin">
   <input type="radio" name="tab" id="tab-seas" class="tabin">
-  <input type="radio" name="tab" id="tab-macro" class="tabin">
   <input type="radio" name="tab" id="tab-micro" class="tabin">
   <nav class="tabs" role="tablist" aria-label="Dashboard views">
     <label for="tab-mx">Matrix</label>
@@ -757,7 +753,6 @@ a{color:var(--accent)}
     <label for="tab-csm">CSM</label>
     <label for="tab-yld">Rates</label>
     <label for="tab-seas">Seasonality</label>
-    <label for="tab-macro">Brief</label>
     <label for="tab-micro">News</label>
   </nav>
 
@@ -768,7 +763,6 @@ a{color:var(--accent)}
   <div class="panel" id="p-csm">{{CSM_PANEL}}</div>
   <div class="panel" id="p-yld">{{RATES_PANEL}}</div>
   <div class="panel" id="p-seas">{{SEASONALITY_PANEL}}</div>
-  <div class="panel" id="p-macro">{{MACRO_PANEL}}</div>
   <div class="panel" id="p-micro">{{MICRO_PANEL}}</div>
   {{COT_DRILLDOWN}}
 
