@@ -840,6 +840,7 @@ a{color:var(--accent)}
   </div><!-- /tabwrap -->
 
   <footer>
+    <p class="credit"><b>Credits.</b> Based on the teachings of Sajid Ahmad.</p>
     <p><b>Sources.</b> Positioning and open interest from the CFTC Commitments of Traders via
     tradingster.com &mdash; the financial report (Leveraged Funds) for currencies, the
     disaggregated report (Managed Money) for commodities. Calendar, actuals and forecasts from
