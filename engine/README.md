@@ -233,6 +233,16 @@ indicators where higher is worse (unemployment, claims, deficits), weighted by i
 then decayed with a 36-hour half-life and squashed with `tanh` so one busy morning cannot
 dominate.
 
+## CSM tab: CM Strength meter
+
+The CSM tab runs the method of the MT4 "CM Strength" indicator (`cm_strength.py`): for each
+of the 28 major pairs, where price sits in today's high-low range (day starts 17:00 New York),
+bucketed 0-9; the base currency takes the bucket, the quote currency 9 minus it; a currency's
+strength is the average of its 7 pairs. Arrows compare with 30 minutes earlier. Prices are
+Yahoo 5-minute bars, recomputed on every refresh, so the page states the price time. It is
+display only and feeds no score. The old livecharts.co.uk meter (`csm.py`) is kept as a
+backup: refresh.yml still refreshes its cache, but it is not rendered.
+
 ## The 31-indicator checklist
 
 Seven categories. Started 7×4=28; on 2026-08-30 three FX-relevant drivers that were reaching
@@ -377,6 +387,7 @@ python test_reliability.py        # freshness, outages, delivery, corrections - 
 python test_publish_state.py      # feed publishing against real git - 88 checks
 python test_cot_table.py          # Legacy COT tables + 50-week reports - 142 checks
 python ../pi/test_pi_check.py     # the Raspberry Pi report trigger - 35 checks
+python test_cm_strength.py        # the CSM tab (CM Strength meter) - 93 checks
 ```
 
 All are stdlib-only and run offline. `test_reliability.py` works against a temporary

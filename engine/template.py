@@ -137,6 +137,7 @@ table{border-collapse:collapse;width:100%;font-size:13px}
 .oi-hist table.oi-tw{min-width:0}  /* fits a phone, no sideways scroll */
 /* CSM — currency strength meter */
 .csm-table{max-width:520px}
+.csm-table td,.csm-table th{padding-left:8px;padding-right:8px}  /* 6 columns fit a phone */
 .csm-ccy{font-family:"IBM Plex Mono",monospace;font-weight:600;width:48px}
 .csm-bar-cell{width:55%;padding:10px 8px}
 .csm-bar{height:18px;border-radius:4px;transition:width .3s}
