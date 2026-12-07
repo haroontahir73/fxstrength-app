@@ -1,5 +1,61 @@
 [
  {
+  "when": "07 Dec 04:52 UTC",
+  "iso": "2026-12-07T04:52:53.540518+00:00",
+  "cat": "oil_supply_tight",
+  "title": "OIL STRONG LONG | OIL - supply getting tighter",
+  "body": "\ud83d\udee2 OIL \u2014 supply getting tighter\n\nCrude Oil Declines As Rising US Crude And Fuel Stocks Ease Supply Disruption Fears By Kedia Advisory - Investing.com India  (Investing.com India)\n\nWHY: Fewer barrels reaching the market than people expected. Buyers chase what is left, so the price goes up.\n\nGOLD   \u2192    no clean read - the inflation-hedge step does not hold up in the data\nSILVER \u2192    no clean read - measured against the call\nOIL    \u2191\u2191\u2191  STRONG \u2014 go hunt longs - the direct hit\n        [CONFIDENT - right 63% of 54 past cases]\n\nNOW  Gold 3,794 (+0.3%)   Silver 45.97 (+0.6%)   WTI 84.40 (+1.5%)   DXY 105.01 (+0.1%)   US10Y 5.02 (-1.1%)\n\nFLIP: if the disruption turns out to be small or short, it fades within days",
+  "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQNWloektQQ2hFa1hlQWRVcTRYa0FJMFdoTEpoQS1XS0h3Y3d2VWhJdHByQnZCRmJ2bEhmYmVhU3kwRmoyWGdsN0ZaYkI4OWk5T2sxbGZGc1lLQ3REVnRQckhZbFNzNVhYNzczR0l5S2V2Rl9DMVBFWWZnYXB4TTFFbTBZSHRtWjZnOU5jUDdJSy1hR05mMXg3X2tINFh4enlreEIwMkl1MDljQzV1MzdiVXRRaE9ETUxFVmNKOFBXOUhtZFcxQU1yd2pabTFWc1V3WDBj?oc=5",
+  "talk": false,
+  "pushed": true,
+  "queued_for_retry": false,
+  "push_error": "",
+  "px": {
+   "Gold": 3793.9,
+   "Silver": 45.965,
+   "WTI": 84.4
+  },
+  "parts": {
+   "emoji": "\ud83d\udee2",
+   "label": "OIL \u2014 supply getting tighter",
+   "headline": "Crude Oil Declines As Rising US Crude And Fuel Stocks Ease Supply Disruption Fears By Kedia Advisory - Investing.com India",
+   "src": "Investing.com India",
+   "why": "Fewer barrels reaching the market than people expected. Buyers chase what is left, so the price goes up.",
+   "leans": [
+    {
+     "label": "GOLD",
+     "arrow": "\u2192",
+     "dir": "flat",
+     "strength": 0,
+     "call": "no clean read",
+     "reason": "the inflation-hedge step does not hold up in the data",
+     "record": ""
+    },
+    {
+     "label": "SILVER",
+     "arrow": "\u2192",
+     "dir": "flat",
+     "strength": 0,
+     "call": "no clean read",
+     "reason": "measured against the call",
+     "record": ""
+    },
+    {
+     "label": "OIL",
+     "arrow": "\u2191\u2191\u2191",
+     "dir": "up",
+     "strength": 3,
+     "call": "STRONG \u2014 go hunt longs",
+     "reason": "the direct hit",
+     "record": "CONFIDENT - right 63% of 54 past cases"
+    }
+   ],
+   "snap": "NOW  Gold 3,794 (+0.3%)   Silver 45.97 (+0.6%)   WTI 84.40 (+1.5%)   DXY 105.01 (+0.1%)   US10Y 5.02 (-1.1%)",
+   "reality": "",
+   "flip": "if the disruption turns out to be small or short, it fades within days"
+  }
+ },
+ {
   "when": "07 Dec 03:56 UTC",
   "iso": "2026-12-07T03:56:12.598293+00:00",
   "cat": "rates_down",
@@ -3301,62 +3357,6 @@
    "snap": "NOW  Gold 3,784 (+2.8%)   Silver 46.73 (+5.6%)   WTI 85.48 (-1.7%)   DXY 105.01 (+0.2%)   US10Y 5.09 (+0.3%)",
    "reality": "",
    "flip": "any hint of a ceasefire and the whole premium comes straight out"
-  }
- },
- {
-  "when": "02 Dec 18:58 UTC",
-  "iso": "2026-12-02T18:58:18.177786+00:00",
-  "cat": "oil_supply_loose",
-  "title": "TALK | OIL SHORT | OIL - more barrels coming",
-  "body": "\ud83d\udee2 OIL \u2014 more barrels coming\n\nWhy Geopolitical Risks Could Outweigh Oil Supply Glut Fears - Seeking Alpha  (Seeking Alpha)\n\n^ This is TALK, not something that has happened yet. Conviction cut one notch.\n\nWHY: More supply than the market expected. Too much oil chasing the same buyers means a lower price.\n\nGOLD   \u2192    no clean read - no direct link\nSILVER \u2192    no clean read - no direct link\nOIL    \u2193\u2193   look for shorts - extra barrels push the price down (talk, not action yet)\n        [NOT TESTED - no history to judge this on]\n\nNOW  Gold 3,678 (+1.4%)   Silver 44.69 (+4.4%)   WTI 86.85 (+0.5%)   DXY 104.83 (+0.1%)   US10Y 5.07 (+0.3%)\n\nFLIP: OPEC often says more than it actually pumps \u2014 watch the real exports",
-  "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNMUhtNzc4aUlQbXQ5Z05OS1pwYVhLSDdzenkwc2hLdWhELXdfLW9tYVhGdHVRcV9xbVZrXzlfaS0xS0FEX09fTXNoX254MHVwak4zNThYclNPWGtaVDEwT0h5bTlCRFJNWDFoeURyNmtiaEpuLUkwR3pCeU9jODFWNlJ6ejJIM0VUdG1VZXJkbWFjeEpYTUdsVVZlYktCSlFabUVOREdDTjJKRHowd09WdGZ0WlBzUFktUEQ4VWM0TGVCaTA?oc=5",
-  "talk": true,
-  "pushed": true,
-  "queued_for_retry": false,
-  "push_error": "",
-  "px": {
-   "Gold": 3678.2,
-   "Silver": 44.69,
-   "WTI": 86.85
-  },
-  "parts": {
-   "emoji": "\ud83d\udee2",
-   "label": "OIL \u2014 more barrels coming",
-   "headline": "Why Geopolitical Risks Could Outweigh Oil Supply Glut Fears - Seeking Alpha",
-   "src": "Seeking Alpha",
-   "why": "More supply than the market expected. Too much oil chasing the same buyers means a lower price.",
-   "leans": [
-    {
-     "label": "GOLD",
-     "arrow": "\u2192",
-     "dir": "flat",
-     "strength": 0,
-     "call": "no clean read",
-     "reason": "no direct link",
-     "record": ""
-    },
-    {
-     "label": "SILVER",
-     "arrow": "\u2192",
-     "dir": "flat",
-     "strength": 0,
-     "call": "no clean read",
-     "reason": "no direct link",
-     "record": ""
-    },
-    {
-     "label": "OIL",
-     "arrow": "\u2193\u2193",
-     "dir": "down",
-     "strength": 2,
-     "call": "look for shorts",
-     "reason": "extra barrels push the price down (talk, not action yet)",
-     "record": "NOT TESTED - no history to judge this on"
-    }
-   ],
-   "snap": "NOW  Gold 3,678 (+1.4%)   Silver 44.69 (+4.4%)   WTI 86.85 (+0.5%)   DXY 104.83 (+0.1%)   US10Y 5.07 (+0.3%)",
-   "reality": "",
-   "flip": "OPEC often says more than it actually pumps \u2014 watch the real exports"
   }
  }
 ]
