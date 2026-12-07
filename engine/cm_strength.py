@@ -26,6 +26,14 @@ WHERE IT DIFFERS FROM MT4
 - MT4 recomputes every second. The desk recomputes on each refresh, so the page states the
   time of the prices it used.
 
+LIVE FROM MT4 (when LIVE_URL is set)
+The "CM Strength Live" EA in MT4 writes the indicator's own 8 scores (your broker's prices,
+every few seconds) to a Firebase Realtime Database at LIVE_URL/csm/live.json. The page
+streams that node and shows it in place of the Yahoo table while its Firebase timestamp is
+under LIVE_STALE_S old. Older than that (PC or MT4 off) the Yahoo table comes back with an
+"MT4 offline since" line, and the page switches to live again by itself when MT4 sends.
+Read-only for the page; only the EA, holding the database secret, can write.
+
 FAILURES (the desk rule: never present old data as current, never throw away good data)
 - Fewer than MIN_PAIRS pairs fetched: the last good reading (data/cm_strength.json) is
   shown, marked stale with its age. Past MAX_STALE_H it is withdrawn instead.
@@ -35,6 +43,7 @@ from __future__ import annotations
 
 import datetime as dt
 import json
+import re
 import sys
 import urllib.request
 from concurrent.futures import ThreadPoolExecutor
@@ -62,6 +71,12 @@ PREV_MINUTES = 30         # arrow: compare with the price this long before the l
 MIN_PAIRS = 20            # fewer pairs than this and the reading is not shown as current
 MAX_STALE_H = 24          # a cached reading older than this is withdrawn, not shown
 CLOSED_AFTER_MIN = 90     # latest price older than this -> say the market is closed/quiet
+
+# Live MT4 feed. Empty = Yahoo only. The URL is public by design (the page reads it); the
+# write secret lives only in the EA's inputs on the PC.
+LIVE_URL = ""
+LIVE_STALE_S = 150        # no MT4 send for this long -> treat MT4 as offline
+_LIVE_RE = re.compile(r"^https://[a-z0-9-]+(\.[a-z0-9-]+)*\.(firebaseio\.com|firebasedatabase\.app)$")
 
 HOSTS = ("https://query1.finance.yahoo.com", "https://query2.finance.yahoo.com")
 CHART = "{host}/v8/finance/chart/{sym}=X?range=5d&interval=5m"
@@ -277,16 +292,38 @@ def _hm(iso: str) -> str:
     return t.strftime("%a %d %b %H:%M UTC")
 
 
-def render(snap: dict, now: dt.datetime | None = None) -> str:
-    now = now or dt.datetime.now(UTC)
+def valid_live_url(url: str) -> bool:
+    return bool(url) and bool(_LIVE_RE.match(url))
+
+
+_THEAD = ('<thead><tr><th></th><th>Currency</th><th>Strength</th><th>Score</th><th></th>'
+          '<th></th></tr></thead>')
+
+
+def render(snap: dict, now: dt.datetime | None = None, live_url: str | None = None) -> str:
+    """The CSM tab: the Yahoo table, plus the live MT4 layer when a live URL is set."""
+    live_url = LIVE_URL if live_url is None else live_url
+    live = valid_live_url(live_url)
     head = ('<section class="csm-section">'
             '<h2>Currency Strength Meter</h2>'
             '<p class="sub">CM Strength method (your MT4 indicator): where each currency sits '
             'in today\'s high&ndash;low range across its 7 pairs, 0&ndash;9. The day starts '
             '17:00 New York. Arrows compare with 30 minutes earlier.</p>')
+    if not live:
+        return head + _yahoo_block(snap, now) + '</section>'
+    return (head
+            + '<p class="sub" id="cms-status">Connecting to MT4&hellip;</p>'
+            + '<div id="cms-live" hidden><table class="csm-table">' + _THEAD
+            + '<tbody id="cms-live-body"></tbody></table></div>'
+            + '<div id="cms-yahoo"><p class="sub"><b>Yahoo version</b> (used while MT4 is '
+              'off)</p>' + _yahoo_block(snap, now) + '</div>'
+            + _live_js(live_url) + '</section>')
+
+
+def _yahoo_block(snap: dict, now: dt.datetime | None = None) -> str:
+    now = now or dt.datetime.now(UTC)
     if snap.get("unavailable"):
-        return head + (f'<p class="sub">Not available this refresh: {esc(snap["reason"])}.'
-                       '</p></section>')
+        return f'<p class="sub">Not available this refresh: {esc(snap["reason"])}.</p>'
 
     notes = [f'Prices to {_hm(snap["as_of"])} &middot; {snap["pairs_ok"]}/{len(PAIRS)} pairs '
              '&middot; Yahoo 5-minute bars']
@@ -320,10 +357,61 @@ def render(snap: dict, now: dt.datetime | None = None) -> str:
             f'<td class="num">{arrow}</td>'
             f'<td class="csm-label" style="color:{color}">{label}</td></tr>')
 
-    return (head + warn + f'<p class="sub">{" &middot; ".join(notes)}</p>'
-            '<table class="csm-table"><thead><tr><th></th><th>Currency</th><th>Strength</th>'
-            '<th>Score</th><th></th><th></th></tr></thead>'
-            f'<tbody>{"".join(rows)}</tbody></table></section>')
+    return (warn + f'<p class="sub">{" &middot; ".join(notes)}</p>'
+            f'<table class="csm-table">{_THEAD}<tbody>{"".join(rows)}</tbody></table>')
+
+
+def _live_js(url: str) -> str:
+    """Streams LIVE_URL/csm/live.json (Firebase REST, EventSource) with a 5 s poll as backstop.
+    ES5 only: it runs in the Android app's WebView too."""
+    return ("<script>(function(){"
+            f"var BASE={json.dumps(url)},STALE={LIVE_STALE_S * 1000};"
+            "var ORDER=['USD','EUR','GBP','JPY','AUD','NZD','CAD','CHF'];"
+            "var live=document.getElementById('cms-live'),yah=document.getElementById('cms-yahoo'),"
+            "st=document.getElementById('cms-status'),body=document.getElementById('cms-live-body');"
+            "if(!live||!yah||!st||!body)return;"
+            "var last=null,streaming=false;"
+            "function esc(x){return String(x).replace(/[&<>\"]/g,function(c){"
+            "return{'&':'&amp;','<':'&lt;','>':'&gt;','\"':'&quot;'}[c];});}"
+            "function band(s){if(s<2)return['#dc2626','Weak'];if(s<=3)return['#ea580c','Soft'];"
+            "if(s>7)return['#16a34a','Strong'];if(s>6)return['#65a30d','Firm'];"
+            "if(s>5)return['#ca8a04','Mild'];return['#8b8d98','Neutral'];}"
+            "function hm(ms){var d=new Date(ms);function z(n){return(n<10?'0':'')+n;}"
+            "return z(d.getUTCHours())+':'+z(d.getUTCMinutes())+' UTC';}"
+            "function draw(d){var r=[];ORDER.forEach(function(c,i){var v=d.ccy[c];"
+            "if(v&&typeof v.s==='number')r.push([c,v,i]);});"
+            "r.sort(function(a,b){return(b[1].s-a[1].s)||(a[2]-b[2]);});var h='';"
+            "r.forEach(function(x,i){var s=x[1].s,p=x[1].p,b=band(s),ar;"
+            "if(typeof p!=='number'||Math.abs(s-p)<1e-9)ar='<span class=\"mut\">&ndash;</span>';"
+            "else if(s>p)ar='<span style=\"color:var(--pos)\">&#9650;</span>';"
+            "else ar='<span style=\"color:var(--neg)\">&#9660;</span>';"
+            "h+='<tr><td class=\"mut num\">'+(i+1)+'.</td><td class=\"csm-ccy\">'+x[0]+'</td>'"
+            "+'<td class=\"csm-bar-cell\"><div class=\"csm-bar\" style=\"width:'"
+            "+Math.max(s/9*100,2).toFixed(0)+'%;background:'+b[0]+'\"></div></td>'"
+            "+'<td class=\"csm-score\" style=\"color:'+b[0]+'\">'+s.toFixed(1)+'</td>'"
+            "+'<td class=\"num\">'+ar+'</td><td class=\"csm-label\" style=\"color:'+b[0]+'\">'"
+            "+b[1]+'</td></tr>';});body.innerHTML=h;}"
+            "function tick(){var fresh=!!(last&&last.ts&&(Date.now()-last.ts)<STALE);"
+            "live.hidden=!fresh;yah.hidden=fresh;"
+            "if(fresh){var sec=Math.max(0,Math.round((Date.now()-last.ts)/1000));"
+            "st.innerHTML='<b style=\"color:var(--pos)\">&#9679; Live from MT4</b> &middot; '"
+            "+esc(last.broker||'')+' &middot; updated '+sec+'s ago &middot; broker time '"
+            "+esc(last.server_time||'');}"
+            "else if(last&&last.ts){st.innerHTML='<span style=\"color:var(--warn)\">MT4 offline "
+            "since '+hm(last.ts)+'</span> &middot; showing the Yahoo version. It switches back to "
+            "live by itself when MT4 is on.';}"
+            "else{st.innerHTML='MT4 not connected &middot; showing the Yahoo version.';}}"
+            "function apply(d){if(d&&d.ccy&&typeof d.ts==='number'){last=d;draw(d);}tick();}"
+            "function poll(){if(!window.fetch){tick();return;}"
+            "fetch(BASE+'/csm/live.json').then(function(r){return r.json();})"
+            ".then(apply)['catch'](function(){tick();});}"
+            "if(window.EventSource){try{var es=new EventSource(BASE+'/csm/live.json');"
+            "es.addEventListener('put',function(e){streaming=true;var m=JSON.parse(e.data);"
+            "if(m.path==='/')apply(m.data);else poll();});"
+            "es.addEventListener('patch',function(){poll();});"
+            "es.onerror=function(){streaming=false;};}catch(e){}}"
+            "poll();setInterval(function(){if(!streaming)poll();tick();},5000);"
+            "})();</script>")
 
 
 def panel() -> str:
