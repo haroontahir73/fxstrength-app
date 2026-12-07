@@ -1,5 +1,61 @@
 [
  {
+  "when": "07 Dec 05:06 UTC",
+  "iso": "2026-12-07T05:06:05.565067+00:00",
+  "cat": "rates_down",
+  "title": "GOLD+SILVER LONG | FED - leaning toward rate cuts",
+  "body": "\ud83d\udcb8 FED \u2014 leaning toward rate cuts\n\nFACT FOCUS: Trump claims there 'is no real inflation,' demands Fed cut rates - Newsday  (Newsday)\n\nWHY: Lower US rates mean cash pays you less, so holding gold costs you nothing in lost interest. The dollar usually weakens too, and everything priced in dollars gets cheaper for the rest of the world.\n\nGOLD   \u2191\u2191   look for longs - cheaper money is gold's best friend (eased by self-check)\n        [NOT TESTED - no history to judge this on]\nSILVER \u2191\u2191   look for longs - follows gold up, only harder (eased by self-check)\n        [NOT TESTED - no history to judge this on]\nOIL    \u2191    mild long bias - weaker dollar + a bit more growth\n        [NOT TESTED - no history to judge this on]\n\nNOW  Gold 3,790 (+0.5%)   Silver 45.93 (+0.0%)   WTI 84.40 (+0.0%)   DXY 105.03 (-0.0%)   US10Y 5.02 (-1.1%)\n\nFLIP: a hot inflation print would kill the cut hopes",
+  "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPcHdJRFVONjFMNVMxXzYyYk1QVHRCazRnam5TdFVuRXNYY1BacW5WcG1wR3F3Ulh5XzZQRjZtV1QzZHJXYTB5NTA0UXljNkdDcHV3dkFKV080Qm5CclA5UHNJQkR0SDBuM3RtUWFlWk9LT0hPZGtWTTk1TkdSOGcwUHZqTHV6VjhvM1NTazhUbw?oc=5",
+  "talk": false,
+  "pushed": true,
+  "queued_for_retry": false,
+  "push_error": "",
+  "px": {
+   "Gold": 3790.5,
+   "Silver": 45.93,
+   "WTI": 84.4
+  },
+  "parts": {
+   "emoji": "\ud83d\udcb8",
+   "label": "FED \u2014 leaning toward rate cuts",
+   "headline": "FACT FOCUS: Trump claims there 'is no real inflation,' demands Fed cut rates - Newsday",
+   "src": "Newsday",
+   "why": "Lower US rates mean cash pays you less, so holding gold costs you nothing in lost interest. The dollar usually weakens too, and everything priced in dollars gets cheaper for the rest of the world.",
+   "leans": [
+    {
+     "label": "GOLD",
+     "arrow": "\u2191\u2191",
+     "dir": "up",
+     "strength": 2,
+     "call": "look for longs",
+     "reason": "cheaper money is gold's best friend (eased by self-check)",
+     "record": "NOT TESTED - no history to judge this on"
+    },
+    {
+     "label": "SILVER",
+     "arrow": "\u2191\u2191",
+     "dir": "up",
+     "strength": 2,
+     "call": "look for longs",
+     "reason": "follows gold up, only harder (eased by self-check)",
+     "record": "NOT TESTED - no history to judge this on"
+    },
+    {
+     "label": "OIL",
+     "arrow": "\u2191",
+     "dir": "up",
+     "strength": 1,
+     "call": "mild long bias",
+     "reason": "weaker dollar + a bit more growth",
+     "record": "NOT TESTED - no history to judge this on"
+    }
+   ],
+   "snap": "NOW  Gold 3,790 (+0.5%)   Silver 45.93 (+0.0%)   WTI 84.40 (+0.0%)   DXY 105.03 (-0.0%)   US10Y 5.02 (-1.1%)",
+   "reality": "",
+   "flip": "a hot inflation print would kill the cut hopes"
+  }
+ },
+ {
   "when": "07 Dec 04:52 UTC",
   "iso": "2026-12-07T04:52:53.540518+00:00",
   "cat": "oil_supply_tight",
@@ -3301,62 +3357,6 @@
    "snap": "NOW  Gold 3,776 (+2.6%)   Silver 46.64 (+5.4%)   WTI 85.24 (-2.0%)   DXY 105.07 (+0.2%)   US10Y 5.09 (+0.3%)",
    "reality": "",
    "flip": "if the disruption turns out to be small or short, it fades within days"
-  }
- },
- {
-  "when": "03 Dec 16:27 UTC",
-  "iso": "2026-12-03T16:27:08.078397+00:00",
-  "cat": "geo_escalation",
-  "title": "OIL STRONG LONG | GEOPOLITICS - escalation",
-  "body": "\ud83d\udea8 GEOPOLITICS \u2014 escalation\n\nFinancialJuice: CENTCOM: CENTCOM forces continue to enforce blockade against all commercial vessels attempting to enter or depart Iranian ports and coastal areas - Post on X\n\nWHY: War scares people into buying safety, and it threatens the supply of oil coming out of the region.\n\nGOLD   \u2191    mild long bias - the classic panic buy\n        [often right (61% of 83) but the move is tiny]\nSILVER \u2192    no clean read - no measurable edge - it is half an industrial metal\nOIL    \u2191\u2191\u2191  STRONG \u2014 go hunt longs - supply at risk = price up fast\n        [CONFIDENT - right 63% of 83 past cases]\n\nNOW  Gold 3,784 (+2.8%)   Silver 46.73 (+5.6%)   WTI 85.48 (-1.7%)   DXY 105.01 (+0.2%)   US10Y 5.09 (+0.3%)\n\nFLIP: any hint of a ceasefire and the whole premium comes straight out",
-  "link": "https://www.financialjuice.com/News/9878506/CENTCOM-CENTCOM-forces-continue-to-enforce-blockade-against-all-commercial-vessels-attempting-to-enter-or-depart-Iranian-ports-and-coastal-areas---Post-on-X.aspx?xy=rss",
-  "talk": false,
-  "pushed": true,
-  "queued_for_retry": false,
-  "push_error": "",
-  "px": {
-   "Gold": 3783.8,
-   "Silver": 46.725,
-   "WTI": 85.48
-  },
-  "parts": {
-   "emoji": "\ud83d\udea8",
-   "label": "GEOPOLITICS \u2014 escalation",
-   "headline": "FinancialJuice: CENTCOM: CENTCOM forces continue to enforce blockade against all commercial vessels attempting to enter or depart Iranian ports and coastal areas - Post on X",
-   "src": "",
-   "why": "War scares people into buying safety, and it threatens the supply of oil coming out of the region.",
-   "leans": [
-    {
-     "label": "GOLD",
-     "arrow": "\u2191",
-     "dir": "up",
-     "strength": 1,
-     "call": "mild long bias",
-     "reason": "the classic panic buy",
-     "record": "often right (61% of 83) but the move is tiny"
-    },
-    {
-     "label": "SILVER",
-     "arrow": "\u2192",
-     "dir": "flat",
-     "strength": 0,
-     "call": "no clean read",
-     "reason": "no measurable edge - it is half an industrial metal",
-     "record": ""
-    },
-    {
-     "label": "OIL",
-     "arrow": "\u2191\u2191\u2191",
-     "dir": "up",
-     "strength": 3,
-     "call": "STRONG \u2014 go hunt longs",
-     "reason": "supply at risk = price up fast",
-     "record": "CONFIDENT - right 63% of 83 past cases"
-    }
-   ],
-   "snap": "NOW  Gold 3,784 (+2.8%)   Silver 46.73 (+5.6%)   WTI 85.48 (-1.7%)   DXY 105.01 (+0.2%)   US10Y 5.09 (+0.3%)",
-   "reality": "",
-   "flip": "any hint of a ceasefire and the whole premium comes straight out"
   }
  }
 ]
