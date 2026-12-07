@@ -328,7 +328,14 @@ def render(snap: dict, now: dt.datetime | None = None) -> str:
 
 def panel() -> str:
     """The CSM tab (called by build_dashboard)."""
-    return render(load())
+    snap = load()
+    if snap.get("unavailable"):
+        print(f"  CM Strength: unavailable ({snap['reason']})")
+    else:
+        top = " > ".join(f"{c} {v['strength']:.1f}" for c, v in ranked(snap["currencies"]))
+        print(f"  CM Strength: {snap['pairs_ok']}/{len(PAIRS)} pairs, prices to {snap['as_of']}"
+              f"{' (STALE)' if snap.get('stale') else ''}: {top}")
+    return render(snap)
 
 
 if __name__ == "__main__":
