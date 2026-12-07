@@ -246,7 +246,7 @@ backup: refresh.yml still refreshes its cache, but it is not rendered.
 **Live from MT4.** With `cm_strength.LIVE_URL` set to a Firebase Realtime Database URL, the
 tab streams `csm/live.json`, written every few seconds by the "CM Strength Live" EA in MT4
 (the indicator's own scores on the broker's prices). While the last MT4 send is under
-`LIVE_STALE_S` (150 s) old the tab shows it; otherwise it shows the Yahoo table with "MT4
+`LIVE_STALE_S` (15 min) old the tab shows it; otherwise it shows the Yahoo table with "MT4
 offline since …" and switches back by itself when MT4 sends again. The page only reads; the
 database secret lives in the EA's inputs on the PC.
 

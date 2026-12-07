@@ -75,7 +75,7 @@ CLOSED_AFTER_MIN = 90     # latest price older than this -> say the market is cl
 # Live MT4 feed. Empty = Yahoo only. The URL is public by design (the page reads it); the
 # write secret lives only in the EA's inputs on the PC.
 LIVE_URL = ""
-LIVE_STALE_S = 150        # no MT4 send for this long -> treat MT4 as offline
+LIVE_STALE_S = 900        # no MT4 send for 15 min -> treat MT4 as offline
 _LIVE_RE = re.compile(r"^https://[a-z0-9-]+(\.[a-z0-9-]+)*\.(firebaseio\.com|firebasedatabase\.app)$")
 
 HOSTS = ("https://query1.finance.yahoo.com", "https://query2.finance.yahoo.com")
@@ -393,9 +393,10 @@ def _live_js(url: str) -> str:
             "+b[1]+'</td></tr>';});body.innerHTML=h;}"
             "function tick(){var fresh=!!(last&&last.ts&&(Date.now()-last.ts)<STALE);"
             "live.hidden=!fresh;yah.hidden=fresh;"
-            "if(fresh){var sec=Math.max(0,Math.round((Date.now()-last.ts)/1000));"
+            "if(fresh){var sec=Math.max(0,Math.round((Date.now()-last.ts)/1000)),"
+            "ago=sec<90?sec+'s':Math.round(sec/60)+' min';"
             "st.innerHTML='<b style=\"color:var(--pos)\">&#9679; Live from MT4</b> &middot; '"
-            "+esc(last.broker||'')+' &middot; updated '+sec+'s ago &middot; broker time '"
+            "+esc(last.broker||'')+' &middot; updated '+ago+' ago &middot; broker time '"
             "+esc(last.server_time||'');}"
             "else if(last&&last.ts){st.innerHTML='<span style=\"color:var(--warn)\">MT4 offline "
             "since '+hm(last.ts)+'</span> &middot; showing the Yahoo version. It switches back to "
