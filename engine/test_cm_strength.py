@@ -269,7 +269,7 @@ def test_arrows_and_render():
         check(g, "no earlier price -> no arrow",
               cm.direction({"strength": 5.0, "prev": None}) == 0)
 
-        html = cm.render(up, now=now)
+        html = cm.render(up, now=now, live_url="")
         check(g, "titled as the CSM tab", "Currency Strength Meter" in html)
         check(g, "names the method", "CM Strength" in html)
         check(g, "ranked strongest first", html.index(">GBP<") < html.index(">JPY<"))
@@ -281,20 +281,21 @@ def test_arrows_and_render():
         check(g, "fresh reading has no warning", "Market closed" not in html
               and "Live prices failed" not in html)
 
-        sat = cm.render(up, now=T("2026-12-05T12:00:00") + dt.timedelta(days=2))
+        sat = cm.render(up, now=T("2026-12-05T12:00:00") + dt.timedelta(days=2), live_url="")
         check(g, "prices >90 min old -> says market closed / quiet", "Market closed" in sat)
 
         stale = dict(up, stale=True, stale_reason="only 3 of 28 pairs priced this refresh",
                      stale_age_h=1.5)
-        sh = cm.render(stale, now=now)
+        sh = cm.render(stale, now=now, live_url="")
         check(g, "stale reading is labelled with reason and age",
               "Live prices failed" in sh and "1.5 h old" in sh and "only 3 of 28" in sh)
 
-        un = cm.render({"unavailable": True, "reason": "only 0 of 28 pairs <b>"}, now=now)
+        un = cm.render({"unavailable": True, "reason": "only 0 of 28 pairs <b>"}, now=now,
+                       live_url="")
         check(g, "unavailable shows the reason, escaped, and no table",
               "Not available" in un and "<b>" not in un and "csm-table" not in un)
         part = dict(up, missing=["NZDCAD", "NZDCHF"], pairs_ok=26)
-        check(g, "missing pairs are named", "Missing: NZDCAD, NZDCHF" in cm.render(part, now=now))
+        check(g, "missing pairs are named", "Missing: NZDCAD, NZDCHF" in cm.render(part, now=now, live_url=""))
 
     for score, label in ((1.9, "Weak"), (2.0, "Soft"), (3.0, "Soft"), (3.1, "Neutral"),
                          (5.0, "Neutral"), (5.1, "Mild"), (6.1, "Firm"), (7.0, "Firm"),
@@ -331,7 +332,8 @@ def test_live_layer():
                 "https://x.firebaseio.com.evil.com"):
         check(g, f"rejected: {bad[:40]}", not cm.valid_live_url(bad)
               and "<script" not in cm.render(snap, now=now, live_url=bad))
-    check(g, "live URL is off until it is set", cm.LIVE_URL == "" or cm.valid_live_url(cm.LIVE_URL))
+    check(g, "the desk's live URL is a valid Firebase URL", cm.valid_live_url(cm.LIVE_URL))
+    check(g, "default render includes the live layer", "EventSource" in cm.render(snap, now=now))
     un = cm.render({"unavailable": True, "reason": "x"}, now=now, live_url=url)
     check(g, "Yahoo unavailable still leaves the live layer working",
           "Not available" in un and "EventSource" in un)

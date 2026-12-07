@@ -157,7 +157,7 @@ jobs:
       # CM Strength meter (the CSM tab): the MT4 indicator's buckets and quote flip against a
       # literal transcription of CM_Strength.mq4, the 17:00 New York day across DST, the
       # 30-minute arrow, stale / closed / unavailable states, and the tab wiring. Offline.
-      - name: CM Strength meter suite (110 checks)
+      - name: CM Strength meter suite (111 checks)
         working-directory: engine
         run: python test_cm_strength.py
 
