@@ -32800,5 +32800,38 @@
   "outcome": "flat",
   "talk": false,
   "at": "2026-12-07T22:53:56.426289+00:00"
+ },
+ {
+  "id": "2026-12-08T01:16:50.605869+00:00|GOLD",
+  "cat": "rates_up",
+  "instr": "GOLD",
+  "dir": "down",
+  "strength": 2,
+  "chg": 0.076,
+  "outcome": "loss",
+  "talk": true,
+  "at": "2026-12-08T01:16:50.605869+00:00"
+ },
+ {
+  "id": "2026-12-08T01:16:50.605869+00:00|SILVER",
+  "cat": "rates_up",
+  "instr": "SILVER",
+  "dir": "down",
+  "strength": 1,
+  "chg": 1.212,
+  "outcome": "loss",
+  "talk": true,
+  "at": "2026-12-08T01:16:50.605869+00:00"
+ },
+ {
+  "id": "2026-12-08T01:16:50.605869+00:00|OIL",
+  "cat": "rates_up",
+  "instr": "OIL",
+  "dir": "down",
+  "strength": 1,
+  "chg": 0.494,
+  "outcome": "loss",
+  "talk": true,
+  "at": "2026-12-08T01:16:50.605869+00:00"
  }
 ]
