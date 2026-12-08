@@ -1,5 +1,61 @@
 [
  {
+  "when": "08 Dec 01:33 UTC",
+  "iso": "2026-12-08T01:33:07.647542+00:00",
+  "cat": "rates_up",
+  "title": "GOLD STRONG SHORT | FED - leaning toward higher rates",
+  "body": "\ud83d\udcb5 FED \u2014 leaning toward higher rates\n\nU.S. Fed Rate Hike Near Certainty as Bond Investors Weigh Strategy - \uc870\uc120\uc77c\ubcf4  (\uc870\uc120\uc77c\ubcf4)\n\nWHY: Higher US rates make cash and bonds pay more. Gold pays you nothing to hold it, so it becomes less attractive and money leaves it.\n\nGOLD   \u2193\u2193\u2193  STRONG \u2014 go hunt shorts - rates up = gold's worst enemy\n        [NOT TESTED - no history to judge this on]\nSILVER \u2193    mild short bias - same hit as gold, only bigger (eased by self-check)\n        [NOT TESTED - no history to judge this on]\nOIL    \u2193    mild short bias - only indirectly, via slower growth\n        [NOT TESTED - no history to judge this on]\n\nNOW  Gold 3,806 (+0.6%)   Silver 45.68 (-0.0%)   WTI 81.03 (-2.5%)   DXY 104.66 (-0.2%)   US10Y 5.00 (-0.4%)\n\nFLIP: a weak US jobs or inflation number takes this straight back off",
+  "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNMElrc2stS2Q4Nk1wWkQwbzVqUU9VSXN3eERoS0xFbE5hcDBHSExzVmVpMjZPSkEtZENDTVNzS0lxWFhxWTZtcjJpUURVcUs3aEhKdXktUXJ5ZEJqZENjU0YwWHhDNHI1TkpGMUl6NUhxOVZYUUdEb2llSEFHYVF5cVNFNWhzNFQyeG5FRVZB?oc=5",
+  "talk": false,
+  "pushed": true,
+  "queued_for_retry": false,
+  "push_error": "",
+  "px": {
+   "Gold": 3806.3,
+   "Silver": 45.68,
+   "WTI": 81.03
+  },
+  "parts": {
+   "emoji": "\ud83d\udcb5",
+   "label": "FED \u2014 leaning toward higher rates",
+   "headline": "U.S. Fed Rate Hike Near Certainty as Bond Investors Weigh Strategy - \uc870\uc120\uc77c\ubcf4",
+   "src": "\uc870\uc120\uc77c\ubcf4",
+   "why": "Higher US rates make cash and bonds pay more. Gold pays you nothing to hold it, so it becomes less attractive and money leaves it.",
+   "leans": [
+    {
+     "label": "GOLD",
+     "arrow": "\u2193\u2193\u2193",
+     "dir": "down",
+     "strength": 3,
+     "call": "STRONG \u2014 go hunt shorts",
+     "reason": "rates up = gold's worst enemy",
+     "record": "NOT TESTED - no history to judge this on"
+    },
+    {
+     "label": "SILVER",
+     "arrow": "\u2193",
+     "dir": "down",
+     "strength": 1,
+     "call": "mild short bias",
+     "reason": "same hit as gold, only bigger (eased by self-check)",
+     "record": "NOT TESTED - no history to judge this on"
+    },
+    {
+     "label": "OIL",
+     "arrow": "\u2193",
+     "dir": "down",
+     "strength": 1,
+     "call": "mild short bias",
+     "reason": "only indirectly, via slower growth",
+     "record": "NOT TESTED - no history to judge this on"
+    }
+   ],
+   "snap": "NOW  Gold 3,806 (+0.6%)   Silver 45.68 (-0.0%)   WTI 81.03 (-2.5%)   DXY 104.66 (-0.2%)   US10Y 5.00 (-0.4%)",
+   "reality": "",
+   "flip": "a weak US jobs or inflation number takes this straight back off"
+  }
+ },
+ {
   "when": "08 Dec 01:16 UTC",
   "iso": "2026-12-08T01:16:50.605869+00:00",
   "cat": "rates_up",
@@ -3268,62 +3324,6 @@
    "label": "OIL \u2014 supply getting tighter",
    "headline": "Iran claims 5 oil tankers exploded while trying to transit the Strait of Hormuz - WRTV",
    "src": "WRTV",
-   "why": "Fewer barrels reaching the market than people expected. Buyers chase what is left, so the price goes up.",
-   "leans": [
-    {
-     "label": "GOLD",
-     "arrow": "\u2192",
-     "dir": "flat",
-     "strength": 0,
-     "call": "no clean read",
-     "reason": "the inflation-hedge step does not hold up in the data",
-     "record": ""
-    },
-    {
-     "label": "SILVER",
-     "arrow": "\u2192",
-     "dir": "flat",
-     "strength": 0,
-     "call": "no clean read",
-     "reason": "measured against the call",
-     "record": ""
-    },
-    {
-     "label": "OIL",
-     "arrow": "\u2191\u2191\u2191",
-     "dir": "up",
-     "strength": 3,
-     "call": "STRONG \u2014 go hunt longs",
-     "reason": "the direct hit",
-     "record": "CONFIDENT - right 63% of 54 past cases"
-    }
-   ],
-   "snap": "NOW  Gold 3,783 (+0.3%)   Silver 46.12 (+0.4%)   WTI 83.15 (-1.4%)   DXY 104.94 (-0.1%)   US10Y 5.02 (-1.1%)",
-   "reality": "",
-   "flip": "if the disruption turns out to be small or short, it fades within days"
-  }
- },
- {
-  "when": "05 Dec 18:59 UTC",
-  "iso": "2026-12-05T18:59:08.933193+00:00",
-  "cat": "oil_supply_tight",
-  "title": "OIL STRONG LONG | OIL - supply getting tighter",
-  "body": "\ud83d\udee2 OIL \u2014 supply getting tighter\n\nFinancialJuice: Iran's Revolutionary Guards: five tankers explode after illicit oil transfers via unauthorized routes near Strait of Hormuz - Mehr\n\nWHY: Fewer barrels reaching the market than people expected. Buyers chase what is left, so the price goes up.\n\nGOLD   \u2192    no clean read - the inflation-hedge step does not hold up in the data\nSILVER \u2192    no clean read - measured against the call\nOIL    \u2191\u2191\u2191  STRONG \u2014 go hunt longs - the direct hit\n        [CONFIDENT - right 63% of 54 past cases]\n\nNOW  Gold 3,783 (+0.3%)   Silver 46.12 (+0.4%)   WTI 83.15 (-1.4%)   DXY 104.94 (-0.1%)   US10Y 5.02 (-1.1%)\n^ MARKETS ARE SHUT - that is the last close, not a live price. Expect a gap in this direction when they reopen Sunday 22:00 UTC.\n\nFLIP: if the disruption turns out to be small or short, it fades within days",
-  "link": "https://www.financialjuice.com/News/9881638/Irans-Revolutionary-Guards-five-tankers-explode-after-illicit-oil-transfers-via-unauthorized-routes-near-Strait-of-Hormuz---Mehr.aspx?xy=rss",
-  "talk": false,
-  "pushed": true,
-  "queued_for_retry": false,
-  "push_error": "",
-  "px": {
-   "Gold": 3783.3,
-   "Silver": 46.123,
-   "WTI": 83.15
-  },
-  "parts": {
-   "emoji": "\ud83d\udee2",
-   "label": "OIL \u2014 supply getting tighter",
-   "headline": "FinancialJuice: Iran's Revolutionary Guards: five tankers explode after illicit oil transfers via unauthorized routes near Strait of Hormuz - Mehr",
-   "src": "",
    "why": "Fewer barrels reaching the market than people expected. Buyers chase what is left, so the price goes up.",
    "leans": [
     {
