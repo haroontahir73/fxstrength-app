@@ -1,5 +1,61 @@
 [
  {
+  "when": "08 Dec 05:09 UTC",
+  "iso": "2026-12-08T05:09:34.822379+00:00",
+  "cat": "oil_supply_tight",
+  "title": "OIL STRONG LONG | OIL - supply getting tighter",
+  "body": "\ud83d\udee2 OIL \u2014 supply getting tighter\n\nCrude Oil Falls As 2027 Global Oversupply Fears Outweigh Supply Disruption Risks By Kedia Advisory - Investing.com India  (Investing.com India)\n\nWHY: Fewer barrels reaching the market than people expected. Buyers chase what is left, so the price goes up.\n\nGOLD   \u2192    no clean read - the inflation-hedge step does not hold up in the data\nSILVER \u2192    no clean read - measured against the call\nOIL    \u2191\u2191\u2191  STRONG \u2014 go hunt longs - the direct hit\n        [CONFIDENT - right 63% of 54 past cases]\n\nNOW  Gold 3,800 (+0.4%)   Silver 45.95 (+0.6%)   WTI 81.23 (-2.3%)   DXY 104.75 (-0.1%)   US10Y 5.00 (-0.4%)\n\nFLIP: if the disruption turns out to be small or short, it fades within days",
+  "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPUWZBY2EzVkNhcTF1Z0xuTVhra3MwRkhTcng2UXJqVWNETDFPb3pYSDNqS1BDdnBmbkRtWDRwNXo0ZXFUTHNjenJFbksycUMxVEplaTJ2VnNIS2tZbmIxWENELTFDejVrZHAtd3h4YldZWUNfYUhPalBDa1djZmxLY1hJNmFyaV9tRnI0RWFZVGtwRHc3OEVUbmdlLWlfSkJHSzViZmt0aDIwOEdBVzhDdjFTTDlKRV9HUGV1TnJUTGZ1R3ZCMkgtUmk4R0VJbmNi?oc=5",
+  "talk": false,
+  "pushed": true,
+  "queued_for_retry": false,
+  "push_error": "",
+  "px": {
+   "Gold": 3799.7,
+   "Silver": 45.955,
+   "WTI": 81.23
+  },
+  "parts": {
+   "emoji": "\ud83d\udee2",
+   "label": "OIL \u2014 supply getting tighter",
+   "headline": "Crude Oil Falls As 2027 Global Oversupply Fears Outweigh Supply Disruption Risks By Kedia Advisory - Investing.com India",
+   "src": "Investing.com India",
+   "why": "Fewer barrels reaching the market than people expected. Buyers chase what is left, so the price goes up.",
+   "leans": [
+    {
+     "label": "GOLD",
+     "arrow": "\u2192",
+     "dir": "flat",
+     "strength": 0,
+     "call": "no clean read",
+     "reason": "the inflation-hedge step does not hold up in the data",
+     "record": ""
+    },
+    {
+     "label": "SILVER",
+     "arrow": "\u2192",
+     "dir": "flat",
+     "strength": 0,
+     "call": "no clean read",
+     "reason": "measured against the call",
+     "record": ""
+    },
+    {
+     "label": "OIL",
+     "arrow": "\u2191\u2191\u2191",
+     "dir": "up",
+     "strength": 3,
+     "call": "STRONG \u2014 go hunt longs",
+     "reason": "the direct hit",
+     "record": "CONFIDENT - right 63% of 54 past cases"
+    }
+   ],
+   "snap": "NOW  Gold 3,800 (+0.4%)   Silver 45.95 (+0.6%)   WTI 81.23 (-2.3%)   DXY 104.75 (-0.1%)   US10Y 5.00 (-0.4%)",
+   "reality": "",
+   "flip": "if the disruption turns out to be small or short, it fades within days"
+  }
+ },
+ {
   "when": "08 Dec 04:56 UTC",
   "iso": "2026-12-08T04:56:31.710405+00:00",
   "cat": "geo_escalation",
@@ -3301,62 +3357,6 @@
    "snap": "NOW  Gold 3,783 (+0.3%)   Silver 46.12 (+0.4%)   WTI 83.15 (-1.4%)   DXY 104.94 (-0.1%)   US10Y 5.02 (-1.1%)",
    "reality": "",
    "flip": "any hint of a ceasefire and the whole premium comes straight out"
-  }
- },
- {
-  "when": "06 Dec 02:07 UTC",
-  "iso": "2026-12-06T02:07:48.222973+00:00",
-  "cat": "oil_supply_tight",
-  "title": "OIL STRONG LONG | OIL - supply getting tighter",
-  "body": "\ud83d\udee2 OIL \u2014 supply getting tighter\n\nIran claims 5 oil tankers exploded trying to transit Strait of Hormuz - The Economic Times  (The Economic Times)\n\nWHY: Fewer barrels reaching the market than people expected. Buyers chase what is left, so the price goes up.\n\nGOLD   \u2192    no clean read - the inflation-hedge step does not hold up in the data\nSILVER \u2192    no clean read - measured against the call\nOIL    \u2191\u2191\u2191  STRONG \u2014 go hunt longs - the direct hit\n        [CONFIDENT - right 63% of 54 past cases]\n\nNOW  Gold 3,783 (+0.3%)   Silver 46.12 (+0.4%)   WTI 83.15 (-1.4%)   DXY 104.94 (-0.1%)   US10Y 5.02 (-1.1%)\n^ MARKETS ARE SHUT - that is the last close, not a live price. Expect a gap in this direction when they reopen Sunday 22:00 UTC.\n\nFLIP: if the disruption turns out to be small or short, it fades within days",
-  "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxORncwcDJ0TlQxR3dnOWVRQ0k1R3FKN2h0azlFVFNIMEc4NzFtYlBGd09La0lFTnJwSFZzc1FRd2FwNVY2cGozS0FDSEFmTzVtZlRZUlpETm85QVZaYmVwVXB1X0lCZWJoMXZySEQydXFEaU0zaGJtdVBSUFJ6VWxTaGU0S2NYMlgxdXJqM0NGYnhsalhhVnRJbXI3Xy1JelpVYTdyVktON2xqSXpRc2dEeE9tb1l6d0c3ejFIaFdVaDZocXhlODdocDJkc0tYVmtMYnBSV3dCN19lcGpMVXMtUlctMVVIaXlv0gHuAUFVX3lxTFBwWnVaQnkta2JZcG9Sb216V05KOV9KbFZRR2Y1WmMwOXZ3eHJkUXc0d05LZHktMzB6czNWcnZYRjdzZHU4TFh2NDVHQWMweHdENjVWQ3ljWkRFX0xnTmh5TklyVmR6MXBTeld4QU1BWklKb0ZOOHNZTk9jOGQ5OTFNTWUySWxUc3lVN1Z2RFlQZG1UX1BleVdFdnV4RG9uQzk0U01GOWpaRGRHOWkyd0FaRWF0VmU3R1ByN2h2Tkl1SGotNXljY2dFWXJfRXVjTE5HVGRiWTdLLWQ1TkRoVWZCaVAxdUg0Y1Q3ampNeXc?oc=5",
-  "talk": false,
-  "pushed": true,
-  "queued_for_retry": false,
-  "push_error": "",
-  "px": {
-   "Gold": 3783.3,
-   "Silver": 46.123,
-   "WTI": 83.15
-  },
-  "parts": {
-   "emoji": "\ud83d\udee2",
-   "label": "OIL \u2014 supply getting tighter",
-   "headline": "Iran claims 5 oil tankers exploded trying to transit Strait of Hormuz - The Economic Times",
-   "src": "The Economic Times",
-   "why": "Fewer barrels reaching the market than people expected. Buyers chase what is left, so the price goes up.",
-   "leans": [
-    {
-     "label": "GOLD",
-     "arrow": "\u2192",
-     "dir": "flat",
-     "strength": 0,
-     "call": "no clean read",
-     "reason": "the inflation-hedge step does not hold up in the data",
-     "record": ""
-    },
-    {
-     "label": "SILVER",
-     "arrow": "\u2192",
-     "dir": "flat",
-     "strength": 0,
-     "call": "no clean read",
-     "reason": "measured against the call",
-     "record": ""
-    },
-    {
-     "label": "OIL",
-     "arrow": "\u2191\u2191\u2191",
-     "dir": "up",
-     "strength": 3,
-     "call": "STRONG \u2014 go hunt longs",
-     "reason": "the direct hit",
-     "record": "CONFIDENT - right 63% of 54 past cases"
-    }
-   ],
-   "snap": "NOW  Gold 3,783 (+0.3%)   Silver 46.12 (+0.4%)   WTI 83.15 (-1.4%)   DXY 104.94 (-0.1%)   US10Y 5.02 (-1.1%)",
-   "reality": "",
-   "flip": "if the disruption turns out to be small or short, it fades within days"
   }
  }
 ]
