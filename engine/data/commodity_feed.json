@@ -1,5 +1,61 @@
 [
  {
+  "when": "08 Dec 06:41 UTC",
+  "iso": "2026-12-08T06:41:17.110253+00:00",
+  "cat": "rates_down",
+  "title": "GOLD+SILVER LONG | FED - leaning toward rate cuts",
+  "body": "\ud83d\udcb8 FED \u2014 leaning toward rate cuts\n\nUS futures mixed as Trump demands giant Fed rate cut - scanx.trade  (scanx.trade)\n\nWHY: Lower US rates mean cash pays you less, so holding gold costs you nothing in lost interest. The dollar usually weakens too, and everything priced in dollars gets cheaper for the rest of the world.\n\nGOLD   \u2191\u2191   look for longs - cheaper money is gold's best friend (eased by self-check)\n        [NOT TESTED - no history to judge this on]\nSILVER \u2191\u2191   look for longs - follows gold up, only harder (eased by self-check)\n        [NOT TESTED - no history to judge this on]\nOIL    \u2191    mild long bias - weaker dollar + a bit more growth\n        [NOT TESTED - no history to judge this on]\n\nNOW  Gold 3,810 (+0.7%)   Silver 45.92 (+2.9%)   WTI 81.26 (-0.4%)   DXY 104.68 (+0.0%)   US10Y 5.00 (-0.4%)\n\nFLIP: a hot inflation print would kill the cut hopes",
+  "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPUV85Vk9BNUVuZ2tCMTRrN1NSc1ZqUnZ2Sm1kdzdjSlpCV2ZGMjJjM0UtSFBkX0pWNVMwVWNBekdRY0VmOGdzZndkY3kxV0tQcU5PenUyTmkwc1Y1VnpiN2JqeXVLS29CX3g0azNLVVZZMlpxd0ctalB1MEhOSkN2eENyeU9jU3pubjNHZGhmOGZFS3RoTE9jOW9hQ3dwSzZqVWFvaVdB?oc=5",
+  "talk": false,
+  "pushed": true,
+  "queued_for_retry": false,
+  "push_error": "",
+  "px": {
+   "Gold": 3810.1,
+   "Silver": 45.92,
+   "WTI": 81.26
+  },
+  "parts": {
+   "emoji": "\ud83d\udcb8",
+   "label": "FED \u2014 leaning toward rate cuts",
+   "headline": "US futures mixed as Trump demands giant Fed rate cut - scanx.trade",
+   "src": "scanx.trade",
+   "why": "Lower US rates mean cash pays you less, so holding gold costs you nothing in lost interest. The dollar usually weakens too, and everything priced in dollars gets cheaper for the rest of the world.",
+   "leans": [
+    {
+     "label": "GOLD",
+     "arrow": "\u2191\u2191",
+     "dir": "up",
+     "strength": 2,
+     "call": "look for longs",
+     "reason": "cheaper money is gold's best friend (eased by self-check)",
+     "record": "NOT TESTED - no history to judge this on"
+    },
+    {
+     "label": "SILVER",
+     "arrow": "\u2191\u2191",
+     "dir": "up",
+     "strength": 2,
+     "call": "look for longs",
+     "reason": "follows gold up, only harder (eased by self-check)",
+     "record": "NOT TESTED - no history to judge this on"
+    },
+    {
+     "label": "OIL",
+     "arrow": "\u2191",
+     "dir": "up",
+     "strength": 1,
+     "call": "mild long bias",
+     "reason": "weaker dollar + a bit more growth",
+     "record": "NOT TESTED - no history to judge this on"
+    }
+   ],
+   "snap": "NOW  Gold 3,810 (+0.7%)   Silver 45.92 (+2.9%)   WTI 81.26 (-0.4%)   DXY 104.68 (+0.0%)   US10Y 5.00 (-0.4%)",
+   "reality": "",
+   "flip": "a hot inflation print would kill the cut hopes"
+  }
+ },
+ {
   "when": "08 Dec 05:45 UTC",
   "iso": "2026-12-08T05:45:37.471636+00:00",
   "cat": "inflation_hot",
@@ -3268,62 +3324,6 @@
    "label": "OIL \u2014 supply getting tighter",
    "headline": "Iran says five oil tankers struck mines in Strait of Hormuz - AzerNews",
    "src": "AzerNews",
-   "why": "Fewer barrels reaching the market than people expected. Buyers chase what is left, so the price goes up.",
-   "leans": [
-    {
-     "label": "GOLD",
-     "arrow": "\u2192",
-     "dir": "flat",
-     "strength": 0,
-     "call": "no clean read",
-     "reason": "the inflation-hedge step does not hold up in the data",
-     "record": ""
-    },
-    {
-     "label": "SILVER",
-     "arrow": "\u2192",
-     "dir": "flat",
-     "strength": 0,
-     "call": "no clean read",
-     "reason": "measured against the call",
-     "record": ""
-    },
-    {
-     "label": "OIL",
-     "arrow": "\u2191\u2191\u2191",
-     "dir": "up",
-     "strength": 3,
-     "call": "STRONG \u2014 go hunt longs",
-     "reason": "the direct hit",
-     "record": "CONFIDENT - right 63% of 54 past cases"
-    }
-   ],
-   "snap": "NOW  Gold 3,783 (+0.3%)   Silver 46.12 (+0.4%)   WTI 83.15 (-1.4%)   DXY 104.94 (-0.1%)   US10Y 5.02 (-1.1%)",
-   "reality": "",
-   "flip": "if the disruption turns out to be small or short, it fades within days"
-  }
- },
- {
-  "when": "06 Dec 05:21 UTC",
-  "iso": "2026-12-06T05:21:34.135103+00:00",
-  "cat": "oil_supply_tight",
-  "title": "OIL STRONG LONG | OIL - supply getting tighter",
-  "body": "\ud83d\udee2 OIL \u2014 supply getting tighter\n\nIRGC Navy says five oil tankers caught fire after explosions in Strait of Hormuz - ABNA English  (ABNA English)\n\nWHY: Fewer barrels reaching the market than people expected. Buyers chase what is left, so the price goes up.\n\nGOLD   \u2192    no clean read - the inflation-hedge step does not hold up in the data\nSILVER \u2192    no clean read - measured against the call\nOIL    \u2191\u2191\u2191  STRONG \u2014 go hunt longs - the direct hit\n        [CONFIDENT - right 63% of 54 past cases]\n\nNOW  Gold 3,783 (+0.3%)   Silver 46.12 (+0.4%)   WTI 83.15 (-1.4%)   DXY 104.94 (-0.1%)   US10Y 5.02 (-1.1%)\n^ MARKETS ARE SHUT - that is the last close, not a live price. Expect a gap in this direction when they reopen Sunday 22:00 UTC.\n\nFLIP: if the disruption turns out to be small or short, it fades within days",
-  "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPZjRZUUJTMjFZQWg4NmVaZE8xV0ZSZ3Q1bDZyTVBnOV9XdVpKTmFsNmhzeVhQcVhkT0dEaDZEUFBMak5Nc0lYX0xTalk2b01Xd1BfcG5VWmpnR0l0dnBJWXp5bHlIN1VpeGpTYkpLeWdidExEcGEyRmJjQUZPQkZnZTQ3VnRxaTc4U1c3eE9mQ2lUSU8zVjJZT3ZaSQ?oc=5",
-  "talk": false,
-  "pushed": true,
-  "queued_for_retry": false,
-  "push_error": "",
-  "px": {
-   "Gold": 3783.3,
-   "Silver": 46.123,
-   "WTI": 83.15
-  },
-  "parts": {
-   "emoji": "\ud83d\udee2",
-   "label": "OIL \u2014 supply getting tighter",
-   "headline": "IRGC Navy says five oil tankers caught fire after explosions in Strait of Hormuz - ABNA English",
-   "src": "ABNA English",
    "why": "Fewer barrels reaching the market than people expected. Buyers chase what is left, so the price goes up.",
    "leans": [
     {
