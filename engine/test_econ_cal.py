@@ -76,6 +76,40 @@ def t_ecb():
     check("ECB rate decimals=2 formatting", len(ev) == 1 and ev[0]["actual"] == "2.00%")
 
 
+ECB_CSV = (
+    "KEY,FREQ,REF_AREA,CURRENCY,PROVIDER_FM,INSTRUMENT_FM,PROVIDER_FM_ID,DATA_TYPE_FM,TIME_PERIOD,"
+    "OBS_VALUE,OBS_STATUS,TITLE\n"
+    "FM.B.U2.EUR.4F.KR.MRR_FR.LEV,B,U2,EUR,4F,KR,MRR_FR,LEV,2026-06-17,2.4,A,\"Main, rate\"\n"
+    "FM.B.U2.EUR.4F.KR.MRR_FR.LEV,B,U2,EUR,4F,KR,MRR_FR,LEV,2026-09-16,2.65,A,\"Main, rate\"\n")
+
+
+def t_ecb_csv_and_fallback():
+    ev = ec.parse_ecb_rate_csv(ECB_CSV)
+    check("ECB CSV backup -> 2.65% (prev 2.40), dated 2026-09-16",
+          len(ev) == 1 and ev[0]["actual"] == "2.65%" and ev[0]["previous_raw"] == 2.4
+          and ev[0].get("period") == "2026-09-16")
+    check("ECB CSV with no rows -> no events", ec.parse_ecb_rate_csv("KEY,TIME_PERIOD,OBS_VALUE\n") == [])
+    ecb = next(x for x in ec.SOURCES if x[0] == "EUR-ECB")
+    tmp = Path(tempfile.mkdtemp())
+    orig_fetch, orig_sources = ec.fetch, ec.SOURCES
+    seen = []
+    try:
+        def fake(url, method="GET", body=None, headers=None):
+            seen.append((url, (headers or {}).get("User-Agent", "")))
+            return ECB_CSV if "csvdata" in url else "<html>Request blocked</html>"
+        ec.fetch, ec.SOURCES = fake, [ecb]
+        a = ec.build(data=tmp)
+        st = a["sources"]["EUR-ECB"]
+        check("JSON answer not JSON -> browser retry -> CSV backup succeeds", st["ok"] and len(seen) == 3)
+        check("the retries go out as a browser", all("Mozilla" in ua for _, ua in seen[1:]))
+        ec.fetch = lambda *a, **k: "<html>Request blocked</html>"
+        st2 = ec.build(data=tmp)["sources"]["EUR-ECB"]
+        check("all three fail -> not ok, and the error shows what came back",
+              not st2["ok"] and "Request blocked" in st2["error"])
+    finally:
+        ec.fetch, ec.SOURCES = orig_fetch, orig_sources
+
+
 def t_boc():
     txt = json.dumps({"observations": [{"d": "2026-10-14", "V39079": {"v": "2.75"}},
                                        {"d": "2026-10-15", "V39079": {"v": "2.50"}}]})
@@ -172,7 +206,7 @@ def t_timezone_bst_gmt():
 
 
 def main():
-    for fn in [t_bls_cpi, t_bls_missing_value, t_eurostat, t_ecb, t_boc, t_statcan, t_boe,
+    for fn in [t_bls_cpi, t_bls_missing_value, t_eurostat, t_ecb, t_ecb_csv_and_fallback, t_boc, t_statcan, t_boe,
                t_ons, t_rba, t_mk_event, t_build_offline_and_history,
                t_render_columns_and_mobile, t_timezone_bst_gmt]:
         fn()
