@@ -38,6 +38,8 @@ from config import DATA
 ARCHIVE = DATA / "econ_calendar.json"
 HISTORY = DATA / "econ_history.jsonl"
 UA = {"User-Agent": "fxstrength-desk/1.0 (+https://haroontahir73.github.io/fxstrength-app)"}
+BROWSER_UA = ("Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) "
+              "Chrome/124.0 Safari/537.36")
 TIMEOUT = 30
 NOW = lambda: dt.datetime.now(dt.timezone.utc)                    # noqa: E731
 _Y = dt.datetime.now(dt.timezone.utc).year
@@ -174,6 +176,24 @@ def parse_ecb_rate(text, source_url=""):
     return [mk_event("EUR", "ECB main refinancing rate", "central bank", "High",
                      actual_raw=float(cur[1]), previous_raw=(float(prev[1]) if prev[1] is not None else None),
                      unit="%", period=cur[0], source="ECB", source_url=source_url, decimals=2)]
+
+
+def parse_ecb_rate_csv(text, source_url=""):
+    """ECB SDMX 'csvdata' (same series as parse_ecb_rate) -> latest main refinancing rate %.
+    Backup for when the JSON answer is not JSON (seen from GitHub's runners, Dec 2026)."""
+    import csv, io
+    rows = [r for r in csv.DictReader(io.StringIO(text))
+            if r.get("TIME_PERIOD") and (r.get("OBS_VALUE") or "").strip() not in ("", "NaN")]
+    rows.sort(key=lambda r: r["TIME_PERIOD"])
+    if not rows:
+        return []
+    cur = rows[-1]
+    prev = rows[-2] if len(rows) > 1 else None
+    return [mk_event("EUR", "ECB main refinancing rate", "central bank", "High",
+                     actual_raw=float(cur["OBS_VALUE"]),
+                     previous_raw=(float(prev["OBS_VALUE"]) if prev else None),
+                     unit="%", period=cur["TIME_PERIOD"], source="ECB", source_url=source_url,
+                     decimals=2)]
 
 
 def parse_boc_rate(text, source_url=""):
@@ -522,8 +542,18 @@ SOURCES = [
     ("USD-NFP", "https://api.bls.gov/publicAPI/v1/timeseries/data/CES0000000001", {}, parse_bls_nfp),
     ("EUR-HICP", "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/"
      "prc_hicp_manr?format=JSON&lang=EN&coicop=CP00&geo=EA&lastTimePeriod=6", {}, parse_eurostat_hicp),
+    # From GitHub's runners the ECB's JSON answer has not been JSON (Dec 2026) while the
+    # same URL works from a desktop, so it retries as a browser and then as CSV.
     ("EUR-ECB", "https://data-api.ecb.europa.eu/service/data/FM/"
-     "B.U2.EUR.4F.KR.MRR_FR.LEV?format=jsondata&lastNObservations=4", {}, parse_ecb_rate),
+     "B.U2.EUR.4F.KR.MRR_FR.LEV?format=jsondata&lastNObservations=4",
+     {"alternates": [
+         ("https://data-api.ecb.europa.eu/service/data/FM/"
+          "B.U2.EUR.4F.KR.MRR_FR.LEV?format=jsondata&lastNObservations=4",
+          {"User-Agent": BROWSER_UA, "Accept": "application/json"}, "parse_ecb_rate"),
+         ("https://data-api.ecb.europa.eu/service/data/FM/"
+          "B.U2.EUR.4F.KR.MRR_FR.LEV?format=csvdata&lastNObservations=4",
+          {"User-Agent": BROWSER_UA, "Accept": "text/csv"}, "parse_ecb_rate_csv")]},
+     parse_ecb_rate),
     ("GBP-CPI", "https://www.ons.gov.uk/economy/inflationandpriceindices/timeseries/d7g7/mm23/data",
      {}, parse_ons_cpi),
     ("GBP-BOE", "https://www.bankofengland.co.uk/boeapps/database/_iadb-fromshowcolumns.asp?"
@@ -672,18 +702,33 @@ def build(data=None, offline=False):
     for name, url, opt, parser in SOURCES:
         src_label = name.split("-")[0]
         try:
-            raw = fetch(url, method=opt.get("method", "GET"),
-                        body=opt.get("body"), headers=opt.get("headers"))
-            evs = parser(raw, source_url=url)
+            evs, used, tried = None, url, []
+            attempts = [(url, opt.get("headers"), parser)] + [
+                (u, h, globals()[pn] if isinstance(pn, str) else pn)
+                for u, h, pn in opt.get("alternates", [])]
+            for a_url, a_headers, a_parser in attempts:
+                raw = ""
+                try:
+                    raw = fetch(a_url, method=opt.get("method", "GET"),
+                                body=opt.get("body"), headers=a_headers)
+                    evs = a_parser(raw, source_url=a_url)
+                    if evs:
+                        used = a_url
+                        break
+                    tried.append("no events")
+                except Exception as e:                            # noqa: BLE001
+                    head = raw[:60].replace("\n", " ") if isinstance(raw, str) else ""
+                    tried.append(f"{type(e).__name__}" + (f" (got {head!r})" if head else ""))
             if not evs:
-                raise RuntimeError("parser returned no events")
+                raise RuntimeError("; ".join(tried) or "parser returned no events")
+            url = used
             # #1: never fabricate a release datetime from the fetch clock. A period
             # indicator with no verified release time keeps dt_utc=None (shown as a
             # historical release by its reference period, not placed on a day/time).
             events.extend(evs)
             status[name] = {"ok": True, "as_of": now.isoformat(), "n": len(evs), "ccy": src_label}
         except Exception as e:                                    # noqa: BLE001
-            status[name] = {"ok": False, "error": f"{type(e).__name__}: {e}"[:160], "ccy": src_label}
+            status[name] = {"ok": False, "error": f"{type(e).__name__}: {e}"[:300], "ccy": src_label}
 
     # TradingView forward-looking schedule (from data/calendar.json, written by fetch_calendar.py)
     try:
