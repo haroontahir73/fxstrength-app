@@ -38,6 +38,17 @@
  ],
  "rates_down.gold": [
   {
+   "at": "2026-12-09T20:44:05.662049+00:00",
+   "action": "downgrade",
+   "drop_before": 1,
+   "drop_after": 2,
+   "n": 35,
+   "hit": 34.3,
+   "base": 46.4,
+   "excess": -12.1,
+   "why": "15 new calls since the last notch"
+  },
+  {
    "at": "2026-12-06T23:26:39.066856+00:00",
    "action": "downgrade",
    "drop_before": 0,
