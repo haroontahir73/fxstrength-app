@@ -33273,5 +33273,16 @@
   "outcome": "loss",
   "talk": false,
   "at": "2026-12-08T18:47:00.304828+00:00"
+ },
+ {
+  "id": "2026-12-09T02:03:48.441512+00:00|OIL",
+  "cat": "oil_supply_loose",
+  "instr": "OIL",
+  "dir": "down",
+  "strength": 3,
+  "chg": -0.243,
+  "outcome": "win",
+  "talk": false,
+  "at": "2026-12-09T02:03:48.441512+00:00"
  }
 ]
