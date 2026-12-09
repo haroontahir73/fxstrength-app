@@ -1,5 +1,5 @@
 {
- "at": "2026-12-08T17:16:04.046Z",
+ "at": "2026-12-09T02:57:10.011Z",
  "ok": false,
  "note": "TimeoutError: page.goto: Timeout 60000ms exceeded.\nCall log:\n  - navigating to \"https://www.cmegroup.com/markets/metals/precious/gold.volume.html\", waiting until \"domcontentloaded\"\n",
  "internet_ok": true
