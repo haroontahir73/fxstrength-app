@@ -25,6 +25,17 @@
  ],
  "rates_down.silver": [
   {
+   "at": "2026-12-10T05:37:57.706162+00:00",
+   "action": "restore",
+   "drop_before": 1,
+   "drop_after": 0,
+   "n": 40,
+   "hit": 42.5,
+   "base": 44.2,
+   "excess": -1.7,
+   "why": "excess -1.7pp is above -2pp"
+  },
+  {
    "at": "2026-10-30T10:28:34.743373+00:00",
    "action": "downgrade",
    "drop_before": 0,
