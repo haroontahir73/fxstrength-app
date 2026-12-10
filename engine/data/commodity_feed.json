@@ -1,5 +1,61 @@
 [
  {
+  "when": "10 Dec 23:55 UTC",
+  "iso": "2026-12-10T23:55:03.523699+00:00",
+  "cat": "rates_up",
+  "title": "GOLD STRONG SHORT | FED - leaning toward higher rates",
+  "body": "\ud83d\udcb5 FED \u2014 leaning toward higher rates\n\nFed rate hikes and Gold\u2019s conventional wisdom [Video] - FXStreet  (FXStreet)\n\nWHY: Higher US rates make cash and bonds pay more. Gold pays you nothing to hold it, so it becomes less attractive and money leaves it.\n\nGOLD   \u2193\u2193\u2193  STRONG \u2014 go hunt shorts - rates up = gold's worst enemy\n        [NOT TESTED - no history to judge this on]\nSILVER \u2193    mild short bias - same hit as gold, only bigger (eased by self-check)\n        [NOT TESTED - no history to judge this on]\nOIL    \u2193    mild short bias - only indirectly, via slower growth\n        [NOT TESTED - no history to judge this on]\n\nNOW  Gold 3,694 (-2.8%)   Silver 43.12 (-5.2%)   WTI 81.15 (-1.0%)   DXY 105.70 (+1.0%)   US10Y 4.93 (-0.2%)\n\nREALITY CHECK: gold firm while shares fall - the safety trade IS working, so the textbook read below holds.\n\nFLIP: a weak US jobs or inflation number takes this straight back off",
+  "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOQWRqRXhtX1dWVTJra3FTS1FoR0dxeHNjdXptSUk1X1JNUXJSNDlqUzZld1Bzc0tKWm1SZHM2T3Bqd0ZLeEJXZ2lEMmxkakx3Q3NFd3NCWUlpbHZNQkJpYVdnMzhJczBfV2owbGZpc1BmWWRtZVY1Y0QzQ21sU1JtQnZUNHhlWW1jcmpFaDRHTlJpUDFtMXF3N3c1ejlIZw?oc=5",
+  "talk": false,
+  "pushed": true,
+  "queued_for_retry": false,
+  "push_error": "",
+  "px": {
+   "Gold": 3693.5,
+   "Silver": 43.115,
+   "WTI": 81.15
+  },
+  "parts": {
+   "emoji": "\ud83d\udcb5",
+   "label": "FED \u2014 leaning toward higher rates",
+   "headline": "Fed rate hikes and Gold\u2019s conventional wisdom [Video] - FXStreet",
+   "src": "FXStreet",
+   "why": "Higher US rates make cash and bonds pay more. Gold pays you nothing to hold it, so it becomes less attractive and money leaves it.",
+   "leans": [
+    {
+     "label": "GOLD",
+     "arrow": "\u2193\u2193\u2193",
+     "dir": "down",
+     "strength": 3,
+     "call": "STRONG \u2014 go hunt shorts",
+     "reason": "rates up = gold's worst enemy",
+     "record": "NOT TESTED - no history to judge this on"
+    },
+    {
+     "label": "SILVER",
+     "arrow": "\u2193",
+     "dir": "down",
+     "strength": 1,
+     "call": "mild short bias",
+     "reason": "same hit as gold, only bigger (eased by self-check)",
+     "record": "NOT TESTED - no history to judge this on"
+    },
+    {
+     "label": "OIL",
+     "arrow": "\u2193",
+     "dir": "down",
+     "strength": 1,
+     "call": "mild short bias",
+     "reason": "only indirectly, via slower growth",
+     "record": "NOT TESTED - no history to judge this on"
+    }
+   ],
+   "snap": "NOW  Gold 3,694 (-2.8%)   Silver 43.12 (-5.2%)   WTI 81.15 (-1.0%)   DXY 105.70 (+1.0%)   US10Y 4.93 (-0.2%)",
+   "reality": "REALITY CHECK: gold firm while shares fall - the safety trade IS working, so the textbook read below holds.",
+   "flip": "a weak US jobs or inflation number takes this straight back off"
+  }
+ },
+ {
   "when": "10 Dec 23:22 UTC",
   "iso": "2026-12-10T23:22:27.746986+00:00",
   "cat": "geo_escalation",
@@ -3301,62 +3357,6 @@
    "snap": "NOW  Gold 3,803 (+0.5%)   Silver 45.47 (-0.5%)   WTI 81.34 (-2.2%)   DXY 104.67 (-0.2%)   US10Y 5.00 (-0.4%)",
    "reality": "",
    "flip": "a weak US jobs or inflation number takes this straight back off"
-  }
- },
- {
-  "when": "07 Dec 21:11 UTC",
-  "iso": "2026-12-07T21:11:02.946973+00:00",
-  "cat": "geo_escalation",
-  "title": "TALK | OIL LONG | GEOPOLITICS - escalation",
-  "body": "\ud83d\udea8 GEOPOLITICS \u2014 escalation\n\nTrump declined Netanyahu call, has no immediate plans to strike Iran: Israeli media - Anadolu Ajans\u0131  (Anadolu Ajans\u0131)\n\n^ This is TALK, not something that has happened yet. Conviction cut one notch.\n\nWHY: War scares people into buying safety, and it threatens the supply of oil coming out of the region.\n\nGOLD   \u2191    mild long bias - the classic panic buy\n        [often right (61% of 83) but the move is tiny]\nSILVER \u2192    no clean read - no measurable edge - it is half an industrial metal\nOIL    \u2191\u2191   look for longs - supply at risk = price up fast (talk, not action yet)\n        [CONFIDENT - right 63% of 83 past cases]\n\nNOW  Gold 3,805 (+0.6%)   Silver 45.44 (-0.5%)   WTI 81.25 (-2.3%)   DXY 104.66 (-0.2%)   US10Y 5.00 (-0.4%)\n\nFLIP: any hint of a ceasefire and the whole premium comes straight out",
-  "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNakxnOEg0YW5zQ3N5Q2dWMDliWUJibmI4ajE0S3RDQkIzR3RZWkp4YUJYV0JtdjJidWlheUZjdnktYXBUV1I1NXRrVkw5WWJQSEY2aU52NXJYZnJHdHRMWnVUZm9UY3NqMWhzUE42X2poQlN0WkR6bGpVb1NFSHVKQWo5NW9TU2psbklwTmg1d2FHSHhMRTIySlllS3hzMjh3S1JlcHVscVJGaDN2cnFmOEF3OVotT1RubmQyM1ctWkU?oc=5",
-  "talk": true,
-  "pushed": true,
-  "queued_for_retry": false,
-  "push_error": "",
-  "px": {
-   "Gold": 3805.4,
-   "Silver": 45.44,
-   "WTI": 81.25
-  },
-  "parts": {
-   "emoji": "\ud83d\udea8",
-   "label": "GEOPOLITICS \u2014 escalation",
-   "headline": "Trump declined Netanyahu call, has no immediate plans to strike Iran: Israeli media - Anadolu Ajans\u0131",
-   "src": "Anadolu Ajans\u0131",
-   "why": "War scares people into buying safety, and it threatens the supply of oil coming out of the region.",
-   "leans": [
-    {
-     "label": "GOLD",
-     "arrow": "\u2191",
-     "dir": "up",
-     "strength": 1,
-     "call": "mild long bias",
-     "reason": "the classic panic buy",
-     "record": "often right (61% of 83) but the move is tiny"
-    },
-    {
-     "label": "SILVER",
-     "arrow": "\u2192",
-     "dir": "flat",
-     "strength": 0,
-     "call": "no clean read",
-     "reason": "no measurable edge - it is half an industrial metal",
-     "record": ""
-    },
-    {
-     "label": "OIL",
-     "arrow": "\u2191\u2191",
-     "dir": "up",
-     "strength": 2,
-     "call": "look for longs",
-     "reason": "supply at risk = price up fast (talk, not action yet)",
-     "record": "CONFIDENT - right 63% of 83 past cases"
-    }
-   ],
-   "snap": "NOW  Gold 3,805 (+0.6%)   Silver 45.44 (-0.5%)   WTI 81.25 (-2.3%)   DXY 104.66 (-0.2%)   US10Y 5.00 (-0.4%)",
-   "reality": "",
-   "flip": "any hint of a ceasefire and the whole premium comes straight out"
   }
  }
 ]
