@@ -1,5 +1,61 @@
 [
  {
+  "when": "10 Dec 01:24 UTC",
+  "iso": "2026-12-10T01:24:01.324277+00:00",
+  "cat": "rates_down",
+  "title": "SILVER LONG | FED - leaning toward rate cuts",
+  "body": "\ud83d\udcb8 FED \u2014 leaning toward rate cuts\n\nUS Fed's Warsh asserts independence amid Trump's rate cut demands, signals replacement of dot plot in 2027- Moneycontrol.com - LinkedIn  (LinkedIn)\n\nWHY: Lower US rates mean cash pays you less, so holding gold costs you nothing in lost interest. The dollar usually weakens too, and everything priced in dollars gets cheaper for the rest of the world.\n\nGOLD   \u2191    mild long bias - cheaper money is gold's best friend (eased by self-check)\n        [NOT TESTED - no history to judge this on]\nSILVER \u2191\u2191   look for longs - follows gold up, only harder (eased by self-check)\n        [NOT TESTED - no history to judge this on]\nOIL    \u2191    mild long bias - weaker dollar + a bit more growth\n        [NOT TESTED - no history to judge this on]\n\nNOW  Gold 3,819 (+0.6%)   Silver 45.98 (+2.4%)   WTI 81.83 (-0.6%)   DXY 104.64 (-0.1%)   US10Y 4.94 (-1.3%)\n\nFLIP: a hot inflation print would kill the cut hopes",
+  "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQS09kMnNFcWo2OVFGWkxsTEJWSlpnYTFpSDQ1VjRZWjRKM3lmM1dieElOdWRwNE9tMWtTeVJzUGdiam1TNzBaY0tzWEpYeExBejZHcm5KZnVkQUhYMGhKMTBLSXlZcGotU2JEc3FjWUFCRU53Y3NVZllFQkxmd1V1TFdzZTRXWkpyUHdEZm1JTzBLTzF2N3p0R1UtbExxQVBNTFpLbGl4NDJHWEFZNDlSUW9NejFoT0Jx?oc=5",
+  "talk": false,
+  "pushed": true,
+  "queued_for_retry": false,
+  "push_error": "",
+  "px": {
+   "Gold": 3819.2,
+   "Silver": 45.98,
+   "WTI": 81.83
+  },
+  "parts": {
+   "emoji": "\ud83d\udcb8",
+   "label": "FED \u2014 leaning toward rate cuts",
+   "headline": "US Fed's Warsh asserts independence amid Trump's rate cut demands, signals replacement of dot plot in 2027- Moneycontrol.com - LinkedIn",
+   "src": "LinkedIn",
+   "why": "Lower US rates mean cash pays you less, so holding gold costs you nothing in lost interest. The dollar usually weakens too, and everything priced in dollars gets cheaper for the rest of the world.",
+   "leans": [
+    {
+     "label": "GOLD",
+     "arrow": "\u2191",
+     "dir": "up",
+     "strength": 1,
+     "call": "mild long bias",
+     "reason": "cheaper money is gold's best friend (eased by self-check)",
+     "record": "NOT TESTED - no history to judge this on"
+    },
+    {
+     "label": "SILVER",
+     "arrow": "\u2191\u2191",
+     "dir": "up",
+     "strength": 2,
+     "call": "look for longs",
+     "reason": "follows gold up, only harder (eased by self-check)",
+     "record": "NOT TESTED - no history to judge this on"
+    },
+    {
+     "label": "OIL",
+     "arrow": "\u2191",
+     "dir": "up",
+     "strength": 1,
+     "call": "mild long bias",
+     "reason": "weaker dollar + a bit more growth",
+     "record": "NOT TESTED - no history to judge this on"
+    }
+   ],
+   "snap": "NOW  Gold 3,819 (+0.6%)   Silver 45.98 (+2.4%)   WTI 81.83 (-0.6%)   DXY 104.64 (-0.1%)   US10Y 4.94 (-1.3%)",
+   "reality": "",
+   "flip": "a hot inflation print would kill the cut hopes"
+  }
+ },
+ {
   "when": "10 Dec 01:20 UTC",
   "iso": "2026-12-10T01:20:44.637098+00:00",
   "cat": "oil_supply_loose",
@@ -3301,62 +3357,6 @@
    "snap": "NOW  Gold 3,780 (-0.1%)   Silver 45.16 (-1.1%)   WTI 83.34 (+0.2%)   DXY 104.69 (-0.2%)   US10Y 5.01 (-0.2%)",
    "reality": "",
    "flip": "a weak US jobs or inflation number takes this straight back off"
-  }
- },
- {
-  "when": "07 Dec 13:36 UTC",
-  "iso": "2026-12-07T13:36:37.722734+00:00",
-  "cat": "rates_down",
-  "title": "GOLD+SILVER LONG | FED - leaning toward rate cuts",
-  "body": "\ud83d\udcb8 FED \u2014 leaning toward rate cuts\n\nTrump Blames the Fed for a \"Dead\" Housing Market and Wants a \"Giant\" Rate Cut - 24/7 Wall St.  (24/7 Wall St.)\n\nWHY: Lower US rates mean cash pays you less, so holding gold costs you nothing in lost interest. The dollar usually weakens too, and everything priced in dollars gets cheaper for the rest of the world.\n\nGOLD   \u2191\u2191   look for longs - cheaper money is gold's best friend (eased by self-check)\n        [NOT TESTED - no history to judge this on]\nSILVER \u2191\u2191   look for longs - follows gold up, only harder (eased by self-check)\n        [NOT TESTED - no history to judge this on]\nOIL    \u2191    mild long bias - weaker dollar + a bit more growth\n        [NOT TESTED - no history to judge this on]\n\nNOW  Gold 3,783 (-0.0%)   Silver 45.35 (-0.7%)   WTI 83.27 (+0.1%)   DXY 104.67 (-0.2%)   US10Y 5.00 (-0.4%)\n\nFLIP: a hot inflation print would kill the cut hopes",
-  "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOdmQxYkw4LWd4a0ppdWlGYlZaa19RTzR1Z3NlOFpCbkdwNW54YTZJZ1VhUVFKSjlpTWpyUExVTVdmUm1xb2wydllSek5SZWlXdG83Mm5fcE9ncmZIaGNJb1BRcHB0TVkwNkNzSnprT0ljXzB6SGNGc2JCUzZVMnhLVlA2UFhqbEpLQUJZNEs4d2tvb3NxNmlrV0c3QnEzZzNMeVZqcG9wM18xRWcweTR4ZDJGWmZsbS15?oc=5",
-  "talk": false,
-  "pushed": true,
-  "queued_for_retry": false,
-  "push_error": "",
-  "px": {
-   "Gold": 3783.0,
-   "Silver": 45.355,
-   "WTI": 83.27
-  },
-  "parts": {
-   "emoji": "\ud83d\udcb8",
-   "label": "FED \u2014 leaning toward rate cuts",
-   "headline": "Trump Blames the Fed for a \"Dead\" Housing Market and Wants a \"Giant\" Rate Cut - 24/7 Wall St.",
-   "src": "24/7 Wall St.",
-   "why": "Lower US rates mean cash pays you less, so holding gold costs you nothing in lost interest. The dollar usually weakens too, and everything priced in dollars gets cheaper for the rest of the world.",
-   "leans": [
-    {
-     "label": "GOLD",
-     "arrow": "\u2191\u2191",
-     "dir": "up",
-     "strength": 2,
-     "call": "look for longs",
-     "reason": "cheaper money is gold's best friend (eased by self-check)",
-     "record": "NOT TESTED - no history to judge this on"
-    },
-    {
-     "label": "SILVER",
-     "arrow": "\u2191\u2191",
-     "dir": "up",
-     "strength": 2,
-     "call": "look for longs",
-     "reason": "follows gold up, only harder (eased by self-check)",
-     "record": "NOT TESTED - no history to judge this on"
-    },
-    {
-     "label": "OIL",
-     "arrow": "\u2191",
-     "dir": "up",
-     "strength": 1,
-     "call": "mild long bias",
-     "reason": "weaker dollar + a bit more growth",
-     "record": "NOT TESTED - no history to judge this on"
-    }
-   ],
-   "snap": "NOW  Gold 3,783 (-0.0%)   Silver 45.35 (-0.7%)   WTI 83.27 (+0.1%)   DXY 104.67 (-0.2%)   US10Y 5.00 (-0.4%)",
-   "reality": "",
-   "flip": "a hot inflation print would kill the cut hopes"
   }
  }
 ]
