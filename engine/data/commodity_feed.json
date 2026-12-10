@@ -1,5 +1,117 @@
 [
  {
+  "when": "10 Dec 22:23 UTC",
+  "iso": "2026-12-10T22:23:43.844720+00:00",
+  "cat": "rates_up",
+  "title": "GOLD STRONG SHORT | FED - leaning toward higher rates",
+  "body": "\ud83d\udcb5 FED \u2014 leaning toward higher rates\n\nStocks tank after Fed hikes rates again - The Hill  (The Hill)\n\nWHY: Higher US rates make cash and bonds pay more. Gold pays you nothing to hold it, so it becomes less attractive and money leaves it.\n\nGOLD   \u2193\u2193\u2193  STRONG \u2014 go hunt shorts - rates up = gold's worst enemy\n        [NOT TESTED - no history to judge this on]\nSILVER \u2193    mild short bias - same hit as gold, only bigger (eased by self-check)\n        [NOT TESTED - no history to judge this on]\nOIL    \u2193    mild short bias - only indirectly, via slower growth\n        [NOT TESTED - no history to judge this on]\n\nNOW  Gold 3,705 (-2.5%)   Silver 43.22 (-5.0%)   WTI 81.37 (-0.8%)   DXY 105.66 (+1.0%)   US10Y 4.93 (-0.2%)\n\nREALITY CHECK: gold firm while shares fall - the safety trade IS working, so the textbook read below holds.\n\nFLIP: a weak US jobs or inflation number takes this straight back off",
+  "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBJN2VSUTlkTHlSU3lPX3c0TG5rZEZNYUFsaDROV3pXUVc0TlZTYklrRjlPQldCMjV6NHpiNDBqQkt4WGZIX1Z6eVJHd0VMeWNqNkttZXBPX3FORlFBWUJZdkl3TV82T0xDZ1d0SWRIU1NJSFlFRVpKY0JTc9IBgAFBVV95cUxOdy1taEY2N25taU5OQWRKS2duVk9yT09vQXhUVUlsOTdDVTAyUlBqU3FwQU0wdV9UaVI1ZG5hMmZYdzBfX0JxbGpDTGQxZ0NsUVpsOU5Wd0czUzh1azA3dFhoQ1IxbWQ2VTVQSG9kRksxVzJsMUJTQnhEU2E2UG80VQ?oc=5",
+  "talk": false,
+  "pushed": true,
+  "queued_for_retry": false,
+  "push_error": "",
+  "px": {
+   "Gold": 3705.4,
+   "Silver": 43.215,
+   "WTI": 81.37
+  },
+  "parts": {
+   "emoji": "\ud83d\udcb5",
+   "label": "FED \u2014 leaning toward higher rates",
+   "headline": "Stocks tank after Fed hikes rates again - The Hill",
+   "src": "The Hill",
+   "why": "Higher US rates make cash and bonds pay more. Gold pays you nothing to hold it, so it becomes less attractive and money leaves it.",
+   "leans": [
+    {
+     "label": "GOLD",
+     "arrow": "\u2193\u2193\u2193",
+     "dir": "down",
+     "strength": 3,
+     "call": "STRONG \u2014 go hunt shorts",
+     "reason": "rates up = gold's worst enemy",
+     "record": "NOT TESTED - no history to judge this on"
+    },
+    {
+     "label": "SILVER",
+     "arrow": "\u2193",
+     "dir": "down",
+     "strength": 1,
+     "call": "mild short bias",
+     "reason": "same hit as gold, only bigger (eased by self-check)",
+     "record": "NOT TESTED - no history to judge this on"
+    },
+    {
+     "label": "OIL",
+     "arrow": "\u2193",
+     "dir": "down",
+     "strength": 1,
+     "call": "mild short bias",
+     "reason": "only indirectly, via slower growth",
+     "record": "NOT TESTED - no history to judge this on"
+    }
+   ],
+   "snap": "NOW  Gold 3,705 (-2.5%)   Silver 43.22 (-5.0%)   WTI 81.37 (-0.8%)   DXY 105.66 (+1.0%)   US10Y 4.93 (-0.2%)",
+   "reality": "REALITY CHECK: gold firm while shares fall - the safety trade IS working, so the textbook read below holds.",
+   "flip": "a weak US jobs or inflation number takes this straight back off"
+  }
+ },
+ {
+  "when": "10 Dec 22:23 UTC",
+  "iso": "2026-12-10T22:23:43.360721+00:00",
+  "cat": "rates_up",
+  "title": "TALK | GOLD SHORT | FED - leaning toward higher rates",
+  "body": "\ud83d\udcb5 FED \u2014 leaning toward higher rates\n\nGold ends six-session rally amid wariness of Fed rate hikes (XAUUSD:CUR:Commodity) - Seeking Alpha  (Seeking Alpha)\n\n^ This is TALK, not something that has happened yet. Conviction cut one notch.\n\nWHY: Higher US rates make cash and bonds pay more. Gold pays you nothing to hold it, so it becomes less attractive and money leaves it.\n\nGOLD   \u2193\u2193   look for shorts - rates up = gold's worst enemy (talk, not action yet)\n        [NOT TESTED - no history to judge this on]\nSILVER \u2193    mild short bias - same hit as gold, only bigger (eased by self-check)\n        [NOT TESTED - no history to judge this on]\nOIL    \u2193    mild short bias - only indirectly, via slower growth\n        [NOT TESTED - no history to judge this on]\n\nNOW  Gold 3,705 (-2.5%)   Silver 43.22 (-5.0%)   WTI 81.37 (-0.8%)   DXY 105.66 (+1.0%)   US10Y 4.93 (-0.2%)\n\nREALITY CHECK: gold firm while shares fall - the safety trade IS working, so the textbook read below holds.\n\nFLIP: a weak US jobs or inflation number takes this straight back off",
+  "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPM05vWkFwZlNvNVBpVmFMV3U1QkZ0eERrcXlSTGotSjl0TFYtOFhhbk91TzAzbTVkLWVCSENPM3daYVpVdGhRUlZnWUVUT3lPbzdpM0pFREwteXh3RlRtcXprRnE2eVVfMkdLdHNBTlBYRFFZVFlOY1NDaG5YN1dzOF9OSzJDUS1rNG9CMXZ1RjFoX3lvSUxMQm00Nk1ZUQ?oc=5",
+  "talk": true,
+  "pushed": true,
+  "queued_for_retry": false,
+  "push_error": "",
+  "px": {
+   "Gold": 3705.4,
+   "Silver": 43.215,
+   "WTI": 81.37
+  },
+  "parts": {
+   "emoji": "\ud83d\udcb5",
+   "label": "FED \u2014 leaning toward higher rates",
+   "headline": "Gold ends six-session rally amid wariness of Fed rate hikes (XAUUSD:CUR:Commodity) - Seeking Alpha",
+   "src": "Seeking Alpha",
+   "why": "Higher US rates make cash and bonds pay more. Gold pays you nothing to hold it, so it becomes less attractive and money leaves it.",
+   "leans": [
+    {
+     "label": "GOLD",
+     "arrow": "\u2193\u2193",
+     "dir": "down",
+     "strength": 2,
+     "call": "look for shorts",
+     "reason": "rates up = gold's worst enemy (talk, not action yet)",
+     "record": "NOT TESTED - no history to judge this on"
+    },
+    {
+     "label": "SILVER",
+     "arrow": "\u2193",
+     "dir": "down",
+     "strength": 1,
+     "call": "mild short bias",
+     "reason": "same hit as gold, only bigger (eased by self-check)",
+     "record": "NOT TESTED - no history to judge this on"
+    },
+    {
+     "label": "OIL",
+     "arrow": "\u2193",
+     "dir": "down",
+     "strength": 1,
+     "call": "mild short bias",
+     "reason": "only indirectly, via slower growth",
+     "record": "NOT TESTED - no history to judge this on"
+    }
+   ],
+   "snap": "NOW  Gold 3,705 (-2.5%)   Silver 43.22 (-5.0%)   WTI 81.37 (-0.8%)   DXY 105.66 (+1.0%)   US10Y 4.93 (-0.2%)",
+   "reality": "REALITY CHECK: gold firm while shares fall - the safety trade IS working, so the textbook read below holds.",
+   "flip": "a weak US jobs or inflation number takes this straight back off"
+  }
+ },
+ {
   "when": "10 Dec 10:44 UTC",
   "iso": "2026-12-10T10:44:15.222142+00:00",
   "cat": "rates_up",
@@ -3245,118 +3357,6 @@
    "snap": "NOW  Gold 3,798 (+0.4%)   Silver 45.29 (-0.9%)   WTI 81.39 (-2.1%)   DXY 104.64 (-0.2%)   US10Y 5.00 (-0.4%)",
    "reality": "REALITY CHECK: gold firm while shares fall - the safety trade IS working, so the textbook read below holds.",
    "flip": "OPEC often says more than it actually pumps \u2014 watch the real exports"
-  }
- },
- {
-  "when": "07 Dec 19:59 UTC",
-  "iso": "2026-12-07T19:59:17.402502+00:00",
-  "cat": "oil_supply_tight",
-  "title": "OIL STRONG LONG | OIL - supply getting tighter",
-  "body": "\ud83d\udee2 OIL \u2014 supply getting tighter\n\nIran Navy Says Tanker Hit Mine, Caught Fire in Eastern Strait of Hormuz - bloomingbit  (bloomingbit)\n\nWHY: Fewer barrels reaching the market than people expected. Buyers chase what is left, so the price goes up.\n\nGOLD   \u2192    no clean read - the inflation-hedge step does not hold up in the data\nSILVER \u2192    no clean read - measured against the call\nOIL    \u2191\u2191\u2191  STRONG \u2014 go hunt longs - the direct hit\n        [CONFIDENT - right 63% of 54 past cases]\n\nNOW  Gold 3,790 (+0.2%)   Silver 45.12 (-1.2%)   WTI 81.40 (-2.1%)   DXY 104.66 (-0.2%)   US10Y 5.01 (-0.2%)\n\nREALITY CHECK: gold firm while shares fall - the safety trade IS working, so the textbook read below holds.\n\nFLIP: if the disruption turns out to be small or short, it fades within days",
-  "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1ZY1lZaE1iYUtTT2w5cktuNTVDb2FKeHN3T00xVF9pbjh4eXBsUTBwVlM1am9aeWgwVXVVXzFXQXNSX2oxZVhpUlRUVmJJNlFHN1JsZQ?oc=5",
-  "talk": false,
-  "pushed": true,
-  "queued_for_retry": false,
-  "push_error": "",
-  "px": {
-   "Gold": 3790.3,
-   "Silver": 45.115,
-   "WTI": 81.4
-  },
-  "parts": {
-   "emoji": "\ud83d\udee2",
-   "label": "OIL \u2014 supply getting tighter",
-   "headline": "Iran Navy Says Tanker Hit Mine, Caught Fire in Eastern Strait of Hormuz - bloomingbit",
-   "src": "bloomingbit",
-   "why": "Fewer barrels reaching the market than people expected. Buyers chase what is left, so the price goes up.",
-   "leans": [
-    {
-     "label": "GOLD",
-     "arrow": "\u2192",
-     "dir": "flat",
-     "strength": 0,
-     "call": "no clean read",
-     "reason": "the inflation-hedge step does not hold up in the data",
-     "record": ""
-    },
-    {
-     "label": "SILVER",
-     "arrow": "\u2192",
-     "dir": "flat",
-     "strength": 0,
-     "call": "no clean read",
-     "reason": "measured against the call",
-     "record": ""
-    },
-    {
-     "label": "OIL",
-     "arrow": "\u2191\u2191\u2191",
-     "dir": "up",
-     "strength": 3,
-     "call": "STRONG \u2014 go hunt longs",
-     "reason": "the direct hit",
-     "record": "CONFIDENT - right 63% of 54 past cases"
-    }
-   ],
-   "snap": "NOW  Gold 3,790 (+0.2%)   Silver 45.12 (-1.2%)   WTI 81.40 (-2.1%)   DXY 104.66 (-0.2%)   US10Y 5.01 (-0.2%)",
-   "reality": "REALITY CHECK: gold firm while shares fall - the safety trade IS working, so the textbook read below holds.",
-   "flip": "if the disruption turns out to be small or short, it fades within days"
-  }
- },
- {
-  "when": "07 Dec 19:17 UTC",
-  "iso": "2026-12-07T19:17:07.107536+00:00",
-  "cat": "geo_deescalation",
-  "title": "OIL STRONG SHORT | GEOPOLITICS - calming down",
-  "body": "\ud83d\udd4a GEOPOLITICS \u2014 calming down\n\nFinancialJuice: Iran's Foreign Minister Araghchi: Iran ready for IAEA steps if US nuclear talks resume\n\nWHY: Traders had pushed prices up because they were scared. Now the fear is easing, so that extra price comes back off.\n\nGOLD   \u2192    no clean read - measured both ways - fear-out vs yields-down cancel\nSILVER \u2192    no clean read - same, no reliable direction\nOIL    \u2193\u2193\u2193  STRONG \u2014 go hunt shorts - supply worry gone, barrels flow again\n        [some evidence - right 51% of 113 past cases]\n\nNOW  Gold 3,786 (+0.1%)   Silver 45.10 (-1.3%)   WTI 82.10 (-1.3%)   DXY 104.65 (-0.2%)   US10Y 5.02 (-0.1%)\n\nFLIP: these deals break \u2014 one broken truce and it all goes back on",
-  "link": "https://www.financialjuice.com/News/9883505/Irans-Foreign-Minister-Araghchi-Iran-ready-for-IAEA-steps-if-US-nuclear-talks-resume.aspx?xy=rss",
-  "talk": false,
-  "pushed": true,
-  "queued_for_retry": false,
-  "push_error": "",
-  "px": {
-   "Gold": 3786.2,
-   "Silver": 45.105,
-   "WTI": 82.1
-  },
-  "parts": {
-   "emoji": "\ud83d\udd4a",
-   "label": "GEOPOLITICS \u2014 calming down",
-   "headline": "FinancialJuice: Iran's Foreign Minister Araghchi: Iran ready for IAEA steps if US nuclear talks resume",
-   "src": "",
-   "why": "Traders had pushed prices up because they were scared. Now the fear is easing, so that extra price comes back off.",
-   "leans": [
-    {
-     "label": "GOLD",
-     "arrow": "\u2192",
-     "dir": "flat",
-     "strength": 0,
-     "call": "no clean read",
-     "reason": "measured both ways - fear-out vs yields-down cancel",
-     "record": ""
-    },
-    {
-     "label": "SILVER",
-     "arrow": "\u2192",
-     "dir": "flat",
-     "strength": 0,
-     "call": "no clean read",
-     "reason": "same, no reliable direction",
-     "record": ""
-    },
-    {
-     "label": "OIL",
-     "arrow": "\u2193\u2193\u2193",
-     "dir": "down",
-     "strength": 3,
-     "call": "STRONG \u2014 go hunt shorts",
-     "reason": "supply worry gone, barrels flow again",
-     "record": "some evidence - right 51% of 113 past cases"
-    }
-   ],
-   "snap": "NOW  Gold 3,786 (+0.1%)   Silver 45.10 (-1.3%)   WTI 82.10 (-1.3%)   DXY 104.65 (-0.2%)   US10Y 5.02 (-0.1%)",
-   "reality": "",
-   "flip": "these deals break \u2014 one broken truce and it all goes back on"
   }
  }
 ]
