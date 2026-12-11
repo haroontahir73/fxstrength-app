@@ -1,5 +1,61 @@
 [
  {
+  "when": "11 Dec 13:01 UTC",
+  "iso": "2026-12-11T13:01:07.966426+00:00",
+  "cat": "oil_supply_tight",
+  "title": "OIL STRONG LONG | OIL - supply getting tighter",
+  "body": "\ud83d\udee2 OIL \u2014 supply getting tighter\n\nIEA cuts 2027 oil supply forecast as war disrupts Gulf, Russian output - PRESS Insider  (PRESS Insider)\n\nWHY: Fewer barrels reaching the market than people expected. Buyers chase what is left, so the price goes up.\n\nGOLD   \u2192    no clean read - the inflation-hedge step does not hold up in the data\nSILVER \u2192    no clean read - measured against the call\nOIL    \u2191\u2191\u2191  STRONG \u2014 go hunt longs - the direct hit\n        [CONFIDENT - right 63% of 54 past cases]\n\nNOW  Gold 3,745 (-0.0%)   Silver 44.05 (+0.3%)   WTI 77.82 (-5.0%)   DXY 105.15 (-0.5%)   US10Y 4.93 (-0.2%)\n\nREALITY CHECK: gold firm while shares fall - the safety trade IS working, so the textbook read below holds.\n\nFLIP: if the disruption turns out to be small or short, it fades within days",
+  "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPWnR3a1pjcElCZmZVRDJRZFBlWUt2OXhXUFZPTmozSlpWZlhpM011LWM4N1EyT0VaWGRBWGYycE81UGI5MGtRb2M3YWdLNnBxVlFsTnhYTHowRmxJSlJaN25EZ1cwdkxaakxfb3ZhUzRmRzVSaG5zZFppNHl2VTZTd3pOQmxXNWltVGtlQg?oc=5",
+  "talk": false,
+  "pushed": true,
+  "queued_for_retry": false,
+  "push_error": "",
+  "px": {
+   "Gold": 3744.7,
+   "Silver": 44.055,
+   "WTI": 77.82
+  },
+  "parts": {
+   "emoji": "\ud83d\udee2",
+   "label": "OIL \u2014 supply getting tighter",
+   "headline": "IEA cuts 2027 oil supply forecast as war disrupts Gulf, Russian output - PRESS Insider",
+   "src": "PRESS Insider",
+   "why": "Fewer barrels reaching the market than people expected. Buyers chase what is left, so the price goes up.",
+   "leans": [
+    {
+     "label": "GOLD",
+     "arrow": "\u2192",
+     "dir": "flat",
+     "strength": 0,
+     "call": "no clean read",
+     "reason": "the inflation-hedge step does not hold up in the data",
+     "record": ""
+    },
+    {
+     "label": "SILVER",
+     "arrow": "\u2192",
+     "dir": "flat",
+     "strength": 0,
+     "call": "no clean read",
+     "reason": "measured against the call",
+     "record": ""
+    },
+    {
+     "label": "OIL",
+     "arrow": "\u2191\u2191\u2191",
+     "dir": "up",
+     "strength": 3,
+     "call": "STRONG \u2014 go hunt longs",
+     "reason": "the direct hit",
+     "record": "CONFIDENT - right 63% of 54 past cases"
+    }
+   ],
+   "snap": "NOW  Gold 3,745 (-0.0%)   Silver 44.05 (+0.3%)   WTI 77.82 (-5.0%)   DXY 105.15 (-0.5%)   US10Y 4.93 (-0.2%)",
+   "reality": "REALITY CHECK: gold firm while shares fall - the safety trade IS working, so the textbook read below holds.",
+   "flip": "if the disruption turns out to be small or short, it fades within days"
+  }
+ },
+ {
   "when": "11 Dec 12:41 UTC",
   "iso": "2026-12-11T12:41:24.262921+00:00",
   "cat": "geo_deescalation",
@@ -3301,62 +3357,6 @@
    "snap": "NOW  Gold 3,812 (+0.7%)   Silver 46.03 (+3.1%)   WTI 81.21 (-0.5%)   DXY 104.72 (+0.1%)   US10Y 5.00 (-0.4%)",
    "reality": "",
    "flip": "if the disruption turns out to be small or short, it fades within days"
-  }
- },
- {
-  "when": "08 Dec 01:33 UTC",
-  "iso": "2026-12-08T01:33:07.647542+00:00",
-  "cat": "rates_up",
-  "title": "GOLD STRONG SHORT | FED - leaning toward higher rates",
-  "body": "\ud83d\udcb5 FED \u2014 leaning toward higher rates\n\nU.S. Fed Rate Hike Near Certainty as Bond Investors Weigh Strategy - \uc870\uc120\uc77c\ubcf4  (\uc870\uc120\uc77c\ubcf4)\n\nWHY: Higher US rates make cash and bonds pay more. Gold pays you nothing to hold it, so it becomes less attractive and money leaves it.\n\nGOLD   \u2193\u2193\u2193  STRONG \u2014 go hunt shorts - rates up = gold's worst enemy\n        [NOT TESTED - no history to judge this on]\nSILVER \u2193    mild short bias - same hit as gold, only bigger (eased by self-check)\n        [NOT TESTED - no history to judge this on]\nOIL    \u2193    mild short bias - only indirectly, via slower growth\n        [NOT TESTED - no history to judge this on]\n\nNOW  Gold 3,806 (+0.6%)   Silver 45.68 (-0.0%)   WTI 81.03 (-2.5%)   DXY 104.66 (-0.2%)   US10Y 5.00 (-0.4%)\n\nFLIP: a weak US jobs or inflation number takes this straight back off",
-  "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNMElrc2stS2Q4Nk1wWkQwbzVqUU9VSXN3eERoS0xFbE5hcDBHSExzVmVpMjZPSkEtZENDTVNzS0lxWFhxWTZtcjJpUURVcUs3aEhKdXktUXJ5ZEJqZENjU0YwWHhDNHI1TkpGMUl6NUhxOVZYUUdEb2llSEFHYVF5cVNFNWhzNFQyeG5FRVZB?oc=5",
-  "talk": false,
-  "pushed": true,
-  "queued_for_retry": false,
-  "push_error": "",
-  "px": {
-   "Gold": 3806.3,
-   "Silver": 45.68,
-   "WTI": 81.03
-  },
-  "parts": {
-   "emoji": "\ud83d\udcb5",
-   "label": "FED \u2014 leaning toward higher rates",
-   "headline": "U.S. Fed Rate Hike Near Certainty as Bond Investors Weigh Strategy - \uc870\uc120\uc77c\ubcf4",
-   "src": "\uc870\uc120\uc77c\ubcf4",
-   "why": "Higher US rates make cash and bonds pay more. Gold pays you nothing to hold it, so it becomes less attractive and money leaves it.",
-   "leans": [
-    {
-     "label": "GOLD",
-     "arrow": "\u2193\u2193\u2193",
-     "dir": "down",
-     "strength": 3,
-     "call": "STRONG \u2014 go hunt shorts",
-     "reason": "rates up = gold's worst enemy",
-     "record": "NOT TESTED - no history to judge this on"
-    },
-    {
-     "label": "SILVER",
-     "arrow": "\u2193",
-     "dir": "down",
-     "strength": 1,
-     "call": "mild short bias",
-     "reason": "same hit as gold, only bigger (eased by self-check)",
-     "record": "NOT TESTED - no history to judge this on"
-    },
-    {
-     "label": "OIL",
-     "arrow": "\u2193",
-     "dir": "down",
-     "strength": 1,
-     "call": "mild short bias",
-     "reason": "only indirectly, via slower growth",
-     "record": "NOT TESTED - no history to judge this on"
-    }
-   ],
-   "snap": "NOW  Gold 3,806 (+0.6%)   Silver 45.68 (-0.0%)   WTI 81.03 (-2.5%)   DXY 104.66 (-0.2%)   US10Y 5.00 (-0.4%)",
-   "reality": "",
-   "flip": "a weak US jobs or inflation number takes this straight back off"
   }
  }
 ]
