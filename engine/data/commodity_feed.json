@@ -1,5 +1,61 @@
 [
  {
+  "when": "11 Dec 15:49 UTC",
+  "iso": "2026-12-11T15:49:16.043633+00:00",
+  "cat": "geo_escalation",
+  "title": "OIL STRONG LONG | GEOPOLITICS - escalation",
+  "body": "\ud83d\udea8 GEOPOLITICS \u2014 escalation\n\nRussian oil output fell sharply in November after Ukrainian drone attacks, Reuters reports - RBC-Ukraine  (RBC-Ukraine)\n\nWHY: War scares people into buying safety, and it threatens the supply of oil coming out of the region.\n\nGOLD   \u2191    mild long bias - the classic panic buy\n        [often right (61% of 83) but the move is tiny]\nSILVER \u2192    no clean read - no measurable edge - it is half an industrial metal\nOIL    \u2191\u2191\u2191  STRONG \u2014 go hunt longs - supply at risk = price up fast\n        [CONFIDENT - right 63% of 83 past cases]\n\nNOW  Gold 3,721 (-0.7%)   Silver 43.03 (-2.0%)   WTI 76.40 (-6.7%)   DXY 105.40 (-0.3%)   US10Y 4.86 (-1.3%)\n\nREALITY CHECK: gold firm while shares fall - the safety trade IS working, so the textbook read below holds.\n\nFLIP: any hint of a ceasefire and the whole premium comes straight out",
+  "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPSHFweWZWWXlPZEtic2tPbEpvV0UtOUNHWW9XYU5jU3dkSjZkdFBhdnpGdUU3Yk9zYVREOUNXeF9MSlotck1mWXlzNlBwRnBuS2pwazl5anE5YkUxXzltYmJSYWM3bnI4bHpTUHdONnYzYUVDNTdZSHI0YmZpa0t6Tkt5bWdOdkpid2RZUUtZLWRtRU5XR0E?oc=5",
+  "talk": false,
+  "pushed": true,
+  "queued_for_retry": false,
+  "push_error": "",
+  "px": {
+   "Gold": 3721.4,
+   "Silver": 43.03,
+   "WTI": 76.4
+  },
+  "parts": {
+   "emoji": "\ud83d\udea8",
+   "label": "GEOPOLITICS \u2014 escalation",
+   "headline": "Russian oil output fell sharply in November after Ukrainian drone attacks, Reuters reports - RBC-Ukraine",
+   "src": "RBC-Ukraine",
+   "why": "War scares people into buying safety, and it threatens the supply of oil coming out of the region.",
+   "leans": [
+    {
+     "label": "GOLD",
+     "arrow": "\u2191",
+     "dir": "up",
+     "strength": 1,
+     "call": "mild long bias",
+     "reason": "the classic panic buy",
+     "record": "often right (61% of 83) but the move is tiny"
+    },
+    {
+     "label": "SILVER",
+     "arrow": "\u2192",
+     "dir": "flat",
+     "strength": 0,
+     "call": "no clean read",
+     "reason": "no measurable edge - it is half an industrial metal",
+     "record": ""
+    },
+    {
+     "label": "OIL",
+     "arrow": "\u2191\u2191\u2191",
+     "dir": "up",
+     "strength": 3,
+     "call": "STRONG \u2014 go hunt longs",
+     "reason": "supply at risk = price up fast",
+     "record": "CONFIDENT - right 63% of 83 past cases"
+    }
+   ],
+   "snap": "NOW  Gold 3,721 (-0.7%)   Silver 43.03 (-2.0%)   WTI 76.40 (-6.7%)   DXY 105.40 (-0.3%)   US10Y 4.86 (-1.3%)",
+   "reality": "REALITY CHECK: gold firm while shares fall - the safety trade IS working, so the textbook read below holds.",
+   "flip": "any hint of a ceasefire and the whole premium comes straight out"
+  }
+ },
+ {
   "when": "11 Dec 15:09 UTC",
   "iso": "2026-12-11T15:09:40.766451+00:00",
   "cat": "rates_up",
@@ -3301,62 +3357,6 @@
    "snap": "NOW  Gold 3,803 (+0.5%)   Silver 46.00 (+3.1%)   WTI 81.34 (-0.3%)   DXY 104.72 (+0.1%)   US10Y 5.00 (-0.4%)",
    "reality": "",
    "flip": "if inflation is coming from oil AND growth is dying, gold turns up instead"
-  }
- },
- {
-  "when": "08 Dec 05:09 UTC",
-  "iso": "2026-12-08T05:09:34.822379+00:00",
-  "cat": "oil_supply_tight",
-  "title": "OIL STRONG LONG | OIL - supply getting tighter",
-  "body": "\ud83d\udee2 OIL \u2014 supply getting tighter\n\nCrude Oil Falls As 2027 Global Oversupply Fears Outweigh Supply Disruption Risks By Kedia Advisory - Investing.com India  (Investing.com India)\n\nWHY: Fewer barrels reaching the market than people expected. Buyers chase what is left, so the price goes up.\n\nGOLD   \u2192    no clean read - the inflation-hedge step does not hold up in the data\nSILVER \u2192    no clean read - measured against the call\nOIL    \u2191\u2191\u2191  STRONG \u2014 go hunt longs - the direct hit\n        [CONFIDENT - right 63% of 54 past cases]\n\nNOW  Gold 3,800 (+0.4%)   Silver 45.95 (+0.6%)   WTI 81.23 (-2.3%)   DXY 104.75 (-0.1%)   US10Y 5.00 (-0.4%)\n\nFLIP: if the disruption turns out to be small or short, it fades within days",
-  "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPUWZBY2EzVkNhcTF1Z0xuTVhra3MwRkhTcng2UXJqVWNETDFPb3pYSDNqS1BDdnBmbkRtWDRwNXo0ZXFUTHNjenJFbksycUMxVEplaTJ2VnNIS2tZbmIxWENELTFDejVrZHAtd3h4YldZWUNfYUhPalBDa1djZmxLY1hJNmFyaV9tRnI0RWFZVGtwRHc3OEVUbmdlLWlfSkJHSzViZmt0aDIwOEdBVzhDdjFTTDlKRV9HUGV1TnJUTGZ1R3ZCMkgtUmk4R0VJbmNi?oc=5",
-  "talk": false,
-  "pushed": true,
-  "queued_for_retry": false,
-  "push_error": "",
-  "px": {
-   "Gold": 3799.7,
-   "Silver": 45.955,
-   "WTI": 81.23
-  },
-  "parts": {
-   "emoji": "\ud83d\udee2",
-   "label": "OIL \u2014 supply getting tighter",
-   "headline": "Crude Oil Falls As 2027 Global Oversupply Fears Outweigh Supply Disruption Risks By Kedia Advisory - Investing.com India",
-   "src": "Investing.com India",
-   "why": "Fewer barrels reaching the market than people expected. Buyers chase what is left, so the price goes up.",
-   "leans": [
-    {
-     "label": "GOLD",
-     "arrow": "\u2192",
-     "dir": "flat",
-     "strength": 0,
-     "call": "no clean read",
-     "reason": "the inflation-hedge step does not hold up in the data",
-     "record": ""
-    },
-    {
-     "label": "SILVER",
-     "arrow": "\u2192",
-     "dir": "flat",
-     "strength": 0,
-     "call": "no clean read",
-     "reason": "measured against the call",
-     "record": ""
-    },
-    {
-     "label": "OIL",
-     "arrow": "\u2191\u2191\u2191",
-     "dir": "up",
-     "strength": 3,
-     "call": "STRONG \u2014 go hunt longs",
-     "reason": "the direct hit",
-     "record": "CONFIDENT - right 63% of 54 past cases"
-    }
-   ],
-   "snap": "NOW  Gold 3,800 (+0.4%)   Silver 45.95 (+0.6%)   WTI 81.23 (-2.3%)   DXY 104.75 (-0.1%)   US10Y 5.00 (-0.4%)",
-   "reality": "",
-   "flip": "if the disruption turns out to be small or short, it fades within days"
   }
  }
 ]
