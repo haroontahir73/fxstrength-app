@@ -1,5 +1,61 @@
 [
  {
+  "when": "14 Dec 02:09 UTC",
+  "iso": "2026-12-14T02:09:18.607324+00:00",
+  "cat": "geo_escalation",
+  "title": "OIL STRONG LONG | GEOPOLITICS - escalation",
+  "body": "\ud83d\udea8 GEOPOLITICS \u2014 escalation\n\n'DOOMED TO FAIL': Araghchi Fires Back At Trump; 'No Sanctions Or Blockade Can Break Iran' - The Times of India  (The Times of India)\n\nWHY: War scares people into buying safety, and it threatens the supply of oil coming out of the region.\n\nGOLD   \u2191    mild long bias - the classic panic buy\n        [often right (61% of 83) but the move is tiny]\nSILVER \u2192    no clean read - no measurable edge - it is half an industrial metal\nOIL    \u2191\u2191\u2191  STRONG \u2014 go hunt longs - supply at risk = price up fast\n        [CONFIDENT - right 63% of 83 past cases]\n\nNOW  Gold 3,736 (-0.2%)   Silver 43.52 (+0.5%)   WTI 77.51 (+0.4%)   DXY 105.53 (+0.0%)   US10Y 4.88 (-0.9%)\n\nREALITY CHECK: gold firm while shares fall - the safety trade IS working, so the textbook read below holds.\n\nFLIP: any hint of a ceasefire and the whole premium comes straight out",
+  "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxORGZTUklxaHp4V2xJOHhPMGpfTjRhZkRVQTdDcGMtU04wTkc1NExYRU1KR1pGbU1HdUJGUU5kRnJIZmo0VDAtMzZaS3BtTHQ5eHU1Q25pdklEaF9aVmF4WG9uRXBlSFAwRW9teUFoaDN3S0stX3NNWWNKNWFwZnhmdUhzZnZTeUUyRkNsTEZJRHE1WkhjVE1uUXZ0OEZnWEROZ2JTMTdScENpSjJEdEYtQ2RNNFFQVWxBSHVXOUhOV3YwdXNvSGdqZHZCQW04Rlh0aGwwUE9VX1RoOW5GejlpN3h3NGxpbG9ZT3oxemJyMzNIVlhfcXow0gH8AUFVX3lxTFBiSVU1cTEtbUt2VUIxVEh1a3dKeW5hNy0xdEVMeDM5SG1vMWJqeHpJME1vR2lhSkgyLWZZS1JQblRXVko0eEdOS21GdGF6eTY4MFBsbzQ1TWdCYTVSQ1NSbURJN1REel9NeGRCQzlZejRmR1UzMmItUWtCWjV5VXU5NTUzbUJEMjNrZGlaOXNLRk5qSXdtZGxNNmowWnJ2RTFQSVQ5TGZxWG5GR1B3d3V5bzhqQ1VDNFJ4eDRqMTVBWUxFTjR3bFd4U3l0Zm9BU3J0cEFVbjVuQmZoV24tZFJUQjhxMEtHV0lkNUpLZURIRVBkX3dXLVNXaC1mXw?oc=5",
+  "talk": false,
+  "pushed": true,
+  "queued_for_retry": false,
+  "push_error": "",
+  "px": {
+   "Gold": 3735.7,
+   "Silver": 43.52,
+   "WTI": 77.51
+  },
+  "parts": {
+   "emoji": "\ud83d\udea8",
+   "label": "GEOPOLITICS \u2014 escalation",
+   "headline": "'DOOMED TO FAIL': Araghchi Fires Back At Trump; 'No Sanctions Or Blockade Can Break Iran' - The Times of India",
+   "src": "The Times of India",
+   "why": "War scares people into buying safety, and it threatens the supply of oil coming out of the region.",
+   "leans": [
+    {
+     "label": "GOLD",
+     "arrow": "\u2191",
+     "dir": "up",
+     "strength": 1,
+     "call": "mild long bias",
+     "reason": "the classic panic buy",
+     "record": "often right (61% of 83) but the move is tiny"
+    },
+    {
+     "label": "SILVER",
+     "arrow": "\u2192",
+     "dir": "flat",
+     "strength": 0,
+     "call": "no clean read",
+     "reason": "no measurable edge - it is half an industrial metal",
+     "record": ""
+    },
+    {
+     "label": "OIL",
+     "arrow": "\u2191\u2191\u2191",
+     "dir": "up",
+     "strength": 3,
+     "call": "STRONG \u2014 go hunt longs",
+     "reason": "supply at risk = price up fast",
+     "record": "CONFIDENT - right 63% of 83 past cases"
+    }
+   ],
+   "snap": "NOW  Gold 3,736 (-0.2%)   Silver 43.52 (+0.5%)   WTI 77.51 (+0.4%)   DXY 105.53 (+0.0%)   US10Y 4.88 (-0.9%)",
+   "reality": "REALITY CHECK: gold firm while shares fall - the safety trade IS working, so the textbook read below holds.",
+   "flip": "any hint of a ceasefire and the whole premium comes straight out"
+  }
+ },
+ {
   "when": "14 Dec 01:37 UTC",
   "iso": "2026-12-14T01:37:03.735843+00:00",
   "cat": "rates_up",
@@ -3301,62 +3357,6 @@
    "snap": "NOW  Gold 3,773 (-0.6%)   Silver 44.98 (+0.1%)   WTI 82.44 (+0.2%)   DXY 104.73 (-0.0%)   US10Y 5.00 (-0.0%)",
    "reality": "",
    "flip": "a weak US jobs or inflation number takes this straight back off"
-  }
- },
- {
-  "when": "09 Dec 02:03 UTC",
-  "iso": "2026-12-09T02:03:48.441512+00:00",
-  "cat": "oil_supply_loose",
-  "title": "OIL STRONG SHORT | OIL - more barrels coming",
-  "body": "\ud83d\udee2 OIL \u2014 more barrels coming\n\nOil steadies as traders weigh tanker attacks against supply glut concerns - Investing.com  (Investing.com)\n\nWHY: More supply than the market expected. Too much oil chasing the same buyers means a lower price.\n\nGOLD   \u2192    no clean read - no direct link\nSILVER \u2192    no clean read - no direct link\nOIL    \u2193\u2193\u2193  STRONG \u2014 go hunt shorts - extra barrels push the price down\n        [NOT TESTED - no history to judge this on]\n\nNOW  Gold 3,770 (-0.7%)   Silver 44.83 (-0.2%)   WTI 82.28 (-0.0%)   DXY 104.73 (-0.0%)   US10Y 5.00 (-0.0%)\n\nFLIP: OPEC often says more than it actually pumps \u2014 watch the real exports",
-  "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNM0tUVWdkMlZBazB0OEdXV1lTYlVYNXc2T2xfQ252M1BvR2QzVUZLREFZVV9UNVJ0VmtNQVJXTmZ3QUY4UWF2dHl1UjFscTBOYXdkZjNCeUtrV0dueVBaT3NmM09US0J1SmZkWDRkMHU5VVlRTk5IVjl0WkhMNGFFZzFYVEVUTk1fMEVGRkdZUjdZRlExQVpSOEFqUWJHVFAwbEJXZDRNT0JWb1lkWGZjUGhsRHY0b2VRRlBhZWJ6YkVRVF9mWEpoNQ?oc=5",
-  "talk": false,
-  "pushed": true,
-  "queued_for_retry": false,
-  "push_error": "",
-  "px": {
-   "Gold": 3770.2,
-   "Silver": 44.825,
-   "WTI": 82.28
-  },
-  "parts": {
-   "emoji": "\ud83d\udee2",
-   "label": "OIL \u2014 more barrels coming",
-   "headline": "Oil steadies as traders weigh tanker attacks against supply glut concerns - Investing.com",
-   "src": "Investing.com",
-   "why": "More supply than the market expected. Too much oil chasing the same buyers means a lower price.",
-   "leans": [
-    {
-     "label": "GOLD",
-     "arrow": "\u2192",
-     "dir": "flat",
-     "strength": 0,
-     "call": "no clean read",
-     "reason": "no direct link",
-     "record": ""
-    },
-    {
-     "label": "SILVER",
-     "arrow": "\u2192",
-     "dir": "flat",
-     "strength": 0,
-     "call": "no clean read",
-     "reason": "no direct link",
-     "record": ""
-    },
-    {
-     "label": "OIL",
-     "arrow": "\u2193\u2193\u2193",
-     "dir": "down",
-     "strength": 3,
-     "call": "STRONG \u2014 go hunt shorts",
-     "reason": "extra barrels push the price down",
-     "record": "NOT TESTED - no history to judge this on"
-    }
-   ],
-   "snap": "NOW  Gold 3,770 (-0.7%)   Silver 44.83 (-0.2%)   WTI 82.28 (-0.0%)   DXY 104.73 (-0.0%)   US10Y 5.00 (-0.0%)",
-   "reality": "",
-   "flip": "OPEC often says more than it actually pumps \u2014 watch the real exports"
   }
  }
 ]
