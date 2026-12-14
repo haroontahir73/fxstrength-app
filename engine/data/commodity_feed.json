@@ -1,5 +1,61 @@
 [
  {
+  "when": "14 Dec 14:58 UTC",
+  "iso": "2026-12-14T14:58:22.306841+00:00",
+  "cat": "oil_supply_tight",
+  "title": "OIL STRONG LONG | OIL - supply getting tighter",
+  "body": "\ud83d\udee2 OIL \u2014 supply getting tighter\n\nOil price today: OPEC cuts 2026 demand growth view as Saudi output falls - Invezz  (Invezz)\n\nWHY: Fewer barrels reaching the market than people expected. Buyers chase what is left, so the price goes up.\n\nGOLD   \u2192    no clean read - the inflation-hedge step does not hold up in the data\nSILVER \u2192    no clean read - measured against the call\nOIL    \u2191\u2191\u2191  STRONG \u2014 go hunt longs - the direct hit\n        [CONFIDENT - right 63% of 54 past cases]\n\nNOW  Gold 3,719 (-0.7%)   Silver 42.94 (-0.8%)   WTI 78.28 (+1.4%)   DXY 105.85 (+0.3%)   US10Y 4.89 (+0.2%)\n\nFLIP: if the disruption turns out to be small or short, it fades within days",
+  "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQYlBNOXhHM2FJUTVrSXVUbm44UFlNdHlqSlAtMW5DdG5hYmpFRjVHMU9zaXpCVXd3NllhY2JDRUpMeENicURPOWpCc2c2WF9uRVhNSUs0QVJIOFlDTV9yOVdPc0R2S2tqN1l5WGV4RmFPTnZSdVFEd2xGTDMycUpVYUpBZ0hlcUxVUHc4a2doak91RFpnMTZGNVlaLWNJTHprbTgwVDlrVEFZTmNlZEVn?oc=5",
+  "talk": false,
+  "pushed": true,
+  "queued_for_retry": false,
+  "push_error": "",
+  "px": {
+   "Gold": 3719.2,
+   "Silver": 42.94,
+   "WTI": 78.28
+  },
+  "parts": {
+   "emoji": "\ud83d\udee2",
+   "label": "OIL \u2014 supply getting tighter",
+   "headline": "Oil price today: OPEC cuts 2026 demand growth view as Saudi output falls - Invezz",
+   "src": "Invezz",
+   "why": "Fewer barrels reaching the market than people expected. Buyers chase what is left, so the price goes up.",
+   "leans": [
+    {
+     "label": "GOLD",
+     "arrow": "\u2192",
+     "dir": "flat",
+     "strength": 0,
+     "call": "no clean read",
+     "reason": "the inflation-hedge step does not hold up in the data",
+     "record": ""
+    },
+    {
+     "label": "SILVER",
+     "arrow": "\u2192",
+     "dir": "flat",
+     "strength": 0,
+     "call": "no clean read",
+     "reason": "measured against the call",
+     "record": ""
+    },
+    {
+     "label": "OIL",
+     "arrow": "\u2191\u2191\u2191",
+     "dir": "up",
+     "strength": 3,
+     "call": "STRONG \u2014 go hunt longs",
+     "reason": "the direct hit",
+     "record": "CONFIDENT - right 63% of 54 past cases"
+    }
+   ],
+   "snap": "NOW  Gold 3,719 (-0.7%)   Silver 42.94 (-0.8%)   WTI 78.28 (+1.4%)   DXY 105.85 (+0.3%)   US10Y 4.89 (+0.2%)",
+   "reality": "",
+   "flip": "if the disruption turns out to be small or short, it fades within days"
+  }
+ },
+ {
   "when": "14 Dec 13:52 UTC",
   "iso": "2026-12-14T13:52:57.143193+00:00",
   "cat": "geo_escalation",
@@ -3299,62 +3355,6 @@
     }
    ],
    "snap": "NOW  Gold 3,751 (-1.2%)   Silver 44.97 (+0.1%)   WTI 82.36 (+0.1%)   DXY 105.13 (+0.4%)   US10Y 5.00 (-0.1%)",
-   "reality": "",
-   "flip": "a weak US jobs or inflation number takes this straight back off"
-  }
- },
- {
-  "when": "09 Dec 18:19 UTC",
-  "iso": "2026-12-09T18:19:59.492146+00:00",
-  "cat": "rates_up",
-  "title": "GOLD STRONG SHORT | FED - leaning toward higher rates",
-  "body": "\ud83d\udcb5 FED \u2014 leaning toward higher rates\n\nFed Rate Hike Expectations Put Farm Financing and Grain Markets Under Pressure - AgroLatam  (AgroLatam)\n\nWHY: Higher US rates make cash and bonds pay more. Gold pays you nothing to hold it, so it becomes less attractive and money leaves it.\n\nGOLD   \u2193\u2193\u2193  STRONG \u2014 go hunt shorts - rates up = gold's worst enemy\n        [NOT TESTED - no history to judge this on]\nSILVER \u2193    mild short bias - same hit as gold, only bigger (eased by self-check)\n        [NOT TESTED - no history to judge this on]\nOIL    \u2193    mild short bias - only indirectly, via slower growth\n        [NOT TESTED - no history to judge this on]\n\nNOW  Gold 3,802 (+0.1%)   Silver 45.88 (+2.1%)   WTI 82.16 (-0.2%)   DXY 104.74 (+0.0%)   US10Y 4.97 (-0.7%)\n\nFLIP: a weak US jobs or inflation number takes this straight back off",
-  "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQV0pwdEFjdXYwaFE2VFJOZERiaS1pd0FjbDZjNEFEbzFuMjg3M19SUnE5NUlwR2p4TzNTR1NDMWtxNjFFOUxTSGY1b1pBNzlmWmhXOG8tSmtrTWtWdkxGMmdJNzVDODdHTzlURkF5OVd4SGVzVzZJc2twQ2xJR0J3NlY3Q0FHY2t4ZEl1NjZJd0tDOENhSXpLcGVEZWNvT2s1aTBaU0g1VUdqU3NuZjdKcERYeFk?oc=5",
-  "talk": false,
-  "pushed": true,
-  "queued_for_retry": false,
-  "push_error": "",
-  "px": {
-   "Gold": 3801.7,
-   "Silver": 45.885,
-   "WTI": 82.16
-  },
-  "parts": {
-   "emoji": "\ud83d\udcb5",
-   "label": "FED \u2014 leaning toward higher rates",
-   "headline": "Fed Rate Hike Expectations Put Farm Financing and Grain Markets Under Pressure - AgroLatam",
-   "src": "AgroLatam",
-   "why": "Higher US rates make cash and bonds pay more. Gold pays you nothing to hold it, so it becomes less attractive and money leaves it.",
-   "leans": [
-    {
-     "label": "GOLD",
-     "arrow": "\u2193\u2193\u2193",
-     "dir": "down",
-     "strength": 3,
-     "call": "STRONG \u2014 go hunt shorts",
-     "reason": "rates up = gold's worst enemy",
-     "record": "NOT TESTED - no history to judge this on"
-    },
-    {
-     "label": "SILVER",
-     "arrow": "\u2193",
-     "dir": "down",
-     "strength": 1,
-     "call": "mild short bias",
-     "reason": "same hit as gold, only bigger (eased by self-check)",
-     "record": "NOT TESTED - no history to judge this on"
-    },
-    {
-     "label": "OIL",
-     "arrow": "\u2193",
-     "dir": "down",
-     "strength": 1,
-     "call": "mild short bias",
-     "reason": "only indirectly, via slower growth",
-     "record": "NOT TESTED - no history to judge this on"
-    }
-   ],
-   "snap": "NOW  Gold 3,802 (+0.1%)   Silver 45.88 (+2.1%)   WTI 82.16 (-0.2%)   DXY 104.74 (+0.0%)   US10Y 4.97 (-0.7%)",
    "reality": "",
    "flip": "a weak US jobs or inflation number takes this straight back off"
   }
