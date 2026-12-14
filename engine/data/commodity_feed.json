@@ -1,5 +1,61 @@
 [
  {
+  "when": "14 Dec 13:52 UTC",
+  "iso": "2026-12-14T13:52:57.143193+00:00",
+  "cat": "geo_escalation",
+  "title": "OIL STRONG LONG | GEOPOLITICS - escalation",
+  "body": "\ud83d\udea8 GEOPOLITICS \u2014 escalation\n\nIran claims drone attack on Kuwaiti air base used by US forces - Stars and Stripes  (Stars and Stripes)\n\nWHY: War scares people into buying safety, and it threatens the supply of oil coming out of the region.\n\nGOLD   \u2191    mild long bias - the classic panic buy\n        [often right (61% of 83) but the move is tiny]\nSILVER \u2192    no clean read - no measurable edge - it is half an industrial metal\nOIL    \u2191\u2191\u2191  STRONG \u2014 go hunt longs - supply at risk = price up fast\n        [CONFIDENT - right 63% of 83 past cases]\n\nNOW  Gold 3,731 (-0.3%)   Silver 43.30 (+0.0%)   WTI 77.85 (+0.8%)   DXY 105.81 (+0.3%)   US10Y 4.88 (-0.0%)\n\nREALITY CHECK: gold firm while shares fall - the safety trade IS working, so the textbook read below holds.\n\nFLIP: any hint of a ceasefire and the whole premium comes straight out",
+  "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQVmhnUWJ6dzlXekU4SGlwVGo2ZjlOckZTTmFabkd3THZlSmFvc3NpaFFqYjJpVThWZEpfWVUtZDF2cWREWTlSZ1dyb3hFMXhSNjNqVU9xdnIyMGZTdGdUaGpFSGZ4cHBfTjdZVWNZZzdDQ3FuWFpvYVh2dEc4M0VaaF96dzBLWmgzX2ptS0t3VlFodHlTVnpvelNjOU02dkZGNk1OX21GZUJIQ1F5d2Y4?oc=5",
+  "talk": false,
+  "pushed": true,
+  "queued_for_retry": false,
+  "push_error": "",
+  "px": {
+   "Gold": 3731.2,
+   "Silver": 43.305,
+   "WTI": 77.85
+  },
+  "parts": {
+   "emoji": "\ud83d\udea8",
+   "label": "GEOPOLITICS \u2014 escalation",
+   "headline": "Iran claims drone attack on Kuwaiti air base used by US forces - Stars and Stripes",
+   "src": "Stars and Stripes",
+   "why": "War scares people into buying safety, and it threatens the supply of oil coming out of the region.",
+   "leans": [
+    {
+     "label": "GOLD",
+     "arrow": "\u2191",
+     "dir": "up",
+     "strength": 1,
+     "call": "mild long bias",
+     "reason": "the classic panic buy",
+     "record": "often right (61% of 83) but the move is tiny"
+    },
+    {
+     "label": "SILVER",
+     "arrow": "\u2192",
+     "dir": "flat",
+     "strength": 0,
+     "call": "no clean read",
+     "reason": "no measurable edge - it is half an industrial metal",
+     "record": ""
+    },
+    {
+     "label": "OIL",
+     "arrow": "\u2191\u2191\u2191",
+     "dir": "up",
+     "strength": 3,
+     "call": "STRONG \u2014 go hunt longs",
+     "reason": "supply at risk = price up fast",
+     "record": "CONFIDENT - right 63% of 83 past cases"
+    }
+   ],
+   "snap": "NOW  Gold 3,731 (-0.3%)   Silver 43.30 (+0.0%)   WTI 77.85 (+0.8%)   DXY 105.81 (+0.3%)   US10Y 4.88 (-0.0%)",
+   "reality": "REALITY CHECK: gold firm while shares fall - the safety trade IS working, so the textbook read below holds.",
+   "flip": "any hint of a ceasefire and the whole premium comes straight out"
+  }
+ },
+ {
   "when": "14 Dec 13:39 UTC",
   "iso": "2026-12-14T13:39:53.285759+00:00",
   "cat": "inflation_cold",
@@ -3301,62 +3357,6 @@
    "snap": "NOW  Gold 3,802 (+0.1%)   Silver 45.88 (+2.1%)   WTI 82.16 (-0.2%)   DXY 104.74 (+0.0%)   US10Y 4.97 (-0.7%)",
    "reality": "",
    "flip": "a weak US jobs or inflation number takes this straight back off"
-  }
- },
- {
-  "when": "09 Dec 17:46 UTC",
-  "iso": "2026-12-09T17:46:46.912599+00:00",
-  "cat": "oil_supply_tight",
-  "title": "OIL STRONG LONG | OIL - supply getting tighter",
-  "body": "\ud83d\udee2 OIL \u2014 supply getting tighter\n\nPepsiCo shakes up U.S. leadership, halts supply chain changes amid turnaround\n\nWHY: Fewer barrels reaching the market than people expected. Buyers chase what is left, so the price goes up.\n\nGOLD   \u2192    no clean read - the inflation-hedge step does not hold up in the data\nSILVER \u2192    no clean read - measured against the call\nOIL    \u2191\u2191\u2191  STRONG \u2014 go hunt longs - the direct hit\n        [CONFIDENT - right 63% of 54 past cases]\n\nNOW  Gold 3,806 (+0.2%)   Silver 45.99 (+2.4%)   WTI 82.07 (-0.3%)   DXY 104.70 (-0.0%)   US10Y 4.97 (-0.7%)\n\nFLIP: if the disruption turns out to be small or short, it fades within days",
-  "link": "https://www.cnbc.com/2026/12/09/pepsico-shakes-up-north-american-leadership-halts-supply-chain-integration.html",
-  "talk": false,
-  "pushed": true,
-  "queued_for_retry": false,
-  "push_error": "",
-  "px": {
-   "Gold": 3806.3,
-   "Silver": 45.995,
-   "WTI": 82.07
-  },
-  "parts": {
-   "emoji": "\ud83d\udee2",
-   "label": "OIL \u2014 supply getting tighter",
-   "headline": "PepsiCo shakes up U.S. leadership, halts supply chain changes amid turnaround",
-   "src": "",
-   "why": "Fewer barrels reaching the market than people expected. Buyers chase what is left, so the price goes up.",
-   "leans": [
-    {
-     "label": "GOLD",
-     "arrow": "\u2192",
-     "dir": "flat",
-     "strength": 0,
-     "call": "no clean read",
-     "reason": "the inflation-hedge step does not hold up in the data",
-     "record": ""
-    },
-    {
-     "label": "SILVER",
-     "arrow": "\u2192",
-     "dir": "flat",
-     "strength": 0,
-     "call": "no clean read",
-     "reason": "measured against the call",
-     "record": ""
-    },
-    {
-     "label": "OIL",
-     "arrow": "\u2191\u2191\u2191",
-     "dir": "up",
-     "strength": 3,
-     "call": "STRONG \u2014 go hunt longs",
-     "reason": "the direct hit",
-     "record": "CONFIDENT - right 63% of 54 past cases"
-    }
-   ],
-   "snap": "NOW  Gold 3,806 (+0.2%)   Silver 45.99 (+2.4%)   WTI 82.07 (-0.3%)   DXY 104.70 (-0.0%)   US10Y 4.97 (-0.7%)",
-   "reality": "",
-   "flip": "if the disruption turns out to be small or short, it fades within days"
   }
  }
 ]
