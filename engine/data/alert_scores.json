@@ -34901,5 +34901,27 @@
   "outcome": "win",
   "talk": false,
   "at": "2026-12-14T15:24:59.728332+00:00"
+ },
+ {
+  "id": "2026-12-14T16:33:56.474014+00:00|OIL",
+  "cat": "oil_supply_loose",
+  "instr": "OIL",
+  "dir": "down",
+  "strength": 3,
+  "chg": -0.373,
+  "outcome": "win",
+  "talk": false,
+  "at": "2026-12-14T16:33:56.474014+00:00"
+ },
+ {
+  "id": "2026-12-14T16:20:49.896335+00:00|OIL",
+  "cat": "geo_deescalation",
+  "instr": "OIL",
+  "dir": "down",
+  "strength": 3,
+  "chg": -0.244,
+  "outcome": "win",
+  "talk": false,
+  "at": "2026-12-14T16:20:49.896335+00:00"
  }
 ]
