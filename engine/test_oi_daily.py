@@ -237,8 +237,45 @@ def t_render_has_options_and_states():
     check("page preserves the 4-state key", "New money long" in html and "Short covering" in html)
 
 
+def t_cards_open_50_day_history():
+    """Owner, Dec 2026: tapping a market on the OI Positioning Reading opens its last 50 days."""
+    import re
+    import build_dashboard as bd
+    hist, px = {}, {}
+    day = dt.date(2026, 8, 3)
+    while len(hist) < 70:
+        if day.weekday() < 5:
+            i = len(hist)
+            hist[day.isoformat()] = {inst: {"oi": 500000 + i * 900, "chg": (900 if i % 3 else -400)}
+                                     for inst in oi.ORDER}
+        day += dt.timedelta(days=1)
+    for inst in oi.ORDER:
+        px[inst] = [(d, 100 + (j % 4) * 0.5) for j, d in enumerate(sorted(hist))]
+    saved = (oi._load, oi.price_moves)
+    oi._load = lambda path, default: hist
+    oi.price_moves = lambda *a, **k: px
+    try:
+        html = bd.oi_positioning_reading()
+    finally:
+        oi._load, oi.price_moves = saved
+    cards = re.findall(r'<a class="oir-card" href="#oih-([a-z]+)"', html)
+    blocks = re.findall(r'<div class="oih50" id="oih-([a-z]+)">', html)
+    check("every market card is a link", len(cards) == len(oi.ORDER))
+    check("every card has its own history block", cards == blocks)
+    first = html.split('id="oih-gold"')[1].split('<div class="oih50"')[0]
+    check("history block holds exactly 50 days", first.count("<td class='oi-day'>") == 50)
+    check("newest day first", sorted(hist)[-1][8:] in first.split("<td class='oi-day'>")[1][:80])
+    check("phone date carries the month", "<span class='s'>" in first and
+          re.search(r"<span class='s'>\d\d [A-Z][a-z]{2}</span>", first) is not None)
+    check("blocks hidden until tapped (CSS :target)", ".oih50{display:none" in html
+          and ".oih50:target{display:block}" in html)
+    check("back link returns to the cards", 'href="#oir-top"' in first and 'id="oir-top"' in html)
+    short = oi.history_tables(hist, {i: px[i] for i in oi.ORDER})
+    check("7-day tables untouched", short.count("<td class='oi-day'>") == 7 * len(oi.ORDER))
+
+
 def main():
-    for fn in [t_fold_rows_fut_and_opt, t_pull_into_fut_opt, t_field_wise_freeze,
+    for fn in [t_cards_open_50_day_history, t_fold_rows_fut_and_opt, t_pull_into_fut_opt, t_field_wise_freeze,
                t_pctile, t_snapshot_missing_is_dash_and_zero_is_real,
                t_options_only_day_does_not_relabel_futures,
                t_local_sync_keeps_published_options,

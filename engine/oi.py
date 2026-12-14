@@ -1048,6 +1048,74 @@ def _options_strip_line(hist):
             f' &middot; {shown}{st}</div>')
 
 
+LONG_DAYS = 50           # the per-market history a positioning card opens (owner, Dec 2026)
+
+
+def slug(inst):
+    """Anchor id fragment for one instrument: 'Gold' -> 'gold'."""
+    return "".join(ch for ch in inst.lower() if ch.isalnum())
+
+
+def history_long(hist, prices, n=LONG_DAYS):
+    """One hidden block per instrument with its last `n` trading days, shown only when a
+    positioning card links to it (#oih-<slug>, CSS :target). Same columns as the 7-day
+    tables. Placed right under the card grid, so a tap lands just below the cards."""
+    out = []
+    for inst in ORDER:
+        rows = day_rows(hist, prices, inst, n=n)
+        if not rows:
+            continue
+        net = sum(r["chg"] for r in rows)
+        up = sum(1 for r in rows if r["chg"] > 0)
+        body, has_opt, _ = _hist_body(hist, rows, inst, month_on_phone=True)
+        opt_hdr = (f"<th>{_fs('Opt ΔOI', 'ΔOpt')}</th>"
+                   f"<th class='vol'>{_fs('Options OI', 'Opt OI')}</th>") if has_opt else ""
+        out.append(
+            f'<div class="oih50" id="oih-{slug(inst)}">'
+            f'<h3>{inst} &mdash; last {len(rows)} trading days<small>net {net:+,} contracts '
+            f'&middot; {up} of {len(rows)} days up</small></h3>'
+            "<table class='oi-tw'><thead><tr><th>Date</th><th>Price</th>"
+            f"<th>{_fs('Fut ΔOI', 'ΔFut')}</th><th class='vol'>{_fs('Futures OI', 'Fut OI')}</th>"
+            f"{opt_hdr}<th>Read</th></tr></thead><tbody>{''.join(body)}</tbody></table>"
+            '<p class="oih50-close"><a href="#oir-top">&uarr; Back to the cards</a></p></div>')
+    if not out:
+        return ""
+    return ('<style>.oih50{display:none;scroll-margin-top:8px;margin:4px 0 18px}'
+            '.oih50:target{display:block}.oih50 h3 small{display:block;font-weight:400;'
+            'opacity:.7;font-size:12px;margin-top:2px}.oih50-close{margin:8px 0 0}'
+            '.oih50-close a{color:var(--accent,#5457d6)}</style>' + "".join(out))
+
+
+def _hist_body(hist, rows, inst, month_on_phone=False):
+    """Table rows for history_tables / history_long. -> (rows_html, has_opt, bases).
+    month_on_phone: the phone date reads "11 Dec" not "Fri 11" (50 rows span ~10 weeks)."""
+    has_opt = any(hist.get(r["date"], {}).get(inst, {}).get("oi_opt") is not None for r in rows)
+    bases, body = [], []
+    for r in rows:
+        d = hist.get(r["date"], {}).get(inst, {})
+        pc = ("<td class='na'>&mdash;</td>" if r["px_chg_pct"] is None else
+              f"<td class='{'up' if r['px_chg_pct'] > 0 else 'dn'}'>{r['px_chg_pct']:+.2f}%</td>")
+        st = (f"<td class='st na'>&mdash;</td>" if not r["state"] else
+              f"<td class='st'><span class='oi-tag {r['cls']}'>"
+              f"{SHORT_STATE.get(r['state'], r['state'])}</span></td>")
+        lab = _daylabel(r["date"])
+        opt_cells = ""
+        if has_opt:
+            oi_opt = d.get("oi_opt")
+            if oi_opt is not None:
+                bases.append(d.get("oi_opt_basis"))
+            if oi_opt is None:
+                opt_cells = "<td class='na'>&mdash;</td><td class='na'>&mdash;</td>"
+            else:
+                opt_cells = f"{_opt_chg_cell(d.get('chg_opt'))}{_opt_num_cell(oi_opt)}"
+        body.append(
+            f"<tr><td class='oi-day'>{_fs(lab, lab[4:] if month_on_phone else lab[:6])}</td>{pc}"
+            f"<td class='{'up' if r['chg'] > 0 else 'dn'}'>{_fs(format(r['chg'], '+,'), ('+' if r['chg'] > 0 else '') + _k(r['chg']))}</td>"
+            f"<td class='vol'>{_fs(format(r['oi'], ','), _k(r['oi']))}</td>"
+            f"{opt_cells}{st}</tr>")
+    return body, has_opt, bases
+
+
 def history_tables(hist, prices):
     """Combined daily rows per instrument — futures and options OI side by side."""
     blocks = []
@@ -1059,31 +1127,9 @@ def history_tables(hist, prices):
             continue
         net = sum(r["chg"] for r in rows)
         up = sum(1 for r in rows if r["chg"] > 0)
-        has_opt = any(hist.get(r["date"], {}).get(inst, {}).get("oi_opt") is not None for r in rows)
+        body, has_opt, bases = _hist_body(hist, rows, inst)
         any_opt = any_opt or has_opt
-        body = []
-        for r in rows:
-            d = hist.get(r["date"], {}).get(inst, {})
-            pc = ("<td class='na'>&mdash;</td>" if r["px_chg_pct"] is None else
-                  f"<td class='{'up' if r['px_chg_pct'] > 0 else 'dn'}'>{r['px_chg_pct']:+.2f}%</td>")
-            st = (f"<td class='st na'>&mdash;</td>" if not r["state"] else
-                  f"<td class='st'><span class='oi-tag {r['cls']}'>"
-                  f"{SHORT_STATE.get(r['state'], r['state'])}</span></td>")
-            # options columns — a missing count is a dash, never zero
-            opt_cells = ""
-            if has_opt:
-                oi_opt = d.get("oi_opt")
-                if oi_opt is not None:
-                    shown_bases.append(d.get("oi_opt_basis"))
-                if oi_opt is None:
-                    opt_cells = "<td class='na'>&mdash;</td><td class='na'>&mdash;</td>"
-                else:
-                    opt_cells = f"{_opt_chg_cell(d.get('chg_opt'))}{_opt_num_cell(oi_opt)}"
-            body.append(
-                f"<tr><td class='oi-day'>{_fs(_daylabel(r['date']), _daylabel(r['date'])[:6])}</td>{pc}"
-                f"<td class='{'up' if r['chg'] > 0 else 'dn'}'>{_fs(format(r['chg'], '+,'), ('+' if r['chg'] > 0 else '') + _k(r['chg']))}</td>"
-                f"<td class='vol'>{_fs(format(r['oi'], ','), _k(r['oi']))}</td>"
-                f"{opt_cells}{st}</tr>")
+        shown_bases.extend(bases)
         opt_hdr = (f"<th>{_fs('Opt ΔOI', 'ΔOpt')}</th>"
                    f"<th class='vol'>{_fs('Options OI', 'Opt OI')}</th>") if has_opt else ""
         blocks.append(

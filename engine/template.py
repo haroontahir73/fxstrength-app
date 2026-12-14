@@ -403,6 +403,8 @@ table.cotrep{min-width:1100px;width:100%;border-collapse:collapse;font-size:12.5
 .oir-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(140px,1fr));gap:6px}
 .oir-card{background:var(--surface);border:1px solid var(--line);border-radius:8px;
   padding:7px 8px 6px;color:inherit}
+a.oir-card{display:block;color:inherit;text-decoration:none;cursor:pointer}
+a.oir-card:hover,a.oir-card:focus-visible{border-color:var(--accent)}
 .oir-top{display:flex;justify-content:space-between;align-items:baseline;margin-bottom:2px}
 .oir-pair{font-family:"IBM Plex Mono",monospace;font-size:12px;font-weight:700;color:var(--accent)}
 .oir-px{font-family:"IBM Plex Mono",monospace;font-size:10px;white-space:nowrap}

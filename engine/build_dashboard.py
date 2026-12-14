@@ -443,26 +443,34 @@ def oi_positioning_reading():
         size = rec.get("size", "normal")
         size_icon = "⬤" if size == "big" else "●" if size == "normal" else "·"
 
+        # Each card opens that market's last 50 days (oi.history_long, CSS :target).
         rows_html.append(
-            f'<div class="oir-card">'
+            f'<a class="oir-card" href="#oih-{_oiday.slug(inst)}" '
+            f'aria-label="{esc(inst)}: last {_oiday.LONG_DAYS} days of open interest">'
             f'<div class="oir-top"><span class="oir-pair">{esc(inst)}</span>'
             f'<span class="oir-px {px_cls}">{px_str}</span></div>'
             f'<div class="oir-chg">OI {chg_str}</div>'
             f'<div class="oir-state" style="color:{color}">'
             f'<span class="oir-dot" style="background:{color}"></span>'
             f'{state}</div>'
-            f'</div>')
+            f'</a>')
 
     if not rows_html:
         return ""
 
-    return f"""<section class="oir-sec">
+    try:
+        long_tables = _oiday.history_long(hist, prices)
+    except Exception:                       # noqa: BLE001
+        long_tables = ""
+    return f"""<section class="oir-sec" id="oir-top">
     <h2>OI Positioning Reading</h2>
     <p class="sub"><span style="color:#16a34a">●</span> New longs
     <span style="color:#dc2626">●</span> New shorts
     <span style="color:#3b82f6">●</span> Closing &mdash;
-    latest daily OI change paired with price direction.</p>
+    latest daily OI change paired with price direction. Tap a market for its last
+    {_oiday.LONG_DAYS} days.</p>
     <div class="oir-grid">{"".join(rows_html)}</div>
+    {long_tables}
   </section>"""
 
 
