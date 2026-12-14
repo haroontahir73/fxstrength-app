@@ -1,5 +1,61 @@
 [
  {
+  "when": "14 Dec 13:00 UTC",
+  "iso": "2026-12-14T13:00:39.297287+00:00",
+  "cat": "geo_deescalation",
+  "title": "OIL STRONG SHORT | GEOPOLITICS - calming down",
+  "body": "\ud83d\udd4a GEOPOLITICS \u2014 calming down\n\nCrude oil rebounds as Saudi supply risks offset hopes of West Asia de-escalation - ET Auto  (ET Auto)\n\nWHY: Traders had pushed prices up because they were scared. Now the fear is easing, so that extra price comes back off.\n\nGOLD   \u2192    no clean read - measured both ways - fear-out vs yields-down cancel\nSILVER \u2192    no clean read - same, no reliable direction\nOIL    \u2193\u2193\u2193  STRONG \u2014 go hunt shorts - supply worry gone, barrels flow again\n        [some evidence - right 51% of 113 past cases]\n\nNOW  Gold 3,735 (-0.2%)   Silver 43.39 (+0.2%)   WTI 77.74 (+0.7%)   DXY 105.76 (+0.2%)   US10Y 4.88 (-0.9%)\n\nREALITY CHECK: gold firm while shares fall - the safety trade IS working, so the textbook read below holds.\n\nFLIP: these deals break \u2014 one broken truce and it all goes back on",
+  "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPY1g1dFhRZXpkUm9iZVdRR0ZTZHBoUjdQcVFtWTNuQjhFeF91ZHh2SEZDWXNKNkJqTlNNLUFROFVhRWt2LThYZzBXb2tqSVhYeFhaaTRab2FuWFl5NnBpWHlTdWdneDVnN2tJbk1zMFdVNGpJVnRqNW1PYnpRTDJvWGh3Wm1qSFVkRHI1X0t1ZXp2Nk9UQmJSWGVXc3JRZU1zZFZKSy1paDBRbU5oemZVdF9FQXZoRUROeWJsWEtCNmJQM2dmOTNvUW1hUlRkNFVmZzF2RmVuRDRGbF9KeWNtbko5ZjJFd9IB6wFBVV95cUxQTXp0Y2tLZXlfT0ZXUG5CbXRpZ1lId20tdmROV25WUXNHYWRlWl9MdDU3dHQ4dndoRHlNQ2FqYkU0cFZnOXhxRzV4LUp1Smo0LXJLUnhubE1tV2c2SDl4azVxLXNkYzNUejc4M3JIUFB2TG1rVThrTGhpVUNCNkNjTlNJckRhTkRId0xKUWVtZkVpLUhVQUkxYTFybkozM1RlXzQzWG1mal9jc2hLWWlQVHg2WmFCcDFIalNGRzBfZ1lCVkhPRnVVMjB5dzlvTVdVVFcyOEdfcC1lTkJBVGxKX3VQakxVYXhUMTNB?oc=5",
+  "talk": false,
+  "pushed": true,
+  "queued_for_retry": false,
+  "push_error": "",
+  "px": {
+   "Gold": 3735.1,
+   "Silver": 43.39,
+   "WTI": 77.74
+  },
+  "parts": {
+   "emoji": "\ud83d\udd4a",
+   "label": "GEOPOLITICS \u2014 calming down",
+   "headline": "Crude oil rebounds as Saudi supply risks offset hopes of West Asia de-escalation - ET Auto",
+   "src": "ET Auto",
+   "why": "Traders had pushed prices up because they were scared. Now the fear is easing, so that extra price comes back off.",
+   "leans": [
+    {
+     "label": "GOLD",
+     "arrow": "\u2192",
+     "dir": "flat",
+     "strength": 0,
+     "call": "no clean read",
+     "reason": "measured both ways - fear-out vs yields-down cancel",
+     "record": ""
+    },
+    {
+     "label": "SILVER",
+     "arrow": "\u2192",
+     "dir": "flat",
+     "strength": 0,
+     "call": "no clean read",
+     "reason": "same, no reliable direction",
+     "record": ""
+    },
+    {
+     "label": "OIL",
+     "arrow": "\u2193\u2193\u2193",
+     "dir": "down",
+     "strength": 3,
+     "call": "STRONG \u2014 go hunt shorts",
+     "reason": "supply worry gone, barrels flow again",
+     "record": "some evidence - right 51% of 113 past cases"
+    }
+   ],
+   "snap": "NOW  Gold 3,735 (-0.2%)   Silver 43.39 (+0.2%)   WTI 77.74 (+0.7%)   DXY 105.76 (+0.2%)   US10Y 4.88 (-0.9%)",
+   "reality": "REALITY CHECK: gold firm while shares fall - the safety trade IS working, so the textbook read below holds.",
+   "flip": "these deals break \u2014 one broken truce and it all goes back on"
+  }
+ },
+ {
   "when": "14 Dec 12:27 UTC",
   "iso": "2026-12-14T12:27:59.733236+00:00",
   "cat": "oil_supply_loose",
@@ -3301,62 +3357,6 @@
    "snap": "NOW  Gold 3,811 (+0.4%)   Silver 45.99 (+2.4%)   WTI 82.74 (+0.5%)   DXY 104.59 (-0.1%)   US10Y 4.98 (-0.5%)",
    "reality": "",
    "flip": "a weak US jobs or inflation number takes this straight back off"
-  }
- },
- {
-  "when": "09 Dec 14:40 UTC",
-  "iso": "2026-12-09T14:40:13.494029+00:00",
-  "cat": "geo_escalation",
-  "title": "OIL STRONG LONG | GEOPOLITICS - escalation",
-  "body": "\ud83d\udea8 GEOPOLITICS \u2014 escalation\n\nUkrainian Missiles Reportedly Strike Russia\u2019s Atlant Aero Drone Manufacturing Plant in Taganrog - UNITED24 Media  (UNITED24 Media)\n\nWHY: War scares people into buying safety, and it threatens the supply of oil coming out of the region.\n\nGOLD   \u2191    mild long bias - the classic panic buy\n        [often right (61% of 83) but the move is tiny]\nSILVER \u2192    no clean read - no measurable edge - it is half an industrial metal\nOIL    \u2191\u2191\u2191  STRONG \u2014 go hunt longs - supply at risk = price up fast\n        [CONFIDENT - right 63% of 83 past cases]\n\nNOW  Gold 3,811 (+0.4%)   Silver 45.99 (+2.4%)   WTI 82.74 (+0.5%)   DXY 104.59 (-0.1%)   US10Y 4.98 (-0.5%)\n\nFLIP: any hint of a ceasefire and the whole premium comes straight out",
-  "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOOVBsQ3pUVkNPOGdhZ3dyeTRMdlV5b1QzN1lFakc2NkxrMnE5aWpPcVdFVUI1SGxsZ3BWcjJXeXpiTi1EdWNwbk5jTnBJRGpkUnI1dDdDbHozalcwQ184V2hCZE9MWVVEeDBldXg2dUhHbGx4TFBMalRvblFqLVFtNU9ZZUFLNEF6TWcxaVBZWDRhVW1oaGhZSGJWZFJ6N3pveEZGV1o0c05QVllOM0pkVHd3VTlaTVQ1d2k2MXBiMVNraU8zQVJsM3JLX0VVbXBxODQ5LUdHZk4?oc=5",
-  "talk": false,
-  "pushed": true,
-  "queued_for_retry": false,
-  "push_error": "",
-  "px": {
-   "Gold": 3811.4,
-   "Silver": 45.99,
-   "WTI": 82.74
-  },
-  "parts": {
-   "emoji": "\ud83d\udea8",
-   "label": "GEOPOLITICS \u2014 escalation",
-   "headline": "Ukrainian Missiles Reportedly Strike Russia\u2019s Atlant Aero Drone Manufacturing Plant in Taganrog - UNITED24 Media",
-   "src": "UNITED24 Media",
-   "why": "War scares people into buying safety, and it threatens the supply of oil coming out of the region.",
-   "leans": [
-    {
-     "label": "GOLD",
-     "arrow": "\u2191",
-     "dir": "up",
-     "strength": 1,
-     "call": "mild long bias",
-     "reason": "the classic panic buy",
-     "record": "often right (61% of 83) but the move is tiny"
-    },
-    {
-     "label": "SILVER",
-     "arrow": "\u2192",
-     "dir": "flat",
-     "strength": 0,
-     "call": "no clean read",
-     "reason": "no measurable edge - it is half an industrial metal",
-     "record": ""
-    },
-    {
-     "label": "OIL",
-     "arrow": "\u2191\u2191\u2191",
-     "dir": "up",
-     "strength": 3,
-     "call": "STRONG \u2014 go hunt longs",
-     "reason": "supply at risk = price up fast",
-     "record": "CONFIDENT - right 63% of 83 past cases"
-    }
-   ],
-   "snap": "NOW  Gold 3,811 (+0.4%)   Silver 45.99 (+2.4%)   WTI 82.74 (+0.5%)   DXY 104.59 (-0.1%)   US10Y 4.98 (-0.5%)",
-   "reality": "",
-   "flip": "any hint of a ceasefire and the whole premium comes straight out"
   }
  }
 ]
