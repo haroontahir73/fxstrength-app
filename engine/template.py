@@ -716,8 +716,6 @@ a{color:var(--accent)}
     <p class="tagline">One blended bias per currency, built from the 31-indicator checklist, CFTC
     positioning, open-interest flow and released economic surprises. Rebuilt on every COT release,
     every daily refresh, and after each scheduled data print.</p>
-    <p class="thanks">With thanks to my teacher, <b>Sajid Ahmad</b> &mdash; this desk is built on
-    his teachings.</p>
     <p class="navlink" style="margin:6px 0 0"><a href="https://haroontahir73.github.io/fxstrength-app/economic-calendar.html" style="color:inherit;font-weight:600;text-decoration:none;border-bottom:1px solid currentColor">📅 Economic calendar</a></p>
     <div class="stats">
       <div class="stat"><span class="k">Strongest</span>
@@ -769,7 +767,6 @@ a{color:var(--accent)}
   </div><!-- /tabwrap -->
 
   <footer>
-    <p class="credit"><b>Credits.</b> Based on the teachings of Sajid Ahmad.</p>
     <p><b>Sources.</b> Positioning and open interest from the CFTC Commitments of Traders via
     tradingster.com &mdash; the financial report (Leveraged Funds) for currencies, the
     disaggregated report (Managed Money) for commodities. Calendar, actuals and forecasts from
