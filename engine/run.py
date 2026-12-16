@@ -117,14 +117,16 @@ def run(mode):
         if missing:
             print(f"COT: cached cot.json predates {', '.join(missing)} - refetching")
             cot = None
-        # A delayed CFTC release (e.g. a US holiday pushes Friday's report to Monday) lands
-        # after the Saturday `cot` run, and daily runs used to reuse the old week until the
-        # next Saturday. If the cached report is over a week old, ask CFTC (one tiny query)
-        # whether a newer week exists and refetch only then.
+        # The CFTC reports twice a week from Dec 2026 (Wednesday and Friday, 15:30 US
+        # Eastern - cot_table.release_at), and a holiday can push a release later. Once the
+        # report after the cached one is due, ask CFTC (one tiny query) whether it is out and
+        # refetch only then - so every report lands on the next refresh, not the next Saturday.
         if cot is not None:
             try:
                 rd = (cot.get("currencies", {}).get("EUR") or {}).get("report_date")
-                if rd and (dt.date.today() - dt.date.fromisoformat(rd)).days > 7:
+                due = (cot_table.release_at(cot_table.next_report_date(
+                    dt.date.fromisoformat(rd))) if rd else None)
+                if due and now >= due:
                     latest = fetch_cot.latest_socrata_date()
                     if latest and latest > rd:
                         print(f"COT: cached report {rd} but CFTC has {latest} - refetching")

@@ -62,9 +62,12 @@ not buy/sell signals.
 
 UPDATING
 --------
-CFTC publishes Tuesday's positions on Friday at 15:30 US Eastern (DST handled by hand, so a
-Windows Python without tzdata is right too); holidays push that to the following Monday or
-Tuesday, and a government shutdown can stop it for weeks. build() therefore:
+CFTC published Tuesday's positions on Friday at 15:30 US Eastern until Dec 2026; from the
+report dated Mon 14 Dec 2026 it publishes twice a week - Monday's positions on Wednesday and
+Wednesday's on Friday, both 15:30 US Eastern (cot_cadence.py). DST is handled by hand, so a
+Windows Python without tzdata is right too; holidays push a release back a day or two, and a
+government shutdown can stop it for weeks. Every report is kept and shown as its own row.
+build() therefore:
   * backfills BACKFILL_WEEKS once (so even the oldest shown week has a full ranking window);
   * before the next report is due, re-checks once a day (CFTC does revise);
   * once it is due, polls every POLL_MIN minutes, every POLL_LATE_H hours after a day late;
@@ -78,6 +81,7 @@ It runs inside the CI-gated refresh build (run.py), which is the only thing that
 the page. It is not part of the news watcher's publisher allowlist.
 """
 import json, math, urllib.parse
+import cot_cadence as cad
 import datetime as dt
 from pathlib import Path
 
@@ -172,9 +176,16 @@ def eastern_offset_h(utc):
 
 
 def release_at(report_date):
-    """Scheduled release of a report, in UTC: the Friday after its positions date (a
-    Tuesday, occasionally a Monday), 15:30 US Eastern."""
-    fri = report_date + dt.timedelta(days=(4 - report_date.weekday()) % 7 or 7)
+    """Scheduled release of a report, in UTC, 15:30 US Eastern. Weekly era: the Friday after
+    its positions date (a Tuesday, occasionally a Monday). Twice-weekly era: two days after
+    a Monday or Wednesday positions date (Mon -> Wed, Wed -> Fri); any other weekday (a
+    holiday-shifted report) keeps the weekly-era rule."""
+    if report_date >= cad.SEMIWEEKLY_FROM and report_date.weekday() in (0, 2):
+        fri = report_date + dt.timedelta(days=2)
+        if fri.weekday() >= 5:
+            fri += dt.timedelta(days=7 - fri.weekday())
+    else:
+        fri = report_date + dt.timedelta(days=(4 - report_date.weekday()) % 7 or 7)
     t = None
     for off in (-4, -5):
         t = dt.datetime.combine(fri, dt.time(15, 30), dt.timezone.utc) - dt.timedelta(hours=off)
@@ -184,9 +195,26 @@ def release_at(report_date):
 
 
 def next_report_date(latest):
-    """The positions date of the report after `latest` (the next Tuesday)."""
+    """The positions date of the report after `latest`: the next Tuesday in the weekly era,
+    then the next Monday or Wednesday once the twice-weekly reports start."""
     n = latest + dt.timedelta(days=7)
-    return n + dt.timedelta(days=(1 - n.weekday()) % 7)
+    n += dt.timedelta(days=(1 - n.weekday()) % 7)
+    if n < cad.SEMIWEEKLY_FROM:
+        return n
+    d = max(latest + dt.timedelta(days=1), cad.SEMIWEEKLY_FROM)
+    while d.weekday() not in (0, 2):
+        d += dt.timedelta(days=1)
+    return d
+
+
+def reports_between(older, newer):
+    """How many scheduled reports fall strictly between two report dates (ISO strings)."""
+    a, b = dt.date.fromisoformat(older), dt.date.fromisoformat(newer)
+    n, d = 0, next_report_date(a)
+    while d < b and n < 2000:
+        n += 1
+        d = next_report_date(d)
+    return n
 
 
 # ------------------------------------------------------------------ fetch
@@ -281,9 +309,10 @@ def merge(store, rows):
         elif old != vals:
             revised += 1
         c["weeks"][d] = vals
-    for c in store["contracts"].values():
-        if len(c["weeks"]) > KEEP_WEEKS:
-            for d in sorted(c["weeks"])[:-KEEP_WEEKS]:
+    for c in store["contracts"].values():          # cap by time: two reports a week now
+        if c["weeks"]:
+            cut = cad.since(max(c["weeks"]), KEEP_WEEKS)
+            for d in [d for d in c["weeks"] if d <= cut]:
                 del c["weeks"][d]
     return added, revised, rejected
 
@@ -428,10 +457,14 @@ def report(store, code, reverse, upto, n=HISTORY_WEEKS):
             continue
         w["date"], w["prev_date"] = d, pd
         if pd:
-            gap = (dt.date.fromisoformat(d) - dt.date.fromisoformat(pd)).days
-            w["missing_before"] = max(0, round(gap / 7) - 1)
-        lo = max(0, idx - RANK_WEEKS + 1)
-        w["pos"] = {k: positioning(series[k][lo:idx + 1], series[k][idx]) for k in SERIES}
+            w["missing_before"] = reports_between(pd, d)
+        # shading window: the reports of the last RANK_WEEKS weeks (time, not count - two
+        # reports a week from Dec 2026), one per week, plus this report
+        start = cad.since(d, RANK_WEEKS)
+        lo = next(i for i in range(idx + 1) if dates[i] > start)
+        keep = [i for i, k in zip(range(lo, idx + 1), cad.weekly_mask(dates[lo:idx + 1])) if k]
+        w["pos"] = {k: positioning([series[k][i] for i in keep], series[k][idx])
+                    for k in SERIES}
         w["age"] = len(rows)
         rows.append(w)
     missing = sum(r.get("missing_before", 0) for r in rows[:-1]) if rows else 0
@@ -536,7 +569,7 @@ def build(force=False, data=None, fetch=None, now=None):
         # dashboard actually had the report - never earlier than its release
         fs = st.setdefault("first_seen", {})
         fs.setdefault(latest, now.isoformat())
-        for d in sorted(fs)[:-KEEP_WEEKS]:
+        for d in [d for d in fs if d <= cad.since(latest, KEEP_WEEKS)]:
             del fs[d]
     st["prev_date"] = prev
     st["rejected_rows"] = len(rejected)

@@ -13,6 +13,7 @@ except ImportError:                                   # older config - the Indic
     INDICES, INDEX_ORDER = {}, []
 from template import TEMPLATE
 import cot_table as _ct
+import cot_cadence as _cad
 import myfxbook as _mfx
 import divergence as _div
 import history_panel as _hist
@@ -340,10 +341,13 @@ def cot_positioning_reading():
         cur_nc_net = cur_side[0] - cur_side[1]
         cur_comm_net = cur_side[2] - cur_side[3]
 
-        # Percentile rank of current NC net over available history (up to RANK_WEEKS)
+        # Percentile rank of current NC net over the last RANK_WEEKS weeks of reports, one
+        # per week (two reports a week from Dec 2026 - cot_cadence.py), this report included
         idx = dates.index(latest)
-        lo = max(0, idx - _ct.RANK_WEEKS + 1)
-        window = [v for v in nc_nets[lo:idx + 1] if v is not None]
+        start = _cad.since(latest, _ct.RANK_WEEKS)
+        lo = next(i for i in range(idx + 1) if dates[i] > start)
+        keep = [i for i, k in zip(range(lo, idx + 1), _cad.weekly_mask(dates[lo:idx + 1])) if k]
+        window = [nc_nets[i] for i in keep if nc_nets[i] is not None]
         if len(window) < _ct.MIN_RANK_WEEKS:
             pct = None
         else:
@@ -379,7 +383,7 @@ def cot_positioning_reading():
     <p class="sub"><span style="color:#16a34a">●</span> Long
     <span style="color:#dc2626">●</span> Short
     <span style="color:#3b82f6">●</span> Neutral &mdash;
-    dot = percentile in {_ct.RANK_WEEKS}-week history. Tap for 50-week report.</p>
+    dot = percentile in {_ct.RANK_WEEKS}-week history. Tap for the last 50 reports.</p>
     <div class="crr-grid">{"".join(rows_html)}</div>
   </section>"""
 
@@ -614,7 +618,7 @@ def _cotrep_group(g, date_txt):
         name = esc(r.get("label")) + ("<sup>*</sup>" if r.get("reversed") else "")
         if r.get("has_history"):
             name = (f'<a href="#cot50-{_cr_attr(r["key"])}" title="{_cr_attr(r.get("contract"))} '
-                    f'- 50-week report">{name}</a>')
+                    f'- last 50 reports">{name}</a>')
         lbl = f'<td class="lbl">{name}</td>'
         if r.get("missing"):
             body.append(f'<tr>{lbl}<td colspan="16" class="gs miss">not in this week&rsquo;s '
@@ -678,7 +682,7 @@ def cot_report_tables(today=None, now=None):
     <p class="sub">Source: {esc(_ct.SOURCE)}. Futures used as proxies for the spot pairs;
     <b>USD</b> is the ICE US Dollar Index future, not a pair. A separate, broader cut from the
     Leveraged Funds / Managed Money figures further down, and it does not feed the scores.
-    {_CR_DEFS} <b>Tap a pair or contract</b> for its 50-week report.</p>
+    {_CR_DEFS} <b>Tap a pair or contract</b> for its last 50 reports (CFTC reports twice a week from 16 Dec 2026, each its own row).</p>
     {_cr_status(sv)}
     {groups}
   </section>"""
@@ -747,11 +751,20 @@ _CR_GSUB = {"nc": "(Hedge Funds, Banks &amp; Institutions)", "comm": "(Corporati
 AVG_WEEKS = 13
 
 
+def _avg_rows(rows):
+    """The reports of the latest AVG_WEEKS weeks (rows newest first). Time, not count: the
+    CFTC reports twice a week from Dec 2026, so 13 rows would be only ~6 weeks."""
+    if not rows or not rows[0].get("date"):
+        return rows[:AVG_WEEKS]
+    start = _cad.since(rows[0]["date"], AVG_WEEKS)
+    return [r for r in rows if (r.get("date") or "") > start]
+
+
 def _cr_stats(rows, get):
-    """(max, min over the shown window, average of the latest AVG_WEEKS, n avg) for one
-    column; None where there is no value."""
+    """(max, min over the shown window, average of the latest AVG_WEEKS weeks, n avg) for
+    one column; None where there is no value."""
     vals = [v for v in (get(r) for r in rows) if v is not None]
-    recent = [v for v in (get(r) for r in rows[:AVG_WEEKS]) if v is not None]
+    recent = [v for v in (get(r) for r in _avg_rows(rows)) if v is not None]
     return (max(vals) if vals else None, min(vals) if vals else None,
             _ct._rnd(sum(recent) / len(recent)) if recent else None, len(recent))
 
@@ -760,7 +773,7 @@ def _cr_ref_rows(rows, cols):
     """The Max / Min / average reference rows. `cols` = list of (getter or None, is_pct
     pair) - None leaves the cell blank. Never age-faded."""
     n = len(rows)
-    navg = min(AVG_WEEKS, n)
+    navg = min(AVG_WEEKS, n)                 # weeks; the average covers every report in them
     stats = [(_cr_stats(rows, g) if g else None) for g in cols]
     out = []
     for i, (cls, label) in enumerate((("mx", f"Max. ({n} wks)"), ("mn", f"Min. ({n} wks)"),
@@ -768,7 +781,7 @@ def _cr_ref_rows(rows, cols):
         tds = "".join(f"<td>{_cr_num(s[i]) if s and s[i] is not None else ''}</td>" for s in stats)
         title = (f"highest of the {n} reports shown" if cls == "mx" else
                  f"lowest of the {n} reports shown" if cls == "mn" else
-                 f"average of the latest {navg} reports")
+                 f"average of every report in the latest {navg} weeks")
         out.append(f'<tr class="ref {cls}"><th class="lbl" title="{title}">{label}</th>{tds}</tr>')
     return out
 
@@ -803,7 +816,7 @@ def _cr_group_table(row, rows, side, anchor=""):
         s = w.get(side) or {}
         pos = w.get("pos") or {}
         pl, ps = s.get("pct_long"), s.get("pct_short")
-        gap = (f' <span class="crgap" title="{w["missing_before"]} weekly report(s) missing '
+        gap = (f' <span class="crgap" title="{w["missing_before"]} report(s) missing '
                f'before this one - not filled">+{w["missing_before"]}w gap</span>'
                if w.get("missing_before") else "")
         body.append(
@@ -872,9 +885,9 @@ def _cr_report(row, store, upto):
         return ""
     notes = []
     if rep["shortfall"]:
-        notes.append(f"Only {len(rows)} of {rep['wanted']} weekly reports are available.")
+        notes.append(f"Only {len(rows)} of {rep['wanted']} reports are available.")
     if rep["missing_weeks"]:
-        notes.append(f"{rep['missing_weeks']} weekly report(s) missing within this span "
+        notes.append(f"{rep['missing_weeks']} report(s) missing within this span "
                      f"&mdash; not filled.")
     if not rep["oldest_has_prev"]:
         notes.append("The oldest week has no earlier report to compare with.")
@@ -884,7 +897,7 @@ def _cr_report(row, store, upto):
                  f"{esc(row['label'])})." if row["reversed"] else
                  "Long and Short as CFTC publishes them.")
     return f"""<section class="crrep">
-      <h4>CFTC Legacy report &mdash; Non-Commercial vs Commercial, last {len(rows)} weeks</h4>
+      <h4>CFTC Legacy report &mdash; Non-Commercial vs Commercial, last {len(rows)} reports</h4>
       {_cr_jumps(row["key"])}
       <dl class="crmeta">
         <dt>Latest report</dt><dd>{_cr_long_date(rows[0]["date"])}</dd>
@@ -902,7 +915,7 @@ def _cr_report(row, store, upto):
       {_cr_group_table(row, rows, "comm", f"cot50-{row['key']}-comm")}
       {_cr_diff_table(row, rows, f"cot50-{row['key']}-net")}
       <p class="crnote"><b>Max. / Min.</b> are over the {len(rows)} reports shown; the
-      <b>{min(AVG_WEEKS, len(rows))}-wk Avg</b> is the mean of the latest {min(AVG_WEEKS, len(rows))}
+      <b>{min(AVG_WEEKS, len(rows))}-wk Avg</b> is the mean of every report in the latest {min(AVG_WEEKS, len(rows))} weeks
       (its % Long / % Short from the averaged Long and Total). {_CR_DEFS}</p>
     </section>"""
 
@@ -918,7 +931,7 @@ def _lfmm_parts():
             continue
         cats = "Leveraged Funds" if cat == FX_SPEC else "Managed Money"
         out[code] = (name, (
-            f'<section class="crlf"><h4>{cats} &mdash; last {len(rows)} weeks '
+            f'<section class="crlf"><h4>{cats} &mdash; last {len(rows)} reports '
             f'<span class="mut" style="font-weight:400">(the speculative category the scores '
             f'use)</span></h4>'
             f'<div class="tw"><table><thead><tr><th>Week</th><th class="num">Long</th>'

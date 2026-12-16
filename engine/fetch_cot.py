@@ -84,8 +84,11 @@ def _hist_merge(path, week_rows):
     # tidy: strip null category rows and any week left with nothing usable
     hist = {d: clean for d, wk in hist.items()
             if (clean := {k: v for k, v in (wk or {}).items() if isinstance(v, dict)})}
-    for stale in sorted(hist)[:-HIST_WEEKS]:
-        del hist[stale]
+    if hist:                        # cap by time: the CFTC reports twice a week from Dec 2026
+        cut = (datetime.date.fromisoformat(max(hist)[:10])
+               - datetime.timedelta(weeks=HIST_WEEKS)).isoformat()
+        for stale in [d for d in hist if d <= cut]:
+            del hist[stale]
     path.write_text(json.dumps(hist, indent=1), encoding="utf-8")
 
 

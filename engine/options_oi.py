@@ -137,11 +137,14 @@ def metrics(obs):
     shorter than SHORT_WIN / LONG_WIN report what sample they actually had - never padded."""
     if not obs:
         return {"available": False}
-    fe = [o["options_fe_oi"] for o in obs]
     latest = obs[-1]
+    prev = obs[-2]["options_fe_oi"] if len(obs) >= 2 else None    # change: previous report
+    # 13w / 52w windows over one report per week (twice-weekly CFTC reports from Dec 2026)
+    import cot_cadence as _cad
+    fe = [o["options_fe_oi"] for o, k in zip(obs, _cad.weekly_mask([o["date"] for o in obs]))
+          if k]
     win_long = fe[-cfg.LONG_WIN:]
     win_short = fe[-cfg.SHORT_WIN:]
-    prev = obs[-2]["options_fe_oi"] if len(obs) >= 2 else None
     wk_chg = (latest["options_fe_oi"] - prev) if prev is not None else None
     wk_pct = (wk_chg / prev * 100) if prev not in (None, 0) else None
     return {

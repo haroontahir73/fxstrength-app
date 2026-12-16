@@ -394,6 +394,11 @@ def cot_extreme(nets, dates=None, flag_window: int = 52, turn_window: int = 26,
     Percentiles over 1y / 3y / 5y / all history are reported for context. Sign-aware:
     "least short in the window" is NOT a stretched long.
     """
+    if dates and nets and len(dates) == len(nets):
+        # twice-weekly reports from Dec 2026: every window below is in WEEKS, so take one
+        # report per week (the newest of each week - the current report always stays)
+        import cot_cadence as _cad
+        nets, dates = _cad.weekly_pairs(list(nets), list(dates))
     full = [x for x in (nets or []) if x is not None]
     if len(full) < 12:
         return None
