@@ -1,10 +1,13 @@
 
 <!-- One-tap CME downloads for the hand-loaded options figures (voi_totals_oi.py). -->
 <div id="cmefiles" style="max-width:420px;margin:0 auto;padding:8px 16px 0;text-align:center;font-size:12.5px;color:var(--mut)">
-<p style="margin:0 0 8px">CME files &middot; trade date <span id="cmeday"></span> &middot; preliminary</p>
-<div style="display:flex;gap:8px">
-<a data-cme="7">Energy</a><a data-cme="8">Metals</a><a data-cme="3">FX</a>
-</div></div>
+<p style="margin:0 0 8px">CME files &middot; trade date <span id="cmeday"></span></p>
+<p style="margin:0 0 6px">Preliminary (futures + options)</p>
+<div style="display:flex;gap:8px"><a data-cme="7" data-r="P">Energy</a><a data-cme="8" data-r="P">Metals</a><a data-cme="3" data-r="P">FX</a></div>
+<!-- FINAL ROW: on trial from 16 Dec 2026. If it adds nothing, delete these two lines. -->
+<p style="margin:14px 0 6px">Final (futures + options) &middot; test</p>
+<div style="display:flex;gap:8px"><a data-cme="7" data-r="F">Energy</a><a data-cme="8" data-r="F">Metals</a><a data-cme="3" data-r="F">FX</a></div>
+</div>
 <script>
 (function () {
   /* Use the trade date the futures card already holds: CME has published that day, and the
@@ -19,7 +22,7 @@
   document.getElementById('cmeday').textContent = day;
   document.querySelectorAll('#cmefiles a').forEach(function (a) {
     a.href = 'https://www.cmegroup.com/CmeWS/exp/voiProductsViewExport.ctl?media=xls&tradeDate=' +
-      day.replace(/-/g, '') + '&assetClassId=' + a.dataset.cme + '&reportType=P&excluded=CEE,CEU,KCB';
+      day.replace(/-/g, '') + '&assetClassId=' + a.dataset.cme + '&reportType=' + a.dataset.r + '&excluded=CEE,CEU,KCB';
     a.target = '_blank'; a.rel = 'noopener noreferrer nofollow';
     a.style.cssText = 'flex:1;padding:13px 0;border:1px solid var(--line2);border-radius:9px;' +
       'background:var(--surface);color:var(--ink2);font-weight:600;text-decoration:none';
