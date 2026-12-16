@@ -1276,12 +1276,12 @@ def strip_block(state, reads, hist=None):
            f' &middot; <b>{behind} trading days behind</b>')
     def _lst(x):
         return ", ".join(x) if x else "none"
-    # A big tappable card sitting immediately under the MACRO / MICRO tabs. It was lower
-    # down the page and the user could not find it on the phone at all - on a small screen
-    # anything below the first screenful may as well not exist.
+    # A big tappable card in the page header: template.py holds an empty marker pair under
+    # the Economic calendar link, above the tabs. Without that slot it falls to the foot of
+    # the page, where the user could not find it on the phone.
     return (
         f'<a href="{PAGE_URL}" style="display:block;text-decoration:none;'
-        'color:inherit;margin:14px 0 18px;padding:13px 15px;border-radius:10px;'
+        'color:inherit;margin:4px 0;padding:13px 15px;border-radius:10px;'
         'background:rgba(59,91,219,.10);border:1px solid rgba(120,140,255,.35);'
         'font:14px/1.55 -apple-system,BlinkMacSystemFont,\'Segoe UI\',Roboto,sans-serif">'
         '<div style="display:flex;align-items:center;justify-content:space-between;gap:10px">'
