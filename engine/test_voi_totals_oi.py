@@ -157,6 +157,12 @@ def t_apply_preserves_futures_and_final():
     vo.apply_options(hist, later)
     check("change is against the prior reading of this basis, not the printed column",
           hist["2024-03-05"]["JPY"]["oi_opt"] == 25 and hist["2024-03-05"]["JPY"]["chg_opt"] == 7)
+    skipped = {"2024-03-04": {"JPY": dict(hist["2024-03-04"]["JPY"])},
+               "2024-03-05": {"JPY": {"oi": 5, "chg": 1, "volume": 1}}}
+    vo.apply_options(skipped, vo.parse_voi_tables(
+        [("fx.xls", jpy_block(opt=25, calls=10, puts=15))], "2024-03-06", "preliminary"))
+    check("a skipped session leaves the change blank",
+          skipped["2024-03-06"]["JPY"]["oi_opt"] == 25 and skipped["2024-03-06"]["JPY"]["chg_opt"] is None)
     final = vo.parse_voi_tables([("fx.xls", jpy_block(opt=30, calls=12, puts=18))], "2024-03-05", "final")
     vo.apply_options(hist, final)
     check("a different status is not used as the prior change",
