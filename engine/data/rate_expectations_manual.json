@@ -1,37 +1,35 @@
 {
-  "_help": "Fallback for banks centralbank.watch does not publish probabilities for (it links out to CME FedWatch for the Fed, and omits the RBNZ). Fill hike/hold/cut as percentages plus next_meeting and src. Set \"override\": true to beat a scraped value. Leave a bank out entirely rather than guessing - a missing expectation is handled, an invented one is not.",
-  "_note_USD": "16 Sep FOMC hiked 25bp to 3.75-4.00% (confirmed) with a hawkish dot plot (16 of 18 officials expect at least one more hike this year). That meeting has now passed, so the prior entry (which pointed at it) is stale - decision-day trap. No credible market-implied probability for the next meeting (28 Oct) was found: WebSearch turned up only the qualitative dot-plot signal, and the internal Fed Watch model (data/fedwatch.json) is currently broken post-hike (still using the pre-hike EFFR/target range as of 15 Sep, producing a nonsensical Dec reading). Left out entirely rather than guessing - re-research once a clean Oct 28 figure is available.",
-  "JPY": {
-    "hike": 15,
-    "hold": 85,
-    "cut": 0,
-    "next_meeting": "October 30, 2026",
-    "src": "researched 2026-10-08: OIS implies ~12% for a 30 Oct hike rising to ~90% by December (KuCoin/market wrap), another tracker shows 83% no-change; 15/85 used as the mid. Most economists expect a hold. Prior: 22% on 30 Sep.",
-    "override": true
-  },
-  "EUR": {
-    "hike": 20,
-    "hold": 80,
-    "cut": 0,
-    "next_meeting": "October 29, 2026",
-    "override": true,
-    "src": "researched 2026-10-06: LSEG data (Bloomberg/Reuters on Nagel, 5 Oct) price ~20% for a 29 Oct hike and ~80% for December; economists mostly see the ECB skipping October after Lagarde's 'measured response' (28 Sep). Prior: 60% on 24 Sep."
-  },
-  "NZD": {
-    "hike": 80,
-    "hold": 20,
-    "cut": 0,
-    "next_meeting": "October 28, 2026",
-    "override": true,
-    "src": "researched 2026-10-06: markets priced ~80% for a 25bp OCR hike to 3.00% on 28 Oct as of 1 Oct (Vantage Markets, FXStreet 28 Sep 'hike bets keep building'). centralbank.watch's ~88% hold snapshot is stale. Prior: 75% on 27 Sep."
-  },
-  "CAD": {
-    "hike": 35,
-    "hold": 65,
-    "cut": 0,
-    "next_meeting": "October 28, 2026",
-    "override": true,
-    "src": "researched 2026-10-06: snapshots conflict - money.ca/refdesk OIS as of 2 Oct imply ~74% hold (+7bp), other trackers (bluegamma etc.) show ~41-43% hike; 35/65 used as the mid. Odds fell from 59% on 25 Sep as US yields/oil eased and Williams signalled no urgency."
-  },
-  "_note_CAD": "Rate-odds source rotated to public reporting after bankofcanadaodds.com; the TradingView scrape carries a stale 5.25% BoC rate and no real BoC block, so override stays true. If a cleaner current feed appears, prefer it."
+ "_help": "Fallback for banks centralbank.watch does not publish probabilities for (it links out to CME FedWatch for the Fed, and omits the RBNZ). Fill hike/hold/cut as percentages plus next_meeting and src. Set \"override\": true to beat a scraped value. Leave a bank out entirely rather than guessing - a missing expectation is handled, an invented one is not.",
+ "_note_USD": "No manual entry needed as of 2026-12-16: centralbank.watch now carries the Fed (79% hike for 27 Jan 2027), consistent with CME FedWatch 77% reported after the 9 Dec FOMC.",
+ "JPY": {
+  "hike": 95,
+  "hold": 5,
+  "cut": 0,
+  "next_meeting": "December 18, 2026",
+  "src": "researched 2026-12-16: OIS tracker (rateprobability.com) ~95% for a 25bp rise to 1.50% on 18 Dec as of 15 Dec; Totan/Tradition OIS 94-95% on 4 Dec. Fallback only - a fresh scrape wins."
+ },
+ "EUR": {
+  "hike": 99,
+  "hold": 1,
+  "cut": 0,
+  "next_meeting": "December 17, 2026",
+  "src": "researched 2026-12-16: Morningstar preview cites derivatives pricing of 99.1% for a 25bp rise to 2.75% on 17 Dec; earlier readings 96% (CNBC, early Dec) and 86% (2 Dec). Fallback only - a fresh scrape wins."
+ },
+ "NZD": {
+  "hike": 50,
+  "hold": 50,
+  "cut": 0,
+  "next_meeting": "February 10, 2027",
+  "override": true,
+  "src": "researched 2026-12-16: after the 9 Dec hike to 3.00%, reports (incl. Reuters) put a February hike at about even odds, with a move by March largely priced."
+ },
+ "CAD": {
+  "hike": 17,
+  "hold": 83,
+  "cut": 0,
+  "next_meeting": "January 27, 2027",
+  "override": true,
+  "src": "researched 2026-12-16: OIS tracker 17.6%, CORRA-futures tracker 16.0% hike / 0% cut for 27 Jan after the 9 Dec hike to 2.75%; Financial Post had 25% a few days earlier."
+ },
+ "_note_CAD": "Rate-odds source rotated to public reporting after bankofcanadaodds.com; the TradingView scrape carries a stale 5.25% BoC rate and no real BoC block, so override stays true. If a cleaner current feed appears, prefer it."
 }

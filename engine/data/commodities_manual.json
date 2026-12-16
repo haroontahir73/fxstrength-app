@@ -2,68 +2,68 @@
  "_help": "Per commodity, an indicator->1-5 map (5 = bullish). A bare number or {\"score\": n, \"note\": \"why\"} for auditability. Unset = held at neutral and excluded from the average, exactly like fundamentals_manual. Refreshed by the fx-strength-desk-daily task, step 2c.",
  "XAU": {
   "Real yield direction": {
-   "score": 1.5,
-   "note": "9 Oct: 10-year eased to ~5.23% from a 24-year high (30y auction cleared 5.618% on 8 Oct) and October Fed hike odds fell to ~20% from ~70%; still a heavy headwind but no longer rising. 1 -> 1.5.",
-   "as_of": "2026-10-12"
+   "score": 2,
+   "note": "10-year real yield ~2.79% (14-15 Dec), just off the 3 Dec 52-week high of 2.95%; nominal 10-year ~4.86%. Still a heavy headwind, slightly easing.",
+   "as_of": "2026-12-16"
   },
   "US dollar direction": {
-   "score": 2,
-   "note": "9 Oct: dollar softened off last week's near-18-month high (DXY ~102) and gold rebounded ~1% to ~$4,177, now ~$4,210. Mild relief, 1.5 -> 2.",
-   "as_of": "2026-10-12"
+   "score": 1,
+   "note": "Dollar index ~105.9 (14-15 Dec), reported as its highest since March 2025. Strong headwind.",
+   "as_of": "2026-12-16"
   },
   "Central-bank & ETF demand": {
-   "score": 4.5,
-   "note": "WGC (early Oct): gold ETFs took in $10bn in September even as gold fell 8.5%, capping a record $31bn Q3 with holdings at a record 4,256t; CB buying still record pace. ETF leg turned supportive again, 4 -> 4.5.",
-   "as_of": "2026-10-09"
+   "score": 3.5,
+   "note": "WGC: November ETF outflow ~$1.6bn ended a four-month inflow streak, and the RBA disclosed selling ~36t; but central banks bought an estimated 321t in Q3, +42% y/y. Cut 4.5 -> 3.5.",
+   "as_of": "2026-12-16"
   },
   "Safe-haven bid": {
-   "score": 2.5,
-   "note": "Hormuz tanker attacks hit their highest weekly level of the war and the US reportedly drew up Iran strike options (7-8 Oct), yet gold fell to a two-month low - the haven bid is being overpowered by yields. Cut 3 -> 2.5.",
-   "as_of": "2026-10-08"
+   "score": 2,
+   "note": "Tanker strikes near Hormuz continue, yet gold fell ~2% on 14 Dec while Treasuries took the haven demand. Cut 2.5 -> 2.",
+   "as_of": "2026-12-16"
   }
  },
  "XAG": {
   "Real yield direction": {
-   "score": 1.5,
-   "note": "9 Oct: 10-year eased to ~5.23% from a 24-year high (30y auction cleared 5.618% on 8 Oct) and October Fed hike odds fell to ~20% from ~70%; still a heavy headwind but no longer rising. 1 -> 1.5.",
-   "as_of": "2026-10-12"
+   "score": 2,
+   "note": "10-year real yield ~2.79% (14-15 Dec), just off the 3 Dec 52-week high of 2.95%; nominal 10-year ~4.86%. Still a heavy headwind, slightly easing.",
+   "as_of": "2026-12-16"
   },
   "US dollar direction": {
-   "score": 2,
-   "note": "9 Oct: dollar softened off last week's near-18-month high (DXY ~102) and gold rebounded ~1% to ~$4,177, now ~$4,210. Mild relief, 1.5 -> 2.",
-   "as_of": "2026-10-12"
+   "score": 1,
+   "note": "Dollar index ~105.9 (14-15 Dec), reported as its highest since March 2025. Strong headwind.",
+   "as_of": "2026-12-16"
   },
   "Industrial demand": {
-   "score": 2.5,
-   "note": "Re-checked 9 Oct: no newer data - solar silver use still falling (thrifting/copper substitution, PV demand -7% to -19% in 2026), partly offset by data centres/autos; sixth straight deficit (~46 Moz). Held at 2.5.",
-   "as_of": "2026-10-09"
+   "score": 2,
+   "note": "2026 solar silver use forecast down 19% (Silver Institute/Metals Focus) to ~30% (J.P. Morgan) on thrifting and substitution. Cut 2.5 -> 2.",
+   "as_of": "2026-12-16"
   },
   "Gold-silver ratio": {
    "score": 3,
-   "note": "Ratio ~68.9 (XAU 4210 / XAG 61.1 on the 12 Oct feed), down from ~70.2 as silver kept pace on the rebound; below the long-run ~80. Neutral, held at 3.",
-   "as_of": "2026-10-12"
+   "note": "Ratio ~87 (3691 / 42.3 on the 16 Dec feed), up from ~69 in October: silver is cheap versus the long-run level but still losing ground to gold. Two-sided, held at 3.",
+   "as_of": "2026-12-16"
   }
  },
  "WTI": {
   "OPEC+ supply policy": {
-   "score": 4,
-   "note": "OPEC+ core seven held November quotas at the September level (31.1 Mb/d) on 4 Oct, extending the pause through year-end; next meeting 1 Nov. Restraint intact, held at 4.",
-   "as_of": "2026-10-06"
+   "score": 3,
+   "note": "29 Nov meeting left quotas unchanged and deferred 2027 baselines; Novak says current quotas hold from January. No new cuts, and Gulf producers are lowering prices to defend share. Cut 4 -> 3.",
+   "as_of": "2026-12-16"
   },
   "Inventory trend": {
-   "score": 3.5,
-   "note": "EIA week to 2 Oct: crude -3.2 Mb vs a 1.7 Mb build expected (424.1 Mb, ~1% above 5-yr), gasoline +0.4 Mb, distillates flat at 12% below 5-yr; Storm Isaias shut ~25% of Gulf output. Turned mildly bullish, 2.5 -> 3.5.",
-   "as_of": "2026-10-08"
+   "score": 1.5,
+   "note": "EIA week to 4 Dec: crude +2.4 Mb vs +1.3 expected, gasoline +4.4 Mb, distillates +5.9 Mb (largest since January). Builds across the board. Next EIA report due 16 Dec. Cut 3.5 -> 1.5.",
+   "as_of": "2026-12-16"
   },
   "Demand outlook": {
-   "score": 1.5,
-   "note": "EIA October STEO (6 Oct): 2026 demand -1.7 mb/d y/y, IEA last at -2.5 mb/d (next report 14 Oct), only OPEC sees growth (+0.4). EIA raised its Q4 Brent call to $105 on supply, not demand. Held at 1.5.",
-   "as_of": "2026-10-09"
+   "score": 2,
+   "note": "EIA December STEO: 2026 demand -2.3 mb/d, rebounding +1.9 mb/d in 2027, but still a ~3.8 mb/d surplus next year. 1.5 -> 2.",
+   "as_of": "2026-12-16"
   },
   "Geopolitical risk premium": {
-   "score": 3.5,
-   "note": "Hormuz tanker attacks at their highest weekly level since the war began, a tanker hit north of Qatar (7 Oct) and reports of Pentagon strike options; Oman-Iran talks 'advanced' but confidence eroding. WTI +3% to ~$91. 3 -> 3.5.",
-   "as_of": "2026-10-08"
+   "score": 2.5,
+   "note": "A tanker was struck leaving Hormuz (14 Dec) and Iran sanctions are tightening, but Hormuz flows are improving and WTI is ~25% lower in six weeks. Cut 3.5 -> 2.5.",
+   "as_of": "2026-12-16"
   }
  }
 }
