@@ -35308,5 +35308,38 @@
   "outcome": "win",
   "talk": false,
   "at": "2026-12-15T14:47:52.943291+00:00"
+ },
+ {
+  "id": "2026-12-16T06:26:42.333989+00:00|GOLD",
+  "cat": "rates_up",
+  "instr": "GOLD",
+  "dir": "down",
+  "strength": 3,
+  "chg": -0.722,
+  "outcome": "win",
+  "talk": false,
+  "at": "2026-12-16T06:26:42.333989+00:00"
+ },
+ {
+  "id": "2026-12-16T06:26:42.333989+00:00|SILVER",
+  "cat": "rates_up",
+  "instr": "SILVER",
+  "dir": "down",
+  "strength": 1,
+  "chg": -1.283,
+  "outcome": "win",
+  "talk": false,
+  "at": "2026-12-16T06:26:42.333989+00:00"
+ },
+ {
+  "id": "2026-12-16T06:26:42.333989+00:00|OIL",
+  "cat": "rates_up",
+  "instr": "OIL",
+  "dir": "down",
+  "strength": 1,
+  "chg": 0.458,
+  "outcome": "loss",
+  "talk": false,
+  "at": "2026-12-16T06:26:42.333989+00:00"
  }
 ]
