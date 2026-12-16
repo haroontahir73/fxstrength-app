@@ -35451,5 +35451,148 @@
   "outcome": "loss",
   "talk": false,
   "at": "2026-12-16T09:34:42.743443+00:00"
+ },
+ {
+  "id": "2026-12-16T10:32:10.688000+00:00|GOLD",
+  "cat": "inflation_hot",
+  "instr": "GOLD",
+  "dir": "down",
+  "strength": 2,
+  "chg": -0.419,
+  "outcome": "win",
+  "talk": false,
+  "at": "2026-12-16T10:32:10.688000+00:00"
+ },
+ {
+  "id": "2026-12-16T10:32:10.688000+00:00|SILVER",
+  "cat": "inflation_hot",
+  "instr": "SILVER",
+  "dir": "down",
+  "strength": 2,
+  "chg": 0.428,
+  "outcome": "loss",
+  "talk": false,
+  "at": "2026-12-16T10:32:10.688000+00:00"
+ },
+ {
+  "id": "2026-12-16T11:10:56.822330+00:00|GOLD",
+  "cat": "rates_up",
+  "instr": "GOLD",
+  "dir": "down",
+  "strength": 3,
+  "chg": -0.542,
+  "outcome": "win",
+  "talk": false,
+  "at": "2026-12-16T11:10:56.822330+00:00"
+ },
+ {
+  "id": "2026-12-16T11:10:56.822330+00:00|SILVER",
+  "cat": "rates_up",
+  "instr": "SILVER",
+  "dir": "down",
+  "strength": 1,
+  "chg": 0.19,
+  "outcome": "loss",
+  "talk": false,
+  "at": "2026-12-16T11:10:56.822330+00:00"
+ },
+ {
+  "id": "2026-12-16T11:10:56.822330+00:00|OIL",
+  "cat": "rates_up",
+  "instr": "OIL",
+  "dir": "down",
+  "strength": 1,
+  "chg": 1.155,
+  "outcome": "loss",
+  "talk": false,
+  "at": "2026-12-16T11:10:56.822330+00:00"
+ },
+ {
+  "id": "2026-12-16T11:07:41.622975+00:00|OIL",
+  "cat": "geo_deescalation",
+  "instr": "OIL",
+  "dir": "down",
+  "strength": 3,
+  "chg": 1.171,
+  "outcome": "loss",
+  "talk": false,
+  "at": "2026-12-16T11:07:41.622975+00:00"
+ },
+ {
+  "id": "2026-12-16T13:20:28.420202+00:00|OIL",
+  "cat": "oil_supply_tight",
+  "instr": "OIL",
+  "dir": "up",
+  "strength": 3,
+  "chg": 0.476,
+  "outcome": "win",
+  "talk": false,
+  "at": "2026-12-16T13:20:28.420202+00:00"
+ },
+ {
+  "id": "2026-12-16T12:54:19.787130+00:00|GOLD",
+  "cat": "inflation_hot",
+  "instr": "GOLD",
+  "dir": "down",
+  "strength": 2,
+  "chg": -0.984,
+  "outcome": "win",
+  "talk": false,
+  "at": "2026-12-16T12:54:19.787130+00:00"
+ },
+ {
+  "id": "2026-12-16T12:54:19.787130+00:00|SILVER",
+  "cat": "inflation_hot",
+  "instr": "SILVER",
+  "dir": "down",
+  "strength": 2,
+  "chg": -1.413,
+  "outcome": "win",
+  "talk": false,
+  "at": "2026-12-16T12:54:19.787130+00:00"
+ },
+ {
+  "id": "2026-12-16T12:44:36.234622+00:00|GOLD",
+  "cat": "rates_up",
+  "instr": "GOLD",
+  "dir": "down",
+  "strength": 3,
+  "chg": -0.927,
+  "outcome": "win",
+  "talk": false,
+  "at": "2026-12-16T12:44:36.234622+00:00"
+ },
+ {
+  "id": "2026-12-16T12:44:36.234622+00:00|SILVER",
+  "cat": "rates_up",
+  "instr": "SILVER",
+  "dir": "down",
+  "strength": 1,
+  "chg": -1.262,
+  "outcome": "win",
+  "talk": false,
+  "at": "2026-12-16T12:44:36.234622+00:00"
+ },
+ {
+  "id": "2026-12-16T12:44:36.234622+00:00|OIL",
+  "cat": "rates_up",
+  "instr": "OIL",
+  "dir": "down",
+  "strength": 1,
+  "chg": 0.97,
+  "outcome": "loss",
+  "talk": false,
+  "at": "2026-12-16T12:44:36.234622+00:00"
+ },
+ {
+  "id": "2026-12-16T11:36:46.454417+00:00|OIL",
+  "cat": "oil_supply_loose",
+  "instr": "OIL",
+  "dir": "down",
+  "strength": 3,
+  "chg": 1.324,
+  "outcome": "loss",
+  "talk": false,
+  "at": "2026-12-16T11:36:46.454417+00:00"
  }
 ]
