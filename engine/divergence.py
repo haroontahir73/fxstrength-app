@@ -35,6 +35,7 @@ import os
 from pathlib import Path
 
 import cot_table as ct
+import cot_cadence as cad
 import divergence_config as cfg
 import myfxbook as mf
 from config import DATA
@@ -69,7 +70,10 @@ def cot_side(key, store, now):
     if age > cfg.COT_MAX_AGE_DAYS:
         return {"error": f"COT data out of date - latest report {_long(latest)} is {age} days old "
                          f"(limit {cfg.COT_MAX_AGE_DAYS})"}
-    dates = sorted(d for d in weeks if d <= latest)[-cfg.COT_WEEKS:]
+    # one report per week (the newest of each week; the CFTC reports twice a week from Dec
+    # 2026), so the window stays COT_WEEKS weeks and the change stays week-on-week - the
+    # scale the backtest calibrated. The current report is always the last one kept.
+    dates = cad.weekly(sorted(d for d in weeks if d <= latest))[-cfg.COT_WEEKS:]
     nets = []
     for d in dates:
         v = weeks[d]

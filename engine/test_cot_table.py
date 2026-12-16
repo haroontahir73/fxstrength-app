@@ -598,7 +598,7 @@ def test_render():
               'class="crpct"' in wti and "Show percentiles" in wti
               and wti.count('<span class="pp">') == wti.count('<td class="x'))
         check(g, "net chart present", "<svg" in wti and "Non-Commercial net" in wti)
-        check(g, "shortfall shown, not padded", "Only 13 of 50 weekly reports" in wti)
+        check(g, "shortfall shown, not padded", "Only 13 of 50 reports" in wti)
         check(g, "contract, source, latest date and direction shown",
               "WTI-PHYSICAL - NEW YORK MERCANTILE EXCHANGE" in wti and "6dca-aqww" in wti
               and "Latest report" in wti and "Direction" in wti)
