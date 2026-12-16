@@ -272,7 +272,9 @@ def parse_voi_tables(tables, trade_date, status):
 
 
 def _prior(hist, day, inst, status):
-    """Nearest earlier options reading. A different basis or status is not a delta."""
+    """Previous session's options reading. A different basis or status is not a delta,
+    and neither is a gap: the files are loaded by hand, so when sessions were skipped the
+    difference covers several days and must not be shown as one day's change."""
     earlier = []
     for d in sorted(hist):
         if d >= day:
@@ -288,6 +290,11 @@ def _prior(hist, day, inst, status):
     prev = hist[earlier[-1]][inst]
     if prev.get("oi_opt_basis") != BASIS or prev.get("oi_opt_status") != status:
         return None
+    for d in hist:
+        if earlier[-1] < d < day and isinstance(hist[d], dict):
+            mid = hist[d].get(inst)
+            if isinstance(mid, dict) and mid.get("oi") is not None:
+                return None
     return prev["oi_opt"]
 
 
