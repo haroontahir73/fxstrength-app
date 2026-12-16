@@ -211,6 +211,8 @@ jobs:
         run: |
           mkdir -p _site
           cp engine/dashboard.html _site/dashboard.html
+          # Live copy only, so test builds never count as visitors.
+          cat engine/visitor_counter.html >> _site/dashboard.html
           cp engine/commodity-news.html _site/commodity-news.html 2>/dev/null || true
           cp engine/open-interest.html  _site/open-interest.html  2>/dev/null || true
           cp engine/economic-calendar.html _site/economic-calendar.html 2>/dev/null || true
