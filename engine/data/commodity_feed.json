@@ -1,5 +1,61 @@
 [
  {
+  "when": "17 Dec 20:33 UTC",
+  "iso": "2026-12-17T20:33:54.880844+00:00",
+  "cat": "rates_down",
+  "title": "TALK | SILVER LONG | FED - leaning toward rate cuts",
+  "body": "\ud83d\udcb8 FED \u2014 leaning toward rate cuts\n\nTrump 'disappointed so far' with Fed's Warsh, says rate cuts could help pay down debt - Yahoo Finance Singapore  (Yahoo Finance Singapore)\n\n^ This is TALK, not something that has happened yet. Conviction cut one notch.\n\nWHY: Lower US rates mean cash pays you less, so holding gold costs you nothing in lost interest. The dollar usually weakens too, and everything priced in dollars gets cheaper for the rest of the world.\n\nGOLD   \u2191    mild long bias - cheaper money is gold's best friend (eased by self-check)\n        [NOT TESTED - no history to judge this on]\nSILVER \u2191\u2191   look for longs - follows gold up, only harder (talk, not action yet)\n        [NOT TESTED - no history to judge this on]\nOIL    \u2191    mild long bias - weaker dollar + a bit more growth\n        [NOT TESTED - no history to judge this on]\n\nNOW  Gold 3,727 (+2.4%)   Silver 43.81 (+5.9%)   WTI 80.66 (+3.0%)   DXY 106.04 (-0.5%)   US10Y 4.97 (+1.6%)\n\nREALITY CHECK: gold firm while shares fall - the safety trade IS working, so the textbook read below holds.\n\nFLIP: a hot inflation print would kill the cut hopes",
+  "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPY1E0dE1wYTBjUmNid3duRlR1UVhnWEJ2S1FzWTh3aEhudlJJUTVXTEFXS1NVbEt1bl9pa1haUmF5MDZzUm5jd3BLc3ZVcXVCN1BRX3F0a0Vza3g2ZVd5aDFySmhUVnpJbVlTdzNhZ1ZhUFBwX3c4cWhNTElFajU0QmpSbUJ4OHlRdHc?oc=5",
+  "talk": true,
+  "pushed": true,
+  "queued_for_retry": false,
+  "push_error": "",
+  "px": {
+   "Gold": 3727.4,
+   "Silver": 43.81,
+   "WTI": 80.66
+  },
+  "parts": {
+   "emoji": "\ud83d\udcb8",
+   "label": "FED \u2014 leaning toward rate cuts",
+   "headline": "Trump 'disappointed so far' with Fed's Warsh, says rate cuts could help pay down debt - Yahoo Finance Singapore",
+   "src": "Yahoo Finance Singapore",
+   "why": "Lower US rates mean cash pays you less, so holding gold costs you nothing in lost interest. The dollar usually weakens too, and everything priced in dollars gets cheaper for the rest of the world.",
+   "leans": [
+    {
+     "label": "GOLD",
+     "arrow": "\u2191",
+     "dir": "up",
+     "strength": 1,
+     "call": "mild long bias",
+     "reason": "cheaper money is gold's best friend (eased by self-check)",
+     "record": "NOT TESTED - no history to judge this on"
+    },
+    {
+     "label": "SILVER",
+     "arrow": "\u2191\u2191",
+     "dir": "up",
+     "strength": 2,
+     "call": "look for longs",
+     "reason": "follows gold up, only harder (talk, not action yet)",
+     "record": "NOT TESTED - no history to judge this on"
+    },
+    {
+     "label": "OIL",
+     "arrow": "\u2191",
+     "dir": "up",
+     "strength": 1,
+     "call": "mild long bias",
+     "reason": "weaker dollar + a bit more growth",
+     "record": "NOT TESTED - no history to judge this on"
+    }
+   ],
+   "snap": "NOW  Gold 3,727 (+2.4%)   Silver 43.81 (+5.9%)   WTI 80.66 (+3.0%)   DXY 106.04 (-0.5%)   US10Y 4.97 (+1.6%)",
+   "reality": "REALITY CHECK: gold firm while shares fall - the safety trade IS working, so the textbook read below holds.",
+   "flip": "a hot inflation print would kill the cut hopes"
+  }
+ },
+ {
   "when": "17 Dec 20:20 UTC",
   "iso": "2026-12-17T20:20:34.847798+00:00",
   "cat": "oil_supply_tight",
@@ -3301,62 +3357,6 @@
    "snap": "NOW  Gold 3,687 (-1.5%)   Silver 42.07 (-2.8%)   WTI 77.74 (+0.7%)   DXY 105.90 (+0.4%)   US10Y 4.86 (-0.5%)",
    "reality": "REALITY CHECK: gold firm while shares fall - the safety trade IS working, so the textbook read below holds.",
    "flip": "a hot inflation print would kill the cut hopes"
-  }
- },
- {
-  "when": "14 Dec 19:12 UTC",
-  "iso": "2026-12-14T19:12:03.341135+00:00",
-  "cat": "oil_supply_tight",
-  "title": "OIL STRONG LONG | OIL - supply getting tighter",
-  "body": "\ud83d\udee2 OIL \u2014 supply getting tighter\n\nMiddle East latest: Iran claims four tankers ablaze in Strait of Hormuz after hitting mines - The National  (The National)\n\nWHY: Fewer barrels reaching the market than people expected. Buyers chase what is left, so the price goes up.\n\nGOLD   \u2192    no clean read - the inflation-hedge step does not hold up in the data\nSILVER \u2192    no clean read - measured against the call\nOIL    \u2191\u2191\u2191  STRONG \u2014 go hunt longs - the direct hit\n        [CONFIDENT - right 63% of 54 past cases]\n\nNOW  Gold 3,690 (-1.4%)   Silver 42.19 (-2.5%)   WTI 77.95 (+1.0%)   DXY 105.91 (+0.4%)   US10Y 4.85 (-0.7%)\n\nREALITY CHECK: gold firm while shares fall - the safety trade IS working, so the textbook read below holds.\n\nFLIP: if the disruption turns out to be small or short, it fades within days",
-  "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNWERvSTd5SUEzR3d5RUFvOXJYR2tMVE9KVUpWVXNWOGh5dmJpVzlCSmpEeEE2bmdCS0lvTG5ETnE5bjBEUF9UVmRiSUpRY0dWa0NxVTVQeWdNek82RGNXZzBBZEFvUXVmaTkxUGtJYks5eE42cmRsUlM5N0Vnb0hRSE1rX2l1S05ESldKMWo0aWc?oc=5",
-  "talk": false,
-  "pushed": true,
-  "queued_for_retry": false,
-  "push_error": "",
-  "px": {
-   "Gold": 3689.5,
-   "Silver": 42.19,
-   "WTI": 77.95
-  },
-  "parts": {
-   "emoji": "\ud83d\udee2",
-   "label": "OIL \u2014 supply getting tighter",
-   "headline": "Middle East latest: Iran claims four tankers ablaze in Strait of Hormuz after hitting mines - The National",
-   "src": "The National",
-   "why": "Fewer barrels reaching the market than people expected. Buyers chase what is left, so the price goes up.",
-   "leans": [
-    {
-     "label": "GOLD",
-     "arrow": "\u2192",
-     "dir": "flat",
-     "strength": 0,
-     "call": "no clean read",
-     "reason": "the inflation-hedge step does not hold up in the data",
-     "record": ""
-    },
-    {
-     "label": "SILVER",
-     "arrow": "\u2192",
-     "dir": "flat",
-     "strength": 0,
-     "call": "no clean read",
-     "reason": "measured against the call",
-     "record": ""
-    },
-    {
-     "label": "OIL",
-     "arrow": "\u2191\u2191\u2191",
-     "dir": "up",
-     "strength": 3,
-     "call": "STRONG \u2014 go hunt longs",
-     "reason": "the direct hit",
-     "record": "CONFIDENT - right 63% of 54 past cases"
-    }
-   ],
-   "snap": "NOW  Gold 3,690 (-1.4%)   Silver 42.19 (-2.5%)   WTI 77.95 (+1.0%)   DXY 105.91 (+0.4%)   US10Y 4.85 (-0.7%)",
-   "reality": "REALITY CHECK: gold firm while shares fall - the safety trade IS working, so the textbook read below holds.",
-   "flip": "if the disruption turns out to be small or short, it fades within days"
   }
  }
 ]
