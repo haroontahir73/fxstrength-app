@@ -274,8 +274,19 @@ def t_cards_open_50_day_history():
     check("7-day tables untouched", short.count("<td class='oi-day'>") == 7 * len(oi.ORDER))
 
 
+def t_strip_opens_tab_in_app():
+    """Owner, Dec 2026: the front-page OI card opens the Open interest tab in place - the
+    Android app sends any other page to the phone's browser."""
+    blk = oi.strip_block({"newest": "2026-12-15"}, {}, None)
+    check("card switches to the Open interest tab", "getElementById('tab-oi')" in blk
+          and "t.checked=true" in blk and "return false" in blk)
+    check("no tab -> falls back to the standalone page", "if(!t)return true" in blk
+          and oi.PAGE_URL in blk)
+    check("onclick attribute is quote-safe", '"' not in oi._TAB_JS)
+
+
 def main():
-    for fn in [t_cards_open_50_day_history, t_fold_rows_fut_and_opt, t_pull_into_fut_opt, t_field_wise_freeze,
+    for fn in [t_strip_opens_tab_in_app, t_cards_open_50_day_history, t_fold_rows_fut_and_opt, t_pull_into_fut_opt, t_field_wise_freeze,
                t_pctile, t_snapshot_missing_is_dash_and_zero_is_real,
                t_options_only_day_does_not_relabel_futures,
                t_local_sync_keeps_published_options,

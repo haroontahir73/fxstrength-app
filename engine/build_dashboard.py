@@ -1854,8 +1854,8 @@ def sentiment_panel():
     to have to file, across the whole regulated futures market, published weekly by the
     regulator. That is a better measure than the usual retail-sentiment sources (Myfxbook,
     DailyFX/IG) on every axis except one &mdash; those describe a single broker's book, this
-    describes the market. Its real limitation is cadence: <b>Tuesday data published Friday</b>,
-    so this is a weekly picture, not a live one. &ldquo;Crowded&rdquo; means crowded against
+    describes the market. Its real limitation is cadence: <b>Monday and Wednesday data, published Wednesday and
+    Friday</b> (twice weekly from Dec 2026), so this is a twice-weekly picture, not a live one. &ldquo;Crowded&rdquo; means crowded against
     <em>this contract's own</em> 3-year range, not some universal threshold.</p>""")}
     {lead}
     <div class="tw"><table>

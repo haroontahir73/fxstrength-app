@@ -728,7 +728,7 @@ a{color:var(--accent)}
       <div class="stat"><span class="k">Widest spread</span>
         <span class="v mono">{{TOPPAIR}}</span><span class="s">{{TOPSPREAD}}</span></div>
       <div class="stat"><span class="k">COT as of</span>
-        <span class="v mono">{{COTDATE}}</span><span class="s">weekly, Tuesday data</span></div>
+        <span class="v mono">{{COTDATE}}</span><span class="s">twice weekly, Mon &amp; Wed data</span></div>
       <div class="stat"><span class="k">Next high-impact</span>
         <span class="v mono" style="font-size:13px">{{NEXTHIGH_EVENT}}</span><span class="s">{{NEXTHIGH}} &middot; {{NEXTHIGH_REL}}</span></div>
       <div class="stat"><span class="k">Commodities</span>

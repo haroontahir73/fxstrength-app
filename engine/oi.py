@@ -1279,8 +1279,11 @@ def strip_block(state, reads, hist=None):
     # A big tappable card in the page header: template.py holds an empty marker pair under
     # the Economic calendar link, above the tabs. Without that slot it falls to the foot of
     # the page, where the user could not find it on the phone.
+    # In the desk (and its Android app) the card opens the Open interest TAB in place: the
+    # app hands any other page to the phone's browser (owner, Dec 2026). Only where there is
+    # no such tab does the link fall through to the standalone page.
     return (
-        f'<a href="{PAGE_URL}" style="display:block;text-decoration:none;'
+        f'<a href="{PAGE_URL}" onclick="{_TAB_JS}" style="display:block;text-decoration:none;'
         'color:inherit;margin:4px 0;padding:13px 15px;border-radius:10px;'
         'background:rgba(59,91,219,.10);border:1px solid rgba(120,140,255,.35);'
         'font:14px/1.55 -apple-system,BlinkMacSystemFont,\'Segoe UI\',Roboto,sans-serif">'
@@ -1293,6 +1296,11 @@ def strip_block(state, reads, hist=None):
         f'{_lst(longs)}<br><span style="color:#ec6a5e">New shorts:</span> {_lst(shorts)}'
         f'<br><span style="color:#e0a63a">No new money (do not chase):</span> {_lst(fake)}'
         f'</div>{opt_line}</a>')
+
+
+_TAB_JS = ("var t=document.getElementById('tab-oi');if(!t)return true;t.checked=true;"
+           "var n=document.querySelector('nav.tabs');(n||t).scrollIntoView({block:'start'});"
+           "return false")
 
 
 def inject_strip(html_path, block):
