@@ -167,7 +167,7 @@ jobs:
         working-directory: engine
         run: python test_rates.py
 
-      - name: Twice-weekly COT cadence suite (21 checks)
+      - name: Twice-weekly COT cadence suite (27 checks)
         working-directory: engine
         run: python test_cot_cadence.py
 

@@ -344,9 +344,7 @@ def cot_positioning_reading():
         # Percentile rank of current NC net over the last RANK_WEEKS weeks of reports, one
         # per week (two reports a week from Dec 2026 - cot_cadence.py), this report included
         idx = dates.index(latest)
-        start = _cad.since(latest, _ct.RANK_WEEKS)
-        lo = next(i for i in range(idx + 1) if dates[i] > start)
-        keep = [i for i, k in zip(range(lo, idx + 1), _cad.weekly_mask(dates[lo:idx + 1])) if k]
+        keep = _cad.rank_window(dates, idx, _ct.RANK_WEEKS)
         window = [nc_nets[i] for i in keep if nc_nets[i] is not None]
         if len(window) < _ct.MIN_RANK_WEEKS:
             pct = None
@@ -756,8 +754,8 @@ def _avg_rows(rows):
     CFTC reports twice a week from Dec 2026, so 13 rows would be only ~6 weeks."""
     if not rows or not rows[0].get("date"):
         return rows[:AVG_WEEKS]
-    start = _cad.since(rows[0]["date"], AVG_WEEKS)
-    return [r for r in rows if (r.get("date") or "") > start]
+    return [r for r in rows if r.get("date") and _cad.in_last_weeks(r["date"], rows[0]["date"],
+                                                                   AVG_WEEKS)]
 
 
 def _cr_stats(rows, get):

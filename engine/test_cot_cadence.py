@@ -97,8 +97,30 @@ def t_extreme_weekly():
           config.cot_extreme(semi_v, semi_d) == config.cot_extreme(thin_v, thin_d), base)
 
 
+def t_windows():
+    tues, d = [], D("2023-01-03")
+    while d <= D("2026-12-08"):
+        tues.append(d.isoformat()); d += dt.timedelta(days=7)
+    i = len(tues) - 1
+    check("weekly history: rank window = last 156 reports, as before",
+          cad.rank_window(tues, i, 156) == list(range(i - 155, i + 1)))
+    semi = tues + ["2026-12-14"]
+    w = cad.rank_window(semi, len(semi) - 1, 156)
+    check("Mon 14 Dec: 156 weeks, the oldest week drops off", len(w) == 156 and w[-1] == len(semi) - 1
+          and w[0] == len(semi) - 156)
+    semi2 = semi + ["2026-12-16"]
+    w2 = cad.rank_window(semi2, len(semi2) - 1, 156)
+    check("Wed 16 Dec replaces Mon 14 Dec in its week", len(w2) == 156 and (len(semi2) - 2) not in w2
+          and w2[-1] == len(semi2) - 1)
+    check("13-week average: 13 weekly reports", sum(cad.in_last_weeks(x, tues[-1], 13) for x in tues) == 13)
+    check("13-week average with Mon 14 Dec: still 13 reports",
+          sum(cad.in_last_weeks(x, "2026-12-14", 13) for x in semi) == 13)
+    check("...and both reports of this week count once the Wednesday is in",
+          sum(cad.in_last_weeks(x, "2026-12-16", 13) for x in semi2) == 14)
+
+
 def main():
-    for fn in (t_schedule, t_gaps, t_weekly, t_report_rows, t_extreme_weekly):
+    for fn in (t_schedule, t_gaps, t_weekly, t_report_rows, t_extreme_weekly, t_windows):
         fn()
     print(f"\nCOT cadence suite: {N[0] - len(FAILS)}/{N[0]} checks passed")
     sys.exit(1 if FAILS else 0)
