@@ -126,7 +126,10 @@ def t_real_archive_empty_options():
             break
     check("9 Nov change is the difference against 6 Nov, including a real zero",
           changes_ok and hist["2026-11-09"]["NZD"].get("chg_opt") == 0)
-    gold = hist["2026-11-09"]["Gold"]
+    # the tab shows the NEWEST options day (more days are added from the owner's CME
+    # VOI Totals exports, e.g. 15 Dec 2026), not a fixed one
+    opt_day = max(d for d in hist if isinstance(hist[d].get("Gold", {}).get("oi_opt"), int))
+    gold = hist[opt_day]["Gold"]
     check("rendered tab shows the gold options split",
           isinstance(gold.get("oi_opt"), int)
           and f"{gold['oi_opt']:,}" in body
@@ -140,7 +143,7 @@ def t_real_archive_empty_options():
           and "PRELIMINARY" in body
           and "raw contract counts (calls + puts)" in body
           and "monthly standard options only" in body
-          and "2026-11-09" in body)
+          and opt_day in body)
     oks, fails = run(wrap(body), data)
     check("real archive: no failures", not fails)
     if fails:
