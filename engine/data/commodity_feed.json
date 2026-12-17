@@ -1,5 +1,61 @@
 [
  {
+  "when": "17 Dec 13:03 UTC",
+  "iso": "2026-12-17T13:03:11.116641+00:00",
+  "cat": "rates_up",
+  "title": "GOLD STRONG SHORT | FED - leaning toward higher rates",
+  "body": "\ud83d\udcb5 FED \u2014 leaning toward higher rates\n\nGold prices consolidate as markets assess Fed rate hike prospects - FXStreet  (FXStreet)\n\nWHY: Higher US rates make cash and bonds pay more. Gold pays you nothing to hold it, so it becomes less attractive and money leaves it.\n\nGOLD   \u2193\u2193\u2193  STRONG \u2014 go hunt shorts - rates up = gold's worst enemy\n        [NOT TESTED - no history to judge this on]\nSILVER \u2193    mild short bias - same hit as gold, only bigger (eased by self-check)\n        [NOT TESTED - no history to judge this on]\nOIL    \u2193    mild short bias - only indirectly, via slower growth\n        [NOT TESTED - no history to judge this on]\n\nNOW  Gold 3,703 (+1.8%)   Silver 43.70 (+5.6%)   WTI 79.99 (+2.1%)   DXY 106.16 (-0.4%)   US10Y 4.89 (+1.2%)\n\nREALITY CHECK: gold firm while shares fall - the safety trade IS working, so the textbook read below holds.\n\nFLIP: a weak US jobs or inflation number takes this straight back off",
+  "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQZ2Y1RXEyYVFkNmZWRlpCSjdGRGszNHVNNGJoWi1Delh3LWxNUjliVmt6YW9SaS1JNFljUnZqcUNGSWhlUEs3ZFg2NkpGVmNPMkM5UXl2SVE3QWNPY0NlREU2aW5tYU9BODRHZzFHV2kwUUhVUUYtM2RGRkloamFNSjA0ckUwdDc1dnNNRnRXVVVhb1lOV1pEZFpIbTFNY3pYZXZxdG4yYXZwRU1VdGF1ZVF3?oc=5",
+  "talk": false,
+  "pushed": true,
+  "queued_for_retry": false,
+  "push_error": "",
+  "px": {
+   "Gold": 3703.2,
+   "Silver": 43.695,
+   "WTI": 79.99
+  },
+  "parts": {
+   "emoji": "\ud83d\udcb5",
+   "label": "FED \u2014 leaning toward higher rates",
+   "headline": "Gold prices consolidate as markets assess Fed rate hike prospects - FXStreet",
+   "src": "FXStreet",
+   "why": "Higher US rates make cash and bonds pay more. Gold pays you nothing to hold it, so it becomes less attractive and money leaves it.",
+   "leans": [
+    {
+     "label": "GOLD",
+     "arrow": "\u2193\u2193\u2193",
+     "dir": "down",
+     "strength": 3,
+     "call": "STRONG \u2014 go hunt shorts",
+     "reason": "rates up = gold's worst enemy",
+     "record": "NOT TESTED - no history to judge this on"
+    },
+    {
+     "label": "SILVER",
+     "arrow": "\u2193",
+     "dir": "down",
+     "strength": 1,
+     "call": "mild short bias",
+     "reason": "same hit as gold, only bigger (eased by self-check)",
+     "record": "NOT TESTED - no history to judge this on"
+    },
+    {
+     "label": "OIL",
+     "arrow": "\u2193",
+     "dir": "down",
+     "strength": 1,
+     "call": "mild short bias",
+     "reason": "only indirectly, via slower growth",
+     "record": "NOT TESTED - no history to judge this on"
+    }
+   ],
+   "snap": "NOW  Gold 3,703 (+1.8%)   Silver 43.70 (+5.6%)   WTI 79.99 (+2.1%)   DXY 106.16 (-0.4%)   US10Y 4.89 (+1.2%)",
+   "reality": "REALITY CHECK: gold firm while shares fall - the safety trade IS working, so the textbook read below holds.",
+   "flip": "a weak US jobs or inflation number takes this straight back off"
+  }
+ },
+ {
   "when": "17 Dec 11:02 UTC",
   "iso": "2026-12-17T11:02:29.303430+00:00",
   "cat": "rates_up",
@@ -3301,62 +3357,6 @@
    "snap": "NOW  Gold 3,734 (-0.2%)   Silver 43.28 (-0.0%)   WTI 77.66 (+0.6%)   DXY 105.76 (+0.2%)   US10Y 4.88 (-0.9%)",
    "reality": "REALITY CHECK: gold firm while shares fall - the safety trade IS working, so the textbook read below holds.",
    "flip": "if the disruption turns out to be small or short, it fades within days"
-  }
- },
- {
-  "when": "14 Dec 13:00 UTC",
-  "iso": "2026-12-14T13:00:39.297287+00:00",
-  "cat": "geo_deescalation",
-  "title": "OIL STRONG SHORT | GEOPOLITICS - calming down",
-  "body": "\ud83d\udd4a GEOPOLITICS \u2014 calming down\n\nCrude oil rebounds as Saudi supply risks offset hopes of West Asia de-escalation - ET Auto  (ET Auto)\n\nWHY: Traders had pushed prices up because they were scared. Now the fear is easing, so that extra price comes back off.\n\nGOLD   \u2192    no clean read - measured both ways - fear-out vs yields-down cancel\nSILVER \u2192    no clean read - same, no reliable direction\nOIL    \u2193\u2193\u2193  STRONG \u2014 go hunt shorts - supply worry gone, barrels flow again\n        [some evidence - right 51% of 113 past cases]\n\nNOW  Gold 3,735 (-0.2%)   Silver 43.39 (+0.2%)   WTI 77.74 (+0.7%)   DXY 105.76 (+0.2%)   US10Y 4.88 (-0.9%)\n\nREALITY CHECK: gold firm while shares fall - the safety trade IS working, so the textbook read below holds.\n\nFLIP: these deals break \u2014 one broken truce and it all goes back on",
-  "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPY1g1dFhRZXpkUm9iZVdRR0ZTZHBoUjdQcVFtWTNuQjhFeF91ZHh2SEZDWXNKNkJqTlNNLUFROFVhRWt2LThYZzBXb2tqSVhYeFhaaTRab2FuWFl5NnBpWHlTdWdneDVnN2tJbk1zMFdVNGpJVnRqNW1PYnpRTDJvWGh3Wm1qSFVkRHI1X0t1ZXp2Nk9UQmJSWGVXc3JRZU1zZFZKSy1paDBRbU5oemZVdF9FQXZoRUROeWJsWEtCNmJQM2dmOTNvUW1hUlRkNFVmZzF2RmVuRDRGbF9KeWNtbko5ZjJFd9IB6wFBVV95cUxQTXp0Y2tLZXlfT0ZXUG5CbXRpZ1lId20tdmROV25WUXNHYWRlWl9MdDU3dHQ4dndoRHlNQ2FqYkU0cFZnOXhxRzV4LUp1Smo0LXJLUnhubE1tV2c2SDl4azVxLXNkYzNUejc4M3JIUFB2TG1rVThrTGhpVUNCNkNjTlNJckRhTkRId0xKUWVtZkVpLUhVQUkxYTFybkozM1RlXzQzWG1mal9jc2hLWWlQVHg2WmFCcDFIalNGRzBfZ1lCVkhPRnVVMjB5dzlvTVdVVFcyOEdfcC1lTkJBVGxKX3VQakxVYXhUMTNB?oc=5",
-  "talk": false,
-  "pushed": true,
-  "queued_for_retry": false,
-  "push_error": "",
-  "px": {
-   "Gold": 3735.1,
-   "Silver": 43.39,
-   "WTI": 77.74
-  },
-  "parts": {
-   "emoji": "\ud83d\udd4a",
-   "label": "GEOPOLITICS \u2014 calming down",
-   "headline": "Crude oil rebounds as Saudi supply risks offset hopes of West Asia de-escalation - ET Auto",
-   "src": "ET Auto",
-   "why": "Traders had pushed prices up because they were scared. Now the fear is easing, so that extra price comes back off.",
-   "leans": [
-    {
-     "label": "GOLD",
-     "arrow": "\u2192",
-     "dir": "flat",
-     "strength": 0,
-     "call": "no clean read",
-     "reason": "measured both ways - fear-out vs yields-down cancel",
-     "record": ""
-    },
-    {
-     "label": "SILVER",
-     "arrow": "\u2192",
-     "dir": "flat",
-     "strength": 0,
-     "call": "no clean read",
-     "reason": "same, no reliable direction",
-     "record": ""
-    },
-    {
-     "label": "OIL",
-     "arrow": "\u2193\u2193\u2193",
-     "dir": "down",
-     "strength": 3,
-     "call": "STRONG \u2014 go hunt shorts",
-     "reason": "supply worry gone, barrels flow again",
-     "record": "some evidence - right 51% of 113 past cases"
-    }
-   ],
-   "snap": "NOW  Gold 3,735 (-0.2%)   Silver 43.39 (+0.2%)   WTI 77.74 (+0.7%)   DXY 105.76 (+0.2%)   US10Y 4.88 (-0.9%)",
-   "reality": "REALITY CHECK: gold firm while shares fall - the safety trade IS working, so the textbook read below holds.",
-   "flip": "these deals break \u2014 one broken truce and it all goes back on"
   }
  }
 ]
