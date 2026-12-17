@@ -458,11 +458,9 @@ def report(store, code, reverse, upto, n=HISTORY_WEEKS):
         w["date"], w["prev_date"] = d, pd
         if pd:
             w["missing_before"] = reports_between(pd, d)
-        # shading window: the reports of the last RANK_WEEKS weeks (time, not count - two
-        # reports a week from Dec 2026), one per week, plus this report
-        start = cad.since(d, RANK_WEEKS)
-        lo = next(i for i in range(idx + 1) if dates[i] > start)
-        keep = [i for i, k in zip(range(lo, idx + 1), cad.weekly_mask(dates[lo:idx + 1])) if k]
+        # shading window: one report per week (two a week from Dec 2026), last RANK_WEEKS
+        # weeks, this report included - exactly the last RANK_WEEKS reports for weekly history
+        keep = cad.rank_window(dates, idx, RANK_WEEKS)
         w["pos"] = {k: positioning([series[k][i] for i in keep], series[k][idx])
                     for k in SERIES}
         w["age"] = len(rows)

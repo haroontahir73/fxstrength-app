@@ -44,3 +44,19 @@ def weekly_pairs(values, dates):
 def since(date, weeks):
     """ISO date `weeks` weeks before `date` (time-based windows over every report)."""
     return (_d(date) - dt.timedelta(weeks=weeks)).isoformat()
+
+
+def rank_window(dates, idx, weeks):
+    """Indices of the reports a percentile at dates[idx] is ranked against: one per week
+    (newest of each week, dates[idx] itself always kept), the last `weeks` of them. With
+    weekly history this is exactly the last `weeks` reports, as before Dec 2026."""
+    pre = list(range(idx + 1))
+    keep = [i for i, k in zip(pre, weekly_mask(dates[:idx + 1])) if k]
+    return keep[-weeks:]
+
+
+def in_last_weeks(date, newest, weeks):
+    """True if `date` falls in the `weeks` Mon-Sun weeks ending with `newest`'s week."""
+    n = _d(newest)
+    first = n - dt.timedelta(days=n.weekday()) - dt.timedelta(weeks=weeks - 1)
+    return _d(date) >= first

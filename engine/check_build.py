@@ -171,6 +171,18 @@ def main():
             continue
         sides = [side(w[d], code) for d in dates]
         idx = {d: i for i, d in enumerate(dates)}
+        wk = [dt.date.fromisoformat(d).isocalendar()[:2] for d in dates]
+
+        def rank_idx(i):
+            # one report per Mon-Sun week (the newest; report i itself always kept), last RANK
+            # weeks - the CFTC reports twice a week from 14 Dec 2026
+            keep = [j for j in range(i + 1) if j == i or wk[j] != wk[j + 1]]
+            return keep[-RANK:]
+
+        def in_avg(d, newest):
+            n = dt.date.fromisoformat(newest)
+            first = n - dt.timedelta(days=n.weekday()) - dt.timedelta(weeks=AVG - 1)
+            return dt.date.fromisoformat(d) >= first
         for ti, (tname, a_, b_) in enumerate((("Non-Commercial", 0, 1), ("Commercial", 2, 3))):
             T = tables[ti]
             body = re.search(r"<tbody>(.*?)</tbody>", T, re.S).group(1)
@@ -185,8 +197,7 @@ def main():
                     bad_v.append((d, [t for _, t in tds], exp))
                 for col, k in ((1, a_), (2, b_)):
                     attrs = tds[col][0]
-                    lo = max(0, idx[d] - RANK + 1)
-                    win = [s[k] for s in sides[lo:idx[d] + 1]]
+                    win = [sides[j][k] for j in rank_idx(idx[d])]
                     tip = html.unescape(re.search(r'title="([^"]*)"', attrs).group(1))
                     if len(win) < MIN_RANK or max(win) == min(win):
                         if "not ranked" not in tip:
@@ -213,7 +224,8 @@ def main():
             vals = [group(sides[idx[d]][a_], sides[idx[d]][b_]) for d in shown]
             num = lambda s: int(s.replace(",", ""))                       # noqa: E731
             cols = [[num(v[i]) for v in vals] for i in (0, 1, 2, 5)]
-            rec = [[num(v[i]) for v in vals[:AVG]] for i in (0, 1, 2, 5)]
+            recent = [v for v, d in zip(vals, shown) if in_avg(d, shown[0])]
+            rec = [[num(v[i]) for v in recent] for i in (0, 1, 2, 5)]
             avg = [half_up(sum(c) / len(c)) for c in rec]
             want_rows = {
                 "mx": [fmt(max(c)) for c in cols],
