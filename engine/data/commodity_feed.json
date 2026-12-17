@@ -1,5 +1,61 @@
 [
  {
+  "when": "17 Dec 08:05 UTC",
+  "iso": "2026-12-17T08:05:24.797998+00:00",
+  "cat": "rates_up",
+  "title": "GOLD STRONG SHORT | FED - leaning toward higher rates",
+  "body": "\ud83d\udcb5 FED \u2014 leaning toward higher rates\n\nGold: Rebounds remain fragile amid Fed tightening expectations - OCBC - FXStreet  (FXStreet)\n\nWHY: Higher US rates make cash and bonds pay more. Gold pays you nothing to hold it, so it becomes less attractive and money leaves it.\n\nGOLD   \u2193\u2193\u2193  STRONG \u2014 go hunt shorts - rates up = gold's worst enemy\n        [NOT TESTED - no history to judge this on]\nSILVER \u2193    mild short bias - same hit as gold, only bigger (eased by self-check)\n        [NOT TESTED - no history to judge this on]\nOIL    \u2193    mild short bias - only indirectly, via slower growth\n        [NOT TESTED - no history to judge this on]\n\nNOW  Gold 3,701 (+1.7%)   Silver 43.35 (+4.8%)   WTI 79.76 (+1.8%)   DXY 106.47 (-0.1%)   US10Y 4.89 (+1.2%)\n\nREALITY CHECK: gold firm while shares fall - the safety trade IS working, so the textbook read below holds.\n\nFLIP: a weak US jobs or inflation number takes this straight back off",
+  "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNak1Kbl9ZWDZSc2VMVXhqWEd6R0w3NEtJN0RhU0RPRFpDOWpRdUFsNzd2c1JEcmxpMTB5MmpLUVoxWU45ZlhYaFRJM1F0MlYxeUlZaXpSc0pXcnVoaTNGb2IzOTgwTXppdkViWXpiRUZWTEc1Ymp1UGd3SFhIcFdhUkRheUI3SFRsR2d1dENDbzNtSlpjdFdxNzNIVzJtQVhvdHhpYXFnSU9vRUNrM2c?oc=5",
+  "talk": false,
+  "pushed": true,
+  "queued_for_retry": false,
+  "push_error": "",
+  "px": {
+   "Gold": 3700.9,
+   "Silver": 43.355,
+   "WTI": 79.76
+  },
+  "parts": {
+   "emoji": "\ud83d\udcb5",
+   "label": "FED \u2014 leaning toward higher rates",
+   "headline": "Gold: Rebounds remain fragile amid Fed tightening expectations - OCBC - FXStreet",
+   "src": "FXStreet",
+   "why": "Higher US rates make cash and bonds pay more. Gold pays you nothing to hold it, so it becomes less attractive and money leaves it.",
+   "leans": [
+    {
+     "label": "GOLD",
+     "arrow": "\u2193\u2193\u2193",
+     "dir": "down",
+     "strength": 3,
+     "call": "STRONG \u2014 go hunt shorts",
+     "reason": "rates up = gold's worst enemy",
+     "record": "NOT TESTED - no history to judge this on"
+    },
+    {
+     "label": "SILVER",
+     "arrow": "\u2193",
+     "dir": "down",
+     "strength": 1,
+     "call": "mild short bias",
+     "reason": "same hit as gold, only bigger (eased by self-check)",
+     "record": "NOT TESTED - no history to judge this on"
+    },
+    {
+     "label": "OIL",
+     "arrow": "\u2193",
+     "dir": "down",
+     "strength": 1,
+     "call": "mild short bias",
+     "reason": "only indirectly, via slower growth",
+     "record": "NOT TESTED - no history to judge this on"
+    }
+   ],
+   "snap": "NOW  Gold 3,701 (+1.7%)   Silver 43.35 (+4.8%)   WTI 79.76 (+1.8%)   DXY 106.47 (-0.1%)   US10Y 4.89 (+1.2%)",
+   "reality": "REALITY CHECK: gold firm while shares fall - the safety trade IS working, so the textbook read below holds.",
+   "flip": "a weak US jobs or inflation number takes this straight back off"
+  }
+ },
+ {
   "when": "17 Dec 06:26 UTC",
   "iso": "2026-12-17T06:26:19.385872+00:00",
   "cat": "oil_supply_tight",
@@ -3301,62 +3357,6 @@
    "snap": "NOW  Gold 3,708 (-0.9%)   Silver 42.88 (-1.0%)   WTI 78.26 (+1.4%)   DXY 105.78 (+0.3%)   US10Y 4.88 (-0.9%)",
    "reality": "REALITY CHECK: gold firm while shares fall - the safety trade IS working, so the textbook read below holds.",
    "flip": "any hint of a ceasefire and the whole premium comes straight out"
-  }
- },
- {
-  "when": "14 Dec 11:34 UTC",
-  "iso": "2026-12-14T11:34:25.470476+00:00",
-  "cat": "rates_up",
-  "title": "GOLD STRONG SHORT | FED - leaning toward higher rates",
-  "body": "\ud83d\udcb5 FED \u2014 leaning toward higher rates\n\nGold struggles to attract buyers amid hawkish Fed outlook, strong US Dollar - FXStreet  (FXStreet)\n\nWHY: Higher US rates make cash and bonds pay more. Gold pays you nothing to hold it, so it becomes less attractive and money leaves it.\n\nGOLD   \u2193\u2193\u2193  STRONG \u2014 go hunt shorts - rates up = gold's worst enemy\n        [NOT TESTED - no history to judge this on]\nSILVER \u2193    mild short bias - same hit as gold, only bigger (eased by self-check)\n        [NOT TESTED - no history to judge this on]\nOIL    \u2193    mild short bias - only indirectly, via slower growth\n        [NOT TESTED - no history to judge this on]\n\nNOW  Gold 3,708 (-0.9%)   Silver 42.88 (-1.0%)   WTI 78.26 (+1.4%)   DXY 105.78 (+0.3%)   US10Y 4.88 (-0.9%)\n\nREALITY CHECK: gold firm while shares fall - the safety trade IS working, so the textbook read below holds.\n\nFLIP: a weak US jobs or inflation number takes this straight back off",
-  "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQM1hNZVZtMVRDUVdGZ1A3QmN5LTNTdktMc0dEc2dQQlZ0TUlSb2YtT2RVemxSa3VZVEdzQzBjUmc2dFhiQ0FRR2dlc3BlSE5LTzNhR245UHFwXy0wbldfZVlrV05lOS1HbXZBSHFGZzdERWFrSHFwZW9rUFdURTAxSXdiVGMtS1R2N1NYOWFNUklaSE5oNUUxWUZFRkNvejJlbFdMX1ZCOGZNalp0N0J2S2tWZWFTY2NV?oc=5",
-  "talk": false,
-  "pushed": true,
-  "queued_for_retry": false,
-  "push_error": "",
-  "px": {
-   "Gold": 3708.4,
-   "Silver": 42.88,
-   "WTI": 78.26
-  },
-  "parts": {
-   "emoji": "\ud83d\udcb5",
-   "label": "FED \u2014 leaning toward higher rates",
-   "headline": "Gold struggles to attract buyers amid hawkish Fed outlook, strong US Dollar - FXStreet",
-   "src": "FXStreet",
-   "why": "Higher US rates make cash and bonds pay more. Gold pays you nothing to hold it, so it becomes less attractive and money leaves it.",
-   "leans": [
-    {
-     "label": "GOLD",
-     "arrow": "\u2193\u2193\u2193",
-     "dir": "down",
-     "strength": 3,
-     "call": "STRONG \u2014 go hunt shorts",
-     "reason": "rates up = gold's worst enemy",
-     "record": "NOT TESTED - no history to judge this on"
-    },
-    {
-     "label": "SILVER",
-     "arrow": "\u2193",
-     "dir": "down",
-     "strength": 1,
-     "call": "mild short bias",
-     "reason": "same hit as gold, only bigger (eased by self-check)",
-     "record": "NOT TESTED - no history to judge this on"
-    },
-    {
-     "label": "OIL",
-     "arrow": "\u2193",
-     "dir": "down",
-     "strength": 1,
-     "call": "mild short bias",
-     "reason": "only indirectly, via slower growth",
-     "record": "NOT TESTED - no history to judge this on"
-    }
-   ],
-   "snap": "NOW  Gold 3,708 (-0.9%)   Silver 42.88 (-1.0%)   WTI 78.26 (+1.4%)   DXY 105.78 (+0.3%)   US10Y 4.88 (-0.9%)",
-   "reality": "REALITY CHECK: gold firm while shares fall - the safety trade IS working, so the textbook read below holds.",
-   "flip": "a weak US jobs or inflation number takes this straight back off"
   }
  }
 ]
