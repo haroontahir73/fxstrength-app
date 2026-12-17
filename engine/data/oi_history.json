@@ -14305,52 +14305,122 @@
   "Gold": {
    "oi": 365782,
    "chg": 1631,
-   "volume": 131553
+   "volume": 131553,
+   "oi_opt": 681939,
+   "chg_opt": 4982,
+   "oi_opt_calls": 441570,
+   "oi_opt_puts": 240369,
+   "oi_opt_basis": "voi-totals:standard-full-size-monthly-option-contracts",
+   "oi_opt_status": "PRELIMINARY",
+   "oi_opt_source": "cme-voi-totals-local-xls"
   },
   "Silver": {
    "oi": 113130,
    "chg": 392,
-   "volume": 43374
+   "volume": 43374,
+   "oi_opt": 112127,
+   "chg_opt": 909,
+   "oi_opt_calls": 77246,
+   "oi_opt_puts": 34881,
+   "oi_opt_basis": "voi-totals:standard-full-size-monthly-option-contracts",
+   "oi_opt_status": "PRELIMINARY",
+   "oi_opt_source": "cme-voi-totals-local-xls"
   },
   "Oil": {
    "oi": 1835280,
    "chg": -579,
-   "volume": 627047
+   "volume": 627047,
+   "oi_opt": 1615168,
+   "chg_opt": -390066,
+   "oi_opt_calls": 758544,
+   "oi_opt_puts": 856624,
+   "oi_opt_basis": "voi-totals:standard-full-size-monthly-option-contracts",
+   "oi_opt_status": "PRELIMINARY",
+   "oi_opt_source": "cme-voi-totals-local-xls"
   },
   "EUR": {
    "oi": 847282,
    "chg": -156547,
-   "volume": 262929
+   "volume": 262929,
+   "oi_opt": 395129,
+   "chg_opt": 10008,
+   "oi_opt_calls": 197447,
+   "oi_opt_puts": 197682,
+   "oi_opt_basis": "voi-totals:standard-full-size-monthly-option-contracts",
+   "oi_opt_status": "PRELIMINARY",
+   "oi_opt_source": "cme-voi-totals-local-xls"
   },
   "GBP": {
    "oi": 247520,
    "chg": -102333,
-   "volume": 130821
+   "volume": 130821,
+   "oi_opt": 58045,
+   "chg_opt": 922,
+   "oi_opt_calls": 24243,
+   "oi_opt_puts": 33802,
+   "oi_opt_basis": "voi-totals:standard-full-size-monthly-option-contracts",
+   "oi_opt_status": "PRELIMINARY",
+   "oi_opt_source": "cme-voi-totals-local-xls"
   },
   "JPY": {
    "oi": 373447,
    "chg": -98175,
-   "volume": 151620
+   "volume": 151620,
+   "oi_opt": 88359,
+   "chg_opt": 1872,
+   "oi_opt_calls": 55886,
+   "oi_opt_puts": 32473,
+   "oi_opt_basis": "voi-totals:standard-full-size-monthly-option-contracts",
+   "oi_opt_status": "PRELIMINARY",
+   "oi_opt_source": "cme-voi-totals-local-xls"
   },
   "AUD": {
    "oi": 293126,
    "chg": -193657,
-   "volume": 102765
+   "volume": 102765,
+   "oi_opt": 61465,
+   "chg_opt": 157,
+   "oi_opt_calls": 28542,
+   "oi_opt_puts": 32923,
+   "oi_opt_basis": "voi-totals:standard-full-size-monthly-option-contracts",
+   "oi_opt_status": "PRELIMINARY",
+   "oi_opt_source": "cme-voi-totals-local-xls"
   },
   "NZD": {
    "oi": 132895,
    "chg": -78408,
-   "volume": 38800
+   "volume": 38800,
+   "oi_opt": 7131,
+   "chg_opt": 20,
+   "oi_opt_calls": 6226,
+   "oi_opt_puts": 905,
+   "oi_opt_basis": "voi-totals:standard-full-size-monthly-option-contracts",
+   "oi_opt_status": "PRELIMINARY",
+   "oi_opt_source": "cme-voi-totals-local-xls"
   },
   "CAD": {
    "oi": 299828,
    "chg": -107635,
-   "volume": 85564
+   "volume": 85564,
+   "oi_opt": 61611,
+   "chg_opt": -10,
+   "oi_opt_calls": 29674,
+   "oi_opt_puts": 31937,
+   "oi_opt_basis": "voi-totals:standard-full-size-monthly-option-contracts",
+   "oi_opt_status": "PRELIMINARY",
+   "oi_opt_source": "cme-voi-totals-local-xls"
   },
   "CHF": {
    "oi": 99081,
    "chg": -45791,
-   "volume": 38119
+   "volume": 38119,
+   "oi_opt": 14835,
+   "chg_opt": 234,
+   "oi_opt_calls": 7705,
+   "oi_opt_puts": 7130,
+   "oi_opt_basis": "voi-totals:standard-full-size-monthly-option-contracts",
+   "oi_opt_status": "PRELIMINARY",
+   "oi_opt_source": "cme-voi-totals-local-xls"
   }
  }
 }
