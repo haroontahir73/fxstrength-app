@@ -14300,5 +14300,57 @@
    "oi_opt_status": "PRELIMINARY",
    "oi_opt_source": "cme-voi-totals-local-xls"
   }
+ },
+ "2026-12-16": {
+  "Gold": {
+   "oi": 365782,
+   "chg": 1631,
+   "volume": 131553
+  },
+  "Silver": {
+   "oi": 113130,
+   "chg": 392,
+   "volume": 43374
+  },
+  "Oil": {
+   "oi": 1835280,
+   "chg": -579,
+   "volume": 627047
+  },
+  "EUR": {
+   "oi": 847282,
+   "chg": -156547,
+   "volume": 262929
+  },
+  "GBP": {
+   "oi": 247520,
+   "chg": -102333,
+   "volume": 130821
+  },
+  "JPY": {
+   "oi": 373447,
+   "chg": -98175,
+   "volume": 151620
+  },
+  "AUD": {
+   "oi": 293126,
+   "chg": -193657,
+   "volume": 102765
+  },
+  "NZD": {
+   "oi": 132895,
+   "chg": -78408,
+   "volume": 38800
+  },
+  "CAD": {
+   "oi": 299828,
+   "chg": -107635,
+   "volume": 85564
+  },
+  "CHF": {
+   "oi": 99081,
+   "chg": -45791,
+   "volume": 38119
+  }
  }
 }
