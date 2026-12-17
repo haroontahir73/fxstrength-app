@@ -14,6 +14,7 @@ except ImportError:                                   # older config - the Indic
 from template import TEMPLATE
 import cot_table as _ct
 import cot_cadence as _cad
+import inapp as _inapp
 import myfxbook as _mfx
 import divergence as _div
 import history_panel as _hist
@@ -2222,7 +2223,7 @@ def build():
         "{{COTDATE}}": d.get("cot_report_date") or "n/a",
         "{{NEXTHIGH}}": nh_when, "{{NEXTHIGH_REL}}": nh_rel,
         "{{NEXTHIGH_EVENT}}": esc(nh_event),
-        "{{BUILT}}": built, "{{OISRC}}": d.get("oi_cadence", ""),
+        "{{BUILT}}": built, "{{INAPP}}": _inapp.block(), "{{OISRC}}": d.get("oi_cadence", ""),
         "{{TICKER}}": ticker_strip(),
         "{{MICRO_PANEL}}": micro_panel(),
         # COT and Open interest are their own tabs. Retail sentiment rides on the COT tab -

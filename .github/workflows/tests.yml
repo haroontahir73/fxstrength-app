@@ -171,6 +171,10 @@ jobs:
         working-directory: engine
         run: python test_cot_cadence.py
 
+      - name: In-app links suite (11 checks)
+        working-directory: engine
+        run: python test_inapp.py
+
       - name: Economic calendar suite (PR #14)
         working-directory: engine
         run: python test_econ_cal.py
@@ -253,3 +257,4 @@ jobs:
           python /tmp/no_push.py test_cm_strength.py
           python /tmp/no_push.py test_rates.py
           python /tmp/no_push.py test_cot_cadence.py
+          python /tmp/no_push.py test_inapp.py
