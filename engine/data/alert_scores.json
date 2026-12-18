@@ -36947,5 +36947,16 @@
   "outcome": "flat",
   "talk": false,
   "at": "2026-12-18T16:42:37.538051+00:00"
+ },
+ {
+  "id": "2026-12-18T17:25:03.825700+00:00|OIL",
+  "cat": "geo_deescalation",
+  "instr": "OIL",
+  "dir": "down",
+  "strength": 3,
+  "chg": 0.198,
+  "outcome": "loss",
+  "talk": false,
+  "at": "2026-12-18T17:25:03.825700+00:00"
  }
 ]
