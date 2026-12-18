@@ -36573,5 +36573,16 @@
   "outcome": "win",
   "talk": false,
   "at": "2026-12-18T03:13:59.075331+00:00"
+ },
+ {
+  "id": "2026-12-18T03:39:50.732078+00:00|OIL",
+  "cat": "oil_supply_tight",
+  "instr": "OIL",
+  "dir": "up",
+  "strength": 3,
+  "chg": -0.062,
+  "outcome": "loss",
+  "talk": false,
+  "at": "2026-12-18T03:39:50.732078+00:00"
  }
 ]
