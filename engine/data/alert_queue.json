@@ -1,27 +1,7 @@
 {
- "pending": [
-  {
-   "key": "5cde90f67b20969b",
-   "who": "commodity",
-   "title": "GOLD STRONG SHORT | FED - leaning toward higher rates",
-   "body": "\ud83d\udcb5 FED \u2014 leaning toward higher rates\n\nGold Price Today $3,656: Second Weekly Loss on Fed Hike Bets - FinanceFeeds  (FinanceFeeds)\n\nWHY: Higher US rates make cash and bonds pay more. Gold pays you nothing to hold it, so it becomes less attractive and money leaves it.\n\nGOLD   \u2193\u2193\u2193  STRONG \u2014 go hunt shorts - rates up = gold's worst enemy\n        [NOT TESTED - no history to judge this on]\nSILVER \u2193    mild short bias - same hit as gold, only bigger (eased by self-check)\n        [NOT TESTED - no history to judge this on]\nOIL    \u2193    mild short bias - only indirectly, via slower growth\n        [NOT TESTED - no history to judge this on]\n\nNOW  Gold 3,672 (-1.7%)   Silver 42.71 (-1.4%)   WTI 80.33 (-1.4%)   DXY 106.14 (+0.1%)   US10Y 4.97 (+1.6%)\n\nREALITY CHECK: gold firm while shares fall - the safety trade IS working, so the textbook read below holds.\n\nFLIP: a weak US jobs or inflation number takes this straight back off",
-   "link": "",
-   "priority": "urgent",
-   "tags": "coin",
-   "topic_required": true,
-   "first_seen": 1797600413.0454507,
-   "first_seen_iso": "2026-12-18T13:26:53.045455+00:00",
-   "attempts": 1,
-   "due_at": 1797600533.0454714,
-   "last_error": "telegram URLError",
-   "meta": {
-    "cat": "rates_up",
-    "headline": "Gold Price Today $3,656: Second Weekly Loss on Fed Hike Bets - FinanceFeeds",
-    "talk": false,
-    "error": "telegram URLError"
-   }
-  }
- ],
+ "pending": [],
  "dead": [],
- "delivered": {}
+ "delivered": {
+  "5cde90f67b20969b|2026-12-18T13:26:53.045455+00:00": 1797600617.5077848
+ }
 }
