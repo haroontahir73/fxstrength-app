@@ -1,5 +1,61 @@
 [
  {
+  "when": "19 Dec 10:51 UTC",
+  "iso": "2026-12-19T10:51:04.307060+00:00",
+  "cat": "geo_escalation",
+  "title": "OIL STRONG LONG | GEOPOLITICS - escalation",
+  "body": "\ud83d\udea8 GEOPOLITICS \u2014 escalation\n\nIran Opens Oil Export Routes Amid Blockade - WANA News Agency  (WANA News Agency)\n\nWHY: War scares people into buying safety, and it threatens the supply of oil coming out of the region.\n\nGOLD   \u2191    mild long bias - the classic panic buy\n        [often right (61% of 83) but the move is tiny]\nSILVER \u2192    no clean read - no measurable edge - it is half an industrial metal\nOIL    \u2191\u2191\u2191  STRONG \u2014 go hunt longs - supply at risk = price up fast\n        [CONFIDENT - right 63% of 83 past cases]\n\nNOW  Gold 3,678 (-1.5%)   Silver 43.14 (-0.4%)   WTI 80.69 (-1.0%)   DXY 106.44 (+0.4%)   US10Y 4.98 (+0.2%)\n^ MARKETS ARE SHUT - that is the last close, not a live price. Expect a gap in this direction when they reopen Sunday 22:00 UTC.\n\nFLIP: any hint of a ceasefire and the whole premium comes straight out",
+  "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE43T2EwQzRkVHZ3OUJ1NERBalUzMGRzY3hwVG4wdDNLc0VHTFpTdVg1RUpxVnNYNWY3WGlxTkFhX1RSbTlzSF91VTIybjNCazBMUkNReDV6U2F3TXNrRTlGZzdlR3NpZkxvbTcwWDBSSQ?oc=5",
+  "talk": false,
+  "pushed": true,
+  "queued_for_retry": false,
+  "push_error": "",
+  "px": {
+   "Gold": 3677.9,
+   "Silver": 43.139,
+   "WTI": 80.69
+  },
+  "parts": {
+   "emoji": "\ud83d\udea8",
+   "label": "GEOPOLITICS \u2014 escalation",
+   "headline": "Iran Opens Oil Export Routes Amid Blockade - WANA News Agency",
+   "src": "WANA News Agency",
+   "why": "War scares people into buying safety, and it threatens the supply of oil coming out of the region.",
+   "leans": [
+    {
+     "label": "GOLD",
+     "arrow": "\u2191",
+     "dir": "up",
+     "strength": 1,
+     "call": "mild long bias",
+     "reason": "the classic panic buy",
+     "record": "often right (61% of 83) but the move is tiny"
+    },
+    {
+     "label": "SILVER",
+     "arrow": "\u2192",
+     "dir": "flat",
+     "strength": 0,
+     "call": "no clean read",
+     "reason": "no measurable edge - it is half an industrial metal",
+     "record": ""
+    },
+    {
+     "label": "OIL",
+     "arrow": "\u2191\u2191\u2191",
+     "dir": "up",
+     "strength": 3,
+     "call": "STRONG \u2014 go hunt longs",
+     "reason": "supply at risk = price up fast",
+     "record": "CONFIDENT - right 63% of 83 past cases"
+    }
+   ],
+   "snap": "NOW  Gold 3,678 (-1.5%)   Silver 43.14 (-0.4%)   WTI 80.69 (-1.0%)   DXY 106.44 (+0.4%)   US10Y 4.98 (+0.2%)",
+   "reality": "",
+   "flip": "any hint of a ceasefire and the whole premium comes straight out"
+  }
+ },
+ {
   "when": "19 Dec 07:04 UTC",
   "iso": "2026-12-19T07:04:50.221036+00:00",
   "cat": "oil_supply_tight",
@@ -3301,62 +3357,6 @@
    "snap": "NOW  Gold 3,688 (-1.3%)   Silver 42.88 (-0.1%)   WTI 78.82 (+3.6%)   DXY 106.59 (+0.8%)   US10Y 4.89 (+1.2%)",
    "reality": "REALITY CHECK: gold firm while shares fall - the safety trade IS working, so the textbook read below holds.",
    "flip": "a weak US jobs or inflation number takes this straight back off"
-  }
- },
- {
-  "when": "16 Dec 23:10 UTC",
-  "iso": "2026-12-16T23:10:50.820543+00:00",
-  "cat": "oil_supply_tight",
-  "title": "OIL STRONG LONG | OIL - supply getting tighter",
-  "body": "\ud83d\udee2 OIL \u2014 supply getting tighter\n\nIRGC reports explosions on four oil tankers in Strait of Hormuz as it begins a new phase in the management of maritime traffic in the key waterway, according to Press TV - Newsquawk  (Newsquawk)\n\nWHY: Fewer barrels reaching the market than people expected. Buyers chase what is left, so the price goes up.\n\nGOLD   \u2192    no clean read - the inflation-hedge step does not hold up in the data\nSILVER \u2192    no clean read - measured against the call\nOIL    \u2191\u2191\u2191  STRONG \u2014 go hunt longs - the direct hit\n        [CONFIDENT - right 63% of 54 past cases]\n\nNOW  Gold 3,676 (-1.7%)   Silver 42.60 (-0.8%)   WTI 78.75 (+3.5%)   DXY 106.58 (+0.8%)   US10Y 4.89 (+1.2%)\n\nREALITY CHECK: gold firm while shares fall - the safety trade IS working, so the textbook read below holds.\n\nFLIP: if the disruption turns out to be small or short, it fades within days",
-  "link": "https://news.google.com/rss/articles/CBMirAJBVV95cUxQYjVnOU1wWGprQXUtR0tXY1JleGhyOXJQb095bGxEWUVoNFhiX2YtN3MzeFpQUEQ2b2c5dmsyLTJxRzRCYTk4UE1ZUFRwemxLclY2aWZQZUFzU2E0aGh6a1ZqWTNudlRIdi1VYXpVak10SE9tdmhhUk9wYzNHbHBhS0F6R01xYjNMUnR5NkVfc3JNeWs0aU1sZ2xVMG1VWDZuZkFSTHUweldRYkpIT3g1amhEVllONzBMeXllX2RxYUt6c3hZN242Q1l4TXpScGM0aDcyQnM5Zng2R0VRdkVFNjJuZVRUYUVUWnZDV2JfbXBRVGg1TVppYTVZdWJZdlYtYS1MdXFHcGhqMDFya2lFWVBmbGxxV3pES05OZ3V6UE9lcnp2ZjZqenp1MFg?oc=5",
-  "talk": false,
-  "pushed": true,
-  "queued_for_retry": false,
-  "push_error": "",
-  "px": {
-   "Gold": 3676.3,
-   "Silver": 42.6,
-   "WTI": 78.75
-  },
-  "parts": {
-   "emoji": "\ud83d\udee2",
-   "label": "OIL \u2014 supply getting tighter",
-   "headline": "IRGC reports explosions on four oil tankers in Strait of Hormuz as it begins a new phase in the management of maritime traffic in the key waterway, according to Press TV - Newsquawk",
-   "src": "Newsquawk",
-   "why": "Fewer barrels reaching the market than people expected. Buyers chase what is left, so the price goes up.",
-   "leans": [
-    {
-     "label": "GOLD",
-     "arrow": "\u2192",
-     "dir": "flat",
-     "strength": 0,
-     "call": "no clean read",
-     "reason": "the inflation-hedge step does not hold up in the data",
-     "record": ""
-    },
-    {
-     "label": "SILVER",
-     "arrow": "\u2192",
-     "dir": "flat",
-     "strength": 0,
-     "call": "no clean read",
-     "reason": "measured against the call",
-     "record": ""
-    },
-    {
-     "label": "OIL",
-     "arrow": "\u2191\u2191\u2191",
-     "dir": "up",
-     "strength": 3,
-     "call": "STRONG \u2014 go hunt longs",
-     "reason": "the direct hit",
-     "record": "CONFIDENT - right 63% of 54 past cases"
-    }
-   ],
-   "snap": "NOW  Gold 3,676 (-1.7%)   Silver 42.60 (-0.8%)   WTI 78.75 (+3.5%)   DXY 106.58 (+0.8%)   US10Y 4.89 (+1.2%)",
-   "reality": "REALITY CHECK: gold firm while shares fall - the safety trade IS working, so the textbook read below holds.",
-   "flip": "if the disruption turns out to be small or short, it fades within days"
   }
  }
 ]
