@@ -1,5 +1,61 @@
 [
  {
+  "when": "20 Dec 04:31 UTC",
+  "iso": "2026-12-20T04:31:18.015762+00:00",
+  "cat": "oil_supply_tight",
+  "title": "OIL STRONG LONG | OIL - supply getting tighter",
+  "body": "\ud83d\udee2 OIL \u2014 supply getting tighter\n\nIRGC Navy says four oil tankers caught fire near Strait of Hormuz - ABNA English  (ABNA English)\n\nWHY: Fewer barrels reaching the market than people expected. Buyers chase what is left, so the price goes up.\n\nGOLD   \u2192    no clean read - the inflation-hedge step does not hold up in the data\nSILVER \u2192    no clean read - measured against the call\nOIL    \u2191\u2191\u2191  STRONG \u2014 go hunt longs - the direct hit\n        [CONFIDENT - right 63% of 54 past cases]\n\nNOW  Gold 3,678 (-1.5%)   Silver 43.14 (-0.4%)   WTI 80.69 (-1.0%)   DXY 106.44 (+0.4%)   US10Y 4.98 (+0.2%)\n^ MARKETS ARE SHUT - that is the last close, not a live price. Expect a gap in this direction when they reopen Sunday 22:00 UTC.\n\nFLIP: if the disruption turns out to be small or short, it fades within days",
+  "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPaVBickxIOFM3T0Y0SkhpNm5Oc2tKaFgtZlB3SndsSlZQSkxSeUloWVd3RUk1SXkwUDVJdUZLVHRwbHJ1cmZUekY3WXVEYktrV2NtX0EycEhHZEZ2MVFzZ2x1TDFZMW5PeTZiazFROXN2RjdMZWMtdTlHNWZyVmlGdFdsTENoamRWRFc4bzJ3dGtiWDRjaGJwaDV0b256WlYyVGc?oc=5",
+  "talk": false,
+  "pushed": true,
+  "queued_for_retry": false,
+  "push_error": "",
+  "px": {
+   "Gold": 3677.9,
+   "Silver": 43.139,
+   "WTI": 80.69
+  },
+  "parts": {
+   "emoji": "\ud83d\udee2",
+   "label": "OIL \u2014 supply getting tighter",
+   "headline": "IRGC Navy says four oil tankers caught fire near Strait of Hormuz - ABNA English",
+   "src": "ABNA English",
+   "why": "Fewer barrels reaching the market than people expected. Buyers chase what is left, so the price goes up.",
+   "leans": [
+    {
+     "label": "GOLD",
+     "arrow": "\u2192",
+     "dir": "flat",
+     "strength": 0,
+     "call": "no clean read",
+     "reason": "the inflation-hedge step does not hold up in the data",
+     "record": ""
+    },
+    {
+     "label": "SILVER",
+     "arrow": "\u2192",
+     "dir": "flat",
+     "strength": 0,
+     "call": "no clean read",
+     "reason": "measured against the call",
+     "record": ""
+    },
+    {
+     "label": "OIL",
+     "arrow": "\u2191\u2191\u2191",
+     "dir": "up",
+     "strength": 3,
+     "call": "STRONG \u2014 go hunt longs",
+     "reason": "the direct hit",
+     "record": "CONFIDENT - right 63% of 54 past cases"
+    }
+   ],
+   "snap": "NOW  Gold 3,678 (-1.5%)   Silver 43.14 (-0.4%)   WTI 80.69 (-1.0%)   DXY 106.44 (+0.4%)   US10Y 4.98 (+0.2%)",
+   "reality": "",
+   "flip": "if the disruption turns out to be small or short, it fades within days"
+  }
+ },
+ {
   "when": "20 Dec 02:26 UTC",
   "iso": "2026-12-20T02:26:19.665371+00:00",
   "cat": "geo_escalation",
@@ -3301,62 +3357,6 @@
    "snap": "NOW  Gold 3,701 (+1.7%)   Silver 43.35 (+4.8%)   WTI 79.76 (+1.8%)   DXY 106.47 (-0.1%)   US10Y 4.89 (+1.2%)",
    "reality": "REALITY CHECK: gold firm while shares fall - the safety trade IS working, so the textbook read below holds.",
    "flip": "a weak US jobs or inflation number takes this straight back off"
-  }
- },
- {
-  "when": "17 Dec 06:26 UTC",
-  "iso": "2026-12-17T06:26:19.385872+00:00",
-  "cat": "oil_supply_tight",
-  "title": "OIL STRONG LONG | OIL - supply getting tighter",
-  "body": "\ud83d\udee2 OIL \u2014 supply getting tighter\n\nBrent, WTI Climb 2% on Renewed Supply Disruption Fears - Business Post Nigeria  (Business Post Nigeria)\n\nWHY: Fewer barrels reaching the market than people expected. Buyers chase what is left, so the price goes up.\n\nGOLD   \u2192    no clean read - the inflation-hedge step does not hold up in the data\nSILVER \u2192    no clean read - measured against the call\nOIL    \u2191\u2191\u2191  STRONG \u2014 go hunt longs - the direct hit\n        [CONFIDENT - right 63% of 54 past cases]\n\nNOW  Gold 3,698 (+1.6%)   Silver 43.24 (+4.5%)   WTI 80.00 (+2.1%)   DXY 106.48 (-0.1%)   US10Y 4.89 (+1.2%)\n\nREALITY CHECK: gold firm while shares fall - the safety trade IS working, so the textbook read below holds.\n\nFLIP: if the disruption turns out to be small or short, it fades within days",
-  "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNTHlSVkhvT0xrRy1hMXNJMWk3elRkZUdSUkRSWFFITTV6V0Y1V19weG9PeWowU3FRNlNtOUtYWEJ0YmF6bmhubzV2bi1PSThxS0NkUkpUeFVfLUptU2Z2NE1EdXlsalc4aHZKTi1aSm5FbGlwUll0S2NpeDhHdnFxNHBiYkhrdF80V0pOQmVB?oc=5",
-  "talk": false,
-  "pushed": true,
-  "queued_for_retry": false,
-  "push_error": "",
-  "px": {
-   "Gold": 3697.5,
-   "Silver": 43.245,
-   "WTI": 80.0
-  },
-  "parts": {
-   "emoji": "\ud83d\udee2",
-   "label": "OIL \u2014 supply getting tighter",
-   "headline": "Brent, WTI Climb 2% on Renewed Supply Disruption Fears - Business Post Nigeria",
-   "src": "Business Post Nigeria",
-   "why": "Fewer barrels reaching the market than people expected. Buyers chase what is left, so the price goes up.",
-   "leans": [
-    {
-     "label": "GOLD",
-     "arrow": "\u2192",
-     "dir": "flat",
-     "strength": 0,
-     "call": "no clean read",
-     "reason": "the inflation-hedge step does not hold up in the data",
-     "record": ""
-    },
-    {
-     "label": "SILVER",
-     "arrow": "\u2192",
-     "dir": "flat",
-     "strength": 0,
-     "call": "no clean read",
-     "reason": "measured against the call",
-     "record": ""
-    },
-    {
-     "label": "OIL",
-     "arrow": "\u2191\u2191\u2191",
-     "dir": "up",
-     "strength": 3,
-     "call": "STRONG \u2014 go hunt longs",
-     "reason": "the direct hit",
-     "record": "CONFIDENT - right 63% of 54 past cases"
-    }
-   ],
-   "snap": "NOW  Gold 3,698 (+1.6%)   Silver 43.24 (+4.5%)   WTI 80.00 (+2.1%)   DXY 106.48 (-0.1%)   US10Y 4.89 (+1.2%)",
-   "reality": "REALITY CHECK: gold firm while shares fall - the safety trade IS working, so the textbook read below holds.",
-   "flip": "if the disruption turns out to be small or short, it fades within days"
   }
  }
 ]
