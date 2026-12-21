@@ -1,5 +1,61 @@
 [
  {
+  "when": "21 Dec 20:21 UTC",
+  "iso": "2026-12-21T20:21:28.475915+00:00",
+  "cat": "oil_supply_tight",
+  "title": "OIL STRONG LONG | OIL - supply getting tighter",
+  "body": "\ud83d\udee2 OIL \u2014 supply getting tighter\n\nFires Break Out On Two Ships After Separate Strikes In Strait Of Hormuz | LIVE BLOG - i24NEWS  (i24NEWS)\n\nWHY: Fewer barrels reaching the market than people expected. Buyers chase what is left, so the price goes up.\n\nGOLD   \u2192    no clean read - the inflation-hedge step does not hold up in the data\nSILVER \u2192    no clean read - measured against the call\nOIL    \u2191\u2191\u2191  STRONG \u2014 go hunt longs - the direct hit\n        [CONFIDENT - right 63% of 54 past cases]\n\nNOW  Gold 3,630 (-1.3%)   Silver 42.17 (-1.3%)   WTI 81.58 (+0.4%)   DXY 106.18 (-0.1%)   US10Y 5.01 (+0.6%)\n\nFLIP: if the disruption turns out to be small or short, it fades within days",
+  "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQbHpxSEczTWtoUlRfS3ByNGZfNlpBbGpsZTk3Z0p3dVIxUXJ0M1l3YW03cFlsVl9HZmRoT2NuRHdQQUJ6a3JKeEtXQzZMY1djcC1SY2M0TGxCSGFPcmRvOXhsdERQRkVlS0tUcFdNRVRiSVctWjFDSmNMMmxLWUFUUGdUQ3I1TnE5cW9CeVNFWFRBYURxV2xOdDlTNVZaUWRiV2dzTHA0bFJYWnZSdklUWEhBOHRBOHBjUWxqN2NBazl1WGNadlVfUA?oc=5",
+  "talk": false,
+  "pushed": true,
+  "queued_for_retry": false,
+  "push_error": "",
+  "px": {
+   "Gold": 3629.5,
+   "Silver": 42.17,
+   "WTI": 81.58
+  },
+  "parts": {
+   "emoji": "\ud83d\udee2",
+   "label": "OIL \u2014 supply getting tighter",
+   "headline": "Fires Break Out On Two Ships After Separate Strikes In Strait Of Hormuz | LIVE BLOG - i24NEWS",
+   "src": "i24NEWS",
+   "why": "Fewer barrels reaching the market than people expected. Buyers chase what is left, so the price goes up.",
+   "leans": [
+    {
+     "label": "GOLD",
+     "arrow": "\u2192",
+     "dir": "flat",
+     "strength": 0,
+     "call": "no clean read",
+     "reason": "the inflation-hedge step does not hold up in the data",
+     "record": ""
+    },
+    {
+     "label": "SILVER",
+     "arrow": "\u2192",
+     "dir": "flat",
+     "strength": 0,
+     "call": "no clean read",
+     "reason": "measured against the call",
+     "record": ""
+    },
+    {
+     "label": "OIL",
+     "arrow": "\u2191\u2191\u2191",
+     "dir": "up",
+     "strength": 3,
+     "call": "STRONG \u2014 go hunt longs",
+     "reason": "the direct hit",
+     "record": "CONFIDENT - right 63% of 54 past cases"
+    }
+   ],
+   "snap": "NOW  Gold 3,630 (-1.3%)   Silver 42.17 (-1.3%)   WTI 81.58 (+0.4%)   DXY 106.18 (-0.1%)   US10Y 5.01 (+0.6%)",
+   "reality": "",
+   "flip": "if the disruption turns out to be small or short, it fades within days"
+  }
+ },
+ {
   "when": "21 Dec 18:56 UTC",
   "iso": "2026-12-21T18:56:41.065842+00:00",
   "cat": "geo_escalation",
@@ -3301,62 +3357,6 @@
    "snap": "NOW  Gold 3,669 (-1.7%)   Silver 42.78 (-1.3%)   WTI 80.11 (-1.7%)   DXY 106.11 (+0.1%)   US10Y 4.97 (+1.6%)",
    "reality": "REALITY CHECK: gold firm while shares fall - the safety trade IS working, so the textbook read below holds.",
    "flip": "a weak US jobs or inflation number takes this straight back off"
-  }
- },
- {
-  "when": "18 Dec 10:07 UTC",
-  "iso": "2026-12-18T10:07:00.854516+00:00",
-  "cat": "silver_squeeze",
-  "title": "SILVER STRONG LONG | SILVER - physical squeeze",
-  "body": "\u26a1 SILVER \u2014 physical squeeze\n\nMiddle East Crude-Benchmarks return to backwardation as demand rises - TradingView  (TradingView)\n\nWHY: There is not enough real silver where it is needed. Anyone who sold silver they do not hold has to buy it back fast, which forces the price up.\n\nGOLD   \u2191    mild long bias - gets pulled along\n        [NOT TESTED - no history to judge this on]\nSILVER \u2191\u2191\u2191  STRONG \u2014 go hunt longs - this is silver's own violent move\n        [NOT TESTED - no history to judge this on]\nOIL    \u2192    no clean read\n\nNOW  Gold 3,668 (-1.8%)   Silver 42.69 (-1.5%)   WTI 80.23 (-1.6%)   DXY 106.06 (+0.0%)   US10Y 4.97 (+1.6%)\n\nREALITY CHECK: gold firm while shares fall - the safety trade IS working, so the textbook read below holds.\n\nFLIP: squeezes end abruptly and give most of it back \u2014 do not chase late",
-  "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQbWhPRTBobkVWYUdUYU5hXzgxTGsyRXZMRkkwZW1ILW5uX1Ewc0JkalczblU1TTRwWXdhNHhXS2htUERJNzVqNnBDUGZlVTlHYXczU20zeEUyTXRlblVmdHlqc1lYZ3cxVmpuWEp0NERfNFdEMERyMUxCbDZQQ3RqZU50ZU1YN2luOTVCcWNvcERKZU14b0t6b29zVmdvTEJ6dkkyTFlHUGY1NTVLRmYtLXdkWXlEak9xdE1wN0xnVl9wN25JQ3MyZ3VrNUFXZVVjQlJ6Nw?oc=5",
-  "talk": false,
-  "pushed": true,
-  "queued_for_retry": false,
-  "push_error": "",
-  "px": {
-   "Gold": 3668.0,
-   "Silver": 42.69,
-   "WTI": 80.23
-  },
-  "parts": {
-   "emoji": "\u26a1",
-   "label": "SILVER \u2014 physical squeeze",
-   "headline": "Middle East Crude-Benchmarks return to backwardation as demand rises - TradingView",
-   "src": "TradingView",
-   "why": "There is not enough real silver where it is needed. Anyone who sold silver they do not hold has to buy it back fast, which forces the price up.",
-   "leans": [
-    {
-     "label": "GOLD",
-     "arrow": "\u2191",
-     "dir": "up",
-     "strength": 1,
-     "call": "mild long bias",
-     "reason": "gets pulled along",
-     "record": "NOT TESTED - no history to judge this on"
-    },
-    {
-     "label": "SILVER",
-     "arrow": "\u2191\u2191\u2191",
-     "dir": "up",
-     "strength": 3,
-     "call": "STRONG \u2014 go hunt longs",
-     "reason": "this is silver's own violent move",
-     "record": "NOT TESTED - no history to judge this on"
-    },
-    {
-     "label": "OIL",
-     "arrow": "\u2192",
-     "dir": "flat",
-     "strength": 0,
-     "call": "no clean read",
-     "reason": "",
-     "record": ""
-    }
-   ],
-   "snap": "NOW  Gold 3,668 (-1.8%)   Silver 42.69 (-1.5%)   WTI 80.23 (-1.6%)   DXY 106.06 (+0.0%)   US10Y 4.97 (+1.6%)",
-   "reality": "REALITY CHECK: gold firm while shares fall - the safety trade IS working, so the textbook read below holds.",
-   "flip": "squeezes end abruptly and give most of it back \u2014 do not chase late"
   }
  }
 ]
