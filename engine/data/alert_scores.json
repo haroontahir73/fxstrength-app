@@ -37761,5 +37761,104 @@
   "outcome": "win",
   "talk": false,
   "at": "2026-12-22T05:04:54.063703+00:00"
+ },
+ {
+  "id": "2026-12-22T07:54:11.962299+00:00|GOLD",
+  "cat": "rates_up",
+  "instr": "GOLD",
+  "dir": "down",
+  "strength": 3,
+  "chg": -0.102,
+  "outcome": "win",
+  "talk": false,
+  "at": "2026-12-22T07:54:11.962299+00:00"
+ },
+ {
+  "id": "2026-12-22T07:54:11.962299+00:00|SILVER",
+  "cat": "rates_up",
+  "instr": "SILVER",
+  "dir": "down",
+  "strength": 1,
+  "chg": -0.531,
+  "outcome": "win",
+  "talk": false,
+  "at": "2026-12-22T07:54:11.962299+00:00"
+ },
+ {
+  "id": "2026-12-22T07:54:11.962299+00:00|OIL",
+  "cat": "rates_up",
+  "instr": "OIL",
+  "dir": "down",
+  "strength": 1,
+  "chg": 1.1,
+  "outcome": "loss",
+  "talk": false,
+  "at": "2026-12-22T07:54:11.962299+00:00"
+ },
+ {
+  "id": "2026-12-22T08:14:00.996117+00:00|OIL",
+  "cat": "oil_supply_tight",
+  "instr": "OIL",
+  "dir": "up",
+  "strength": 3,
+  "chg": 1.74,
+  "outcome": "win",
+  "talk": false,
+  "at": "2026-12-22T08:14:00.996117+00:00"
+ },
+ {
+  "id": "2026-12-22T08:14:00.630596+00:00|GOLD",
+  "cat": "geo_escalation",
+  "instr": "GOLD",
+  "dir": "up",
+  "strength": 1,
+  "chg": -0.008,
+  "outcome": "flat",
+  "talk": false,
+  "at": "2026-12-22T08:14:00.630596+00:00"
+ },
+ {
+  "id": "2026-12-22T08:14:00.630596+00:00|OIL",
+  "cat": "geo_escalation",
+  "instr": "OIL",
+  "dir": "up",
+  "strength": 3,
+  "chg": 1.74,
+  "outcome": "win",
+  "talk": false,
+  "at": "2026-12-22T08:14:00.630596+00:00"
+ },
+ {
+  "id": "2026-12-22T09:30:31.552370+00:00|GOLD",
+  "cat": "rates_up",
+  "instr": "GOLD",
+  "dir": "down",
+  "strength": 3,
+  "chg": -0.313,
+  "outcome": "win",
+  "talk": false,
+  "at": "2026-12-22T09:30:31.552370+00:00"
+ },
+ {
+  "id": "2026-12-22T09:30:31.552370+00:00|SILVER",
+  "cat": "rates_up",
+  "instr": "SILVER",
+  "dir": "down",
+  "strength": 1,
+  "chg": -1.107,
+  "outcome": "win",
+  "talk": false,
+  "at": "2026-12-22T09:30:31.552370+00:00"
+ },
+ {
+  "id": "2026-12-22T09:30:31.552370+00:00|OIL",
+  "cat": "rates_up",
+  "instr": "OIL",
+  "dir": "down",
+  "strength": 1,
+  "chg": 2.754,
+  "outcome": "loss",
+  "talk": false,
+  "at": "2026-12-22T09:30:31.552370+00:00"
  }
 ]
