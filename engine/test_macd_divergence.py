@@ -107,6 +107,16 @@ def test_load_and_render():
         f'class="{x}"' in page for x in ("s", "b", "f")))
     check("pairs with nothing are left out", len(row("EURUSD")) == 1)
     check("missing market named", "Missing: WTI" in page)
+    gold = page.split('<td class="pr">Gold</td>')
+    check("gold always listed, first, without a signal", len(gold) == 2
+          and gold[0].endswith("<tbody id=\"mdv-body\"><tr data-pin>")
+          and gold[1].split("</tr>")[0].count("mdv-dash") == len(m.TFS))
+    aged = _rows()
+    aged["XAUUSD"]["H1"] = {"dir": -1, "age": 15}
+    g = m.render({**good, "rows": aged}, now).split('<td class="pr">Gold</td>')[1].split("</tr>")[0]
+    check("gold's older signal hidden behind a dash", 'data-age="15" hidden' in g
+          and "mdv-dash\" hidden" not in g)
+    check("unpriced oil is not shown as signal-free", ">Oil</td>" in page or "Missing: WTI" in page)
     check("stale warning on the page", "last good board" in m.render(stale, later))
     check("closed-market warning", "Market closed" in m.render(good, now + dt.timedelta(hours=3)))
     check("unavailable note", "Not available" in m.render({"unavailable": "x<y"})

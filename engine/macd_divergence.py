@@ -193,6 +193,9 @@ def load(now=None, fetch=fetch_all, cache=None):
 
 # ── Render ───────────────────────────────────────────────────────────────
 
+# Always listed, first, even with no signal in the window: a hidden row reads as "not covered".
+PINNED = {"XAUUSD": "Gold", "XAGUSD": "Silver", "WTI": "Oil"}
+
 _STYLE = ("<style>.mdv [hidden]{display:none!important}"
           ".mdv table{min-width:0;max-width:640px}.mdv th,.mdv td{padding:9px 6px}"
           ".mdv td{white-space:nowrap;font-size:12.5px}.mdv-bull{color:var(--pos)}"
@@ -205,19 +208,22 @@ _JS = ("<script>(function(){var s=document.getElementById('mdv-win'),"
        "if(!s||!b||!n)return;function go(){var w=+s.value,any=false,r=b.rows,i,j;"
        "for(i=0;i<r.length;i++){var on=false,c=r[i].querySelectorAll('[data-age]');"
        "for(j=0;j<c.length;j++){var ok=+c[j].getAttribute('data-age')<=w;c[j].hidden=!ok;"
-       "if(ok)on=true;}r[i].hidden=!on;if(on)any=true;}n.hidden=any;}"
+       "var d=c[j].parentNode.querySelector('.mdv-dash');if(d)d.hidden=ok;"
+       "if(ok)on=true;}r[i].hidden=!on&&!r[i].hasAttribute('data-pin');if(on)any=true;}n.hidden=any;}"
        "s.onchange=go;go();})();</script>")
 
 
-def _cell(c):
+def _cell(c, pinned=False):
+    dash = '<span class="mut mdv-dash"{}>&ndash;</span>' if pinned else ""
     if not c:
-        return "<td></td>"
+        return f"<td>{dash.format('')}</td>"
     name, cls = ("Bull", "mdv-bull") if c["dir"] > 0 else ("Bear", "mdv-bear")
     hide = " hidden" if c["age"] > DEFAULT_WINDOW else ""
+    dash = dash.format("" if hide else " hidden")
     if c["age"] == 0:
-        return f'<td><span class="{cls} mdv-new" data-age="0">{name}</span></td>'
+        return f'<td><span class="{cls} mdv-new" data-age="0">{name}</span>{dash}</td>'
     return (f'<td><span class="{cls}" data-age="{c["age"]}"{hide}>{name} '
-            f'<span class="mut">{c["age"]}</span></span></td>')
+            f'<span class="mut">{c["age"]}</span></span>{dash}</td>')
 
 
 def render(snap, now=None):
@@ -243,15 +249,16 @@ def render(snap, now=None):
                    + ("Just closed" if w == 0 else f"Last {w} bars") + "</option>"
                    for w in WINDOWS)
     rows, any_shown = [], False
-    for name in SYMBOLS:
-        cells = snap["rows"].get(name) or {}
+    for name in list(PINNED) + [s for s in SYMBOLS if s not in PINNED]:
+        cells, pin = snap["rows"].get(name) or {}, name in PINNED and name in snap["rows"]
         ages = [c["age"] for c in cells.values() if c]
-        if not ages:
+        if not ages and not pin:
             continue
-        shown = min(ages) <= DEFAULT_WINDOW
+        shown = bool(ages) and min(ages) <= DEFAULT_WINDOW
         any_shown = any_shown or shown
-        rows.append(f'<tr{"" if shown else " hidden"}><td class="pr">{esc(name)}</td>'
-                    + "".join(_cell(cells.get(tf)) for tf in TFS) + "</tr>")
+        attr = " data-pin" if pin else "" if shown else " hidden"
+        rows.append(f'<tr{attr}><td class="pr">{esc(PINNED.get(name, name))}</td>'
+                    + "".join(_cell(cells.get(tf), pin) for tf in TFS) + "</tr>")
     return (_STYLE + head + warn + f'<p class="sub">{notes}</p>'
             f'<p class="sub"><label>Show <select id="mdv-win">{opts}</select></label></p>'
             '<div class="tw"><table><thead><tr><th>Pair</th>'
@@ -259,7 +266,8 @@ def render(snap, now=None):
             + f'</tr></thead><tbody id="mdv-body">{"".join(rows)}</tbody></table></div>'
             f'<p class="sub" id="mdv-none"{" hidden" if any_shown else ""}>No divergence in '
             'this window.</p><p class="sub">The small number is how many bars ago it was '
-            'confirmed. Bold means the bar that just closed.</p>' + _JS + '</section>')
+            'confirmed. Bold means the bar that just closed. Gold, silver and oil are always '
+            'listed; a dash means no signal in this window.</p>' + _JS + '</section>')
 
 
 def panel():
