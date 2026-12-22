@@ -18,6 +18,7 @@ import inapp as _inapp
 import myfxbook as _mfx
 import divergence as _div
 import history_panel as _hist
+import macd_divergence as _mdv   # MACD board, under the meter on the CSM tab
 import cm_strength as _cms   # CSM tab. csm.py (livecharts) is the hidden backup.
 
 
@@ -2242,7 +2243,8 @@ def build():
         "{{OI_PANEL}}": oi_panel(),
         # CM Strength (the MT4 indicator's method). The livecharts meter in csm.py is kept
         # as a backup and still refreshed by refresh.yml, but is not shown.
-        "{{CSM_PANEL}}": _safe_panel(_cms.panel, "Currency Strength Meter"),
+        "{{CSM_PANEL}}": (_safe_panel(_cms.panel, "Currency Strength Meter")
+                          + _safe_panel(_mdv.panel, "MACD Divergence Board")),
         # Myfxbook Community Outlook - its own tab, display only (myfxbook.py).
         "{{RETAIL_PANEL}}": _safe_panel(_mfx.retail_panel, "Retail sentiment (Myfxbook)"),
         # Per-contract 50-week COT history, one full-screen :target layer each. Outside every

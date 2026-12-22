@@ -161,6 +161,12 @@ jobs:
         working-directory: engine
         run: python test_cm_strength.py
 
+      # MACD Divergence Board: the rule against a reference chart, no repainting, bar grouping,
+      # weekend prints, fallback states and the tab wiring. Offline.
+      - name: MACD Divergence Board suite
+        working-directory: engine
+        run: python test_macd_divergence.py
+
       # Policy rates: TradingView's plain "Interest Rate" titles (Fed/BoE/BoJ/BoC), look-alike
       # US series excluded, a full board confirmed, and the same-day refresh trigger. Offline.
       - name: Policy rates suite (35 checks)
@@ -255,6 +261,7 @@ jobs:
           python /tmp/no_push.py test_voi_totals_oi.py
           python /tmp/no_push.py test_nudge_refresh.py
           python /tmp/no_push.py test_cm_strength.py
+          python /tmp/no_push.py test_macd_divergence.py
           python /tmp/no_push.py test_rates.py
           python /tmp/no_push.py test_cot_cadence.py
           python /tmp/no_push.py test_inapp.py

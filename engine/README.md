@@ -251,6 +251,14 @@ the tab shows whichever is newer: MT4's last values or the Yahoo table's prices.
 live again by itself when MT4 sends. The page only reads; the
 database secret lives in the EA's inputs on the PC.
 
+### MACD Divergence Board
+
+Under the meter, `macd_divergence.py` marks MACD (12, 26) divergences on M15 to D1 for the 28
+pairs, gold, silver and WTI. It uses the rule of chart.panicops.com's board (hidden, i.e.
+trend-continuation, divergence only) on Yahoo prices. Only closed bars count, so a printed
+signal does not vanish. Display only: it feeds no score or alert. It is unrelated to
+`divergence.py`, which compares COT with retail positioning.
+
 ## The 31-indicator checklist
 
 Seven categories. Started 7×4=28; on 2026-08-30 three FX-relevant drivers that were reaching

@@ -343,7 +343,7 @@ def test_live_layer():
 def test_wiring():
     g = "wiring"
     src = Path("build_dashboard.py").read_text(encoding="utf-8")
-    check(g, "CSM tab renders cm_strength", '"{{CSM_PANEL}}": _safe_panel(_cms.panel' in src)
+    check(g, "CSM tab renders cm_strength", '"{{CSM_PANEL}}": (_safe_panel(_cms.panel' in src)
     check(g, "the livecharts meter is no longer rendered", "_csm.csm_panel" not in src)
     check(g, "csm.py is kept as the backup", Path("csm.py").exists())
     wf = Path("../.github/workflows/refresh.yml").read_text(encoding="utf-8")

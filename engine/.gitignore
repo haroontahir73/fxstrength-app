@@ -113,3 +113,5 @@ data/options_fe_oi.json
 # [retired] CME-derived daily OI (oi.py / oi-cloud.yml) - the public OI feature now reads the
 # CFTC options-FE archive (oi_public.py, PR #13). These files are no longer committed; the CME
 # fetch path stays dormant pending removal in a follow-up PR.
+# last good MACD divergence board (fallback)
+data/macd_divergence.json
