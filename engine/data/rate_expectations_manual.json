@@ -1,20 +1,6 @@
 {
  "_help": "Fallback for banks centralbank.watch does not publish probabilities for (it links out to CME FedWatch for the Fed, and omits the RBNZ). Fill hike/hold/cut as percentages plus next_meeting and src. Set \"override\": true to beat a scraped value. Leave a bank out entirely rather than guessing - a missing expectation is handled, an invented one is not.",
  "_note_USD": "No manual entry needed as of 2026-12-16: centralbank.watch now carries the Fed (79% hike for 27 Jan 2027), consistent with CME FedWatch 77% reported after the 9 Dec FOMC.",
- "JPY": {
-  "hike": 95,
-  "hold": 5,
-  "cut": 0,
-  "next_meeting": "December 18, 2026",
-  "src": "researched 2026-12-16: OIS tracker (rateprobability.com) ~95% for a 25bp rise to 1.50% on 18 Dec as of 15 Dec; Totan/Tradition OIS 94-95% on 4 Dec. Fallback only - a fresh scrape wins."
- },
- "EUR": {
-  "hike": 99,
-  "hold": 1,
-  "cut": 0,
-  "next_meeting": "December 17, 2026",
-  "src": "researched 2026-12-16: Morningstar preview cites derivatives pricing of 99.1% for a 25bp rise to 2.75% on 17 Dec; earlier readings 96% (CNBC, early Dec) and 86% (2 Dec). Fallback only - a fresh scrape wins."
- },
  "NZD": {
   "hike": 50,
   "hold": 50,
@@ -31,5 +17,6 @@
   "override": true,
   "src": "researched 2026-12-16: OIS tracker 17.6%, CORRA-futures tracker 16.0% hike / 0% cut for 27 Jan after the 9 Dec hike to 2.75%; Financial Post had 25% a few days earlier."
  },
- "_note_CAD": "Rate-odds source rotated to public reporting after bankofcanadaodds.com; the TradingView scrape carries a stale 5.25% BoC rate and no real BoC block, so override stays true. If a cleaner current feed appears, prefer it."
+ "_note_CAD": "Rate-odds source rotated to public reporting after bankofcanadaodds.com; the TradingView scrape carries a stale 5.25% BoC rate and no real BoC block, so override stays true. If a cleaner current feed appears, prefer it.",
+ "_note_JPY": "Removed 2026-12-22: the 95% entry was for the 18 Dec meeting, which has happened (hiked to 1.50%). No credible January 2027 BoJ OIS figure found (sources split Jan/Apr/Jun), so JPY is left out rather than guessed."
 }
