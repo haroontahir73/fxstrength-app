@@ -37695,5 +37695,71 @@
   "outcome": "flat",
   "talk": false,
   "at": "2026-12-22T03:08:12.315557+00:00"
+ },
+ {
+  "id": "2026-12-22T04:06:33.684973+00:00|OIL",
+  "cat": "oil_supply_loose",
+  "instr": "OIL",
+  "dir": "down",
+  "strength": 2,
+  "chg": 0.492,
+  "outcome": "loss",
+  "talk": true,
+  "at": "2026-12-22T04:06:33.684973+00:00"
+ },
+ {
+  "id": "2026-12-22T04:42:08.928249+00:00|GOLD",
+  "cat": "rates_up",
+  "instr": "GOLD",
+  "dir": "down",
+  "strength": 3,
+  "chg": -0.072,
+  "outcome": "win",
+  "talk": false,
+  "at": "2026-12-22T04:42:08.928249+00:00"
+ },
+ {
+  "id": "2026-12-22T04:42:08.928249+00:00|SILVER",
+  "cat": "rates_up",
+  "instr": "SILVER",
+  "dir": "down",
+  "strength": 1,
+  "chg": -0.551,
+  "outcome": "win",
+  "talk": false,
+  "at": "2026-12-22T04:42:08.928249+00:00"
+ },
+ {
+  "id": "2026-12-22T04:42:08.928249+00:00|OIL",
+  "cat": "rates_up",
+  "instr": "OIL",
+  "dir": "down",
+  "strength": 1,
+  "chg": 0.699,
+  "outcome": "loss",
+  "talk": false,
+  "at": "2026-12-22T04:42:08.928249+00:00"
+ },
+ {
+  "id": "2026-12-22T05:04:54.063703+00:00|GOLD",
+  "cat": "geo_escalation",
+  "instr": "GOLD",
+  "dir": "up",
+  "strength": 1,
+  "chg": -0.039,
+  "outcome": "flat",
+  "talk": false,
+  "at": "2026-12-22T05:04:54.063703+00:00"
+ },
+ {
+  "id": "2026-12-22T05:04:54.063703+00:00|OIL",
+  "cat": "geo_escalation",
+  "instr": "OIL",
+  "dir": "up",
+  "strength": 3,
+  "chg": 1.081,
+  "outcome": "win",
+  "talk": false,
+  "at": "2026-12-22T05:04:54.063703+00:00"
  }
 ]
