@@ -1,5 +1,61 @@
 [
  {
+  "when": "22 Dec 19:01 UTC",
+  "iso": "2026-12-22T19:01:03.662046+00:00",
+  "cat": "rates_up",
+  "title": "GOLD STRONG SHORT | FED - leaning toward higher rates",
+  "body": "\ud83d\udcb5 FED \u2014 leaning toward higher rates\n\nGold Slides As Crude Oil Price Surge Accelerates Fed Rate Hike Expectations - Nasdaq  (Nasdaq)\n\nWHY: Higher US rates make cash and bonds pay more. Gold pays you nothing to hold it, so it becomes less attractive and money leaves it.\n\nGOLD   \u2193\u2193\u2193  STRONG \u2014 go hunt shorts - rates up = gold's worst enemy\n        [NOT TESTED - no history to judge this on]\nSILVER \u2193    mild short bias - same hit as gold, only bigger (eased by self-check)\n        [NOT TESTED - no history to judge this on]\nOIL    \u2193    mild short bias - only indirectly, via slower growth\n        [NOT TESTED - no history to judge this on]\n\nNOW  Gold 3,608 (-0.8%)   Silver 41.40 (-1.3%)   WTI 83.93 (+2.4%)   DXY 106.12 (-0.0%)   US10Y 5.01 (+0.0%)\n\nFLIP: a weak US jobs or inflation number takes this straight back off",
+  "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQRXkzTW9YWUptUnQ1elh0YzBCVGFCNmVqcmd2cFVyT3dLZWYwUzhJMHhHMlJ3YzRmRkk4Vy0wMHJqUUtYVFNBZ29zeWZoVTRRbFJueG5KS0xSZ3dNZDA2NUdFOW00b1MzOW94S2M5UTJlMVJGOFY4d25sT2xxc3djR2VvS2w2OTEtMHhqb3dXeUF5SlRKcklXeEtyOHY1UGxiY2lzenhFNA?oc=5",
+  "talk": false,
+  "pushed": true,
+  "queued_for_retry": false,
+  "push_error": "",
+  "px": {
+   "Gold": 3607.9,
+   "Silver": 41.395,
+   "WTI": 83.93
+  },
+  "parts": {
+   "emoji": "\ud83d\udcb5",
+   "label": "FED \u2014 leaning toward higher rates",
+   "headline": "Gold Slides As Crude Oil Price Surge Accelerates Fed Rate Hike Expectations - Nasdaq",
+   "src": "Nasdaq",
+   "why": "Higher US rates make cash and bonds pay more. Gold pays you nothing to hold it, so it becomes less attractive and money leaves it.",
+   "leans": [
+    {
+     "label": "GOLD",
+     "arrow": "\u2193\u2193\u2193",
+     "dir": "down",
+     "strength": 3,
+     "call": "STRONG \u2014 go hunt shorts",
+     "reason": "rates up = gold's worst enemy",
+     "record": "NOT TESTED - no history to judge this on"
+    },
+    {
+     "label": "SILVER",
+     "arrow": "\u2193",
+     "dir": "down",
+     "strength": 1,
+     "call": "mild short bias",
+     "reason": "same hit as gold, only bigger (eased by self-check)",
+     "record": "NOT TESTED - no history to judge this on"
+    },
+    {
+     "label": "OIL",
+     "arrow": "\u2193",
+     "dir": "down",
+     "strength": 1,
+     "call": "mild short bias",
+     "reason": "only indirectly, via slower growth",
+     "record": "NOT TESTED - no history to judge this on"
+    }
+   ],
+   "snap": "NOW  Gold 3,608 (-0.8%)   Silver 41.40 (-1.3%)   WTI 83.93 (+2.4%)   DXY 106.12 (-0.0%)   US10Y 5.01 (+0.0%)",
+   "reality": "",
+   "flip": "a weak US jobs or inflation number takes this straight back off"
+  }
+ },
+ {
   "when": "22 Dec 16:15 UTC",
   "iso": "2026-12-22T16:15:15.480846+00:00",
   "cat": "rates_up",
@@ -3301,62 +3357,6 @@
    "snap": "NOW  Gold 3,678 (-1.5%)   Silver 43.14 (-0.4%)   WTI 80.69 (-1.0%)   DXY 106.44 (+0.4%)   US10Y 4.98 (+0.2%)",
    "reality": "",
    "flip": "if the disruption turns out to be small or short, it fades within days"
-  }
- },
- {
-  "when": "19 Dec 15:37 UTC",
-  "iso": "2026-12-19T15:37:39.356087+00:00",
-  "cat": "geo_escalation",
-  "title": "OIL STRONG LONG | GEOPOLITICS - escalation",
-  "body": "\ud83d\udea8 GEOPOLITICS \u2014 escalation\n\nUkrainian authorities charge man over car bombing that killed four people - ABC News & Headlines \u2013 Australian Broadcasting Corporation  (ABC News & Headlines \u2013 Australian Broadcasting Corporation)\n\nWHY: War scares people into buying safety, and it threatens the supply of oil coming out of the region.\n\nGOLD   \u2191    mild long bias - the classic panic buy\n        [often right (61% of 83) but the move is tiny]\nSILVER \u2192    no clean read - no measurable edge - it is half an industrial metal\nOIL    \u2191\u2191\u2191  STRONG \u2014 go hunt longs - supply at risk = price up fast\n        [CONFIDENT - right 63% of 83 past cases]\n\nNOW  Gold 3,678 (-1.5%)   Silver 43.14 (-0.4%)   WTI 80.69 (-1.0%)   DXY 106.44 (+0.4%)   US10Y 4.98 (+0.2%)\n^ MARKETS ARE SHUT - that is the last close, not a live price. Expect a gap in this direction when they reopen Sunday 22:00 UTC.\n\nFLIP: any hint of a ceasefire and the whole premium comes straight out",
-  "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPSGxRUEFPRnNvRkpTMGdWQTY1ZlFGVEI1T0ctZllmcW55S0RncVBJTVpzN1F4bmprcGhhTEFjb2xiVkFLS3E2eENBTndnM3Z0OUJRRThBc2pDX05VMnZMTUg0UGlUVHdvamNWd1g4RlhKc3lOT3JCdHViVTVYdVVmeHFqOGJZUmxFYnc1RA?oc=5",
-  "talk": false,
-  "pushed": true,
-  "queued_for_retry": false,
-  "push_error": "",
-  "px": {
-   "Gold": 3677.9,
-   "Silver": 43.139,
-   "WTI": 80.69
-  },
-  "parts": {
-   "emoji": "\ud83d\udea8",
-   "label": "GEOPOLITICS \u2014 escalation",
-   "headline": "Ukrainian authorities charge man over car bombing that killed four people - ABC News & Headlines \u2013 Australian Broadcasting Corporation",
-   "src": "ABC News & Headlines \u2013 Australian Broadcasting Corporation",
-   "why": "War scares people into buying safety, and it threatens the supply of oil coming out of the region.",
-   "leans": [
-    {
-     "label": "GOLD",
-     "arrow": "\u2191",
-     "dir": "up",
-     "strength": 1,
-     "call": "mild long bias",
-     "reason": "the classic panic buy",
-     "record": "often right (61% of 83) but the move is tiny"
-    },
-    {
-     "label": "SILVER",
-     "arrow": "\u2192",
-     "dir": "flat",
-     "strength": 0,
-     "call": "no clean read",
-     "reason": "no measurable edge - it is half an industrial metal",
-     "record": ""
-    },
-    {
-     "label": "OIL",
-     "arrow": "\u2191\u2191\u2191",
-     "dir": "up",
-     "strength": 3,
-     "call": "STRONG \u2014 go hunt longs",
-     "reason": "supply at risk = price up fast",
-     "record": "CONFIDENT - right 63% of 83 past cases"
-    }
-   ],
-   "snap": "NOW  Gold 3,678 (-1.5%)   Silver 43.14 (-0.4%)   WTI 80.69 (-1.0%)   DXY 106.44 (+0.4%)   US10Y 4.98 (+0.2%)",
-   "reality": "",
-   "flip": "any hint of a ceasefire and the whole premium comes straight out"
   }
  }
 ]
