@@ -2,36 +2,36 @@
  "_help": "Per commodity, an indicator->1-5 map (5 = bullish). A bare number or {\"score\": n, \"note\": \"why\"} for auditability. Unset = held at neutral and excluded from the average, exactly like fundamentals_manual. Refreshed by the fx-strength-desk-daily task, step 2c.",
  "XAU": {
   "Real yield direction": {
-   "score": 2,
-   "note": "10-year real yield ~2.79% (14-15 Dec), just off the 3 Dec 52-week high of 2.95%; nominal 10-year ~4.86%. Still a heavy headwind, slightly easing.",
-   "as_of": "2026-12-16"
+   "score": 1.5,
+   "note": "10-year real yield ~2.85% and nominal 10-year back above 5.0% (22 Dec), up from 2.79%/4.86% a week earlier. Headwind building again. 2 -> 1.5.",
+   "as_of": "2026-12-23"
   },
   "US dollar direction": {
    "score": 1,
-   "note": "Dollar index ~105.9 (14-15 Dec), reported as its highest since March 2025. Strong headwind.",
-   "as_of": "2026-12-16"
+   "note": "Dollar index holding ~106.1 (22 Dec), markets pricing ~85% for a January Fed hike. Strong headwind, unchanged.",
+   "as_of": "2026-12-23"
   },
   "Central-bank & ETF demand": {
-   "score": 3.5,
-   "note": "WGC: November ETF outflow ~$1.6bn ended a four-month inflow streak, and the RBA disclosed selling ~36t; but central banks bought an estimated 321t in Q3, +42% y/y. Cut 4.5 -> 3.5.",
-   "as_of": "2026-12-16"
+   "score": 3,
+   "note": "North American gold ETFs swung from $1.2bn inflows to $2.4bn withdrawals as Fed hike odds rose (Investing.com, Dec); central-bank and Indian buying cited as the floor under $3,600. 3.5 -> 3.",
+   "as_of": "2026-12-23"
   },
   "Safe-haven bid": {
    "score": 2,
-   "note": "Tanker strikes near Hormuz continue, yet gold fell ~2% on 14 Dec while Treasuries took the haven demand. Cut 2.5 -> 2.",
-   "as_of": "2026-12-16"
+   "note": "Hormuz vessel attacks up ~35% in 30 days, yet gold hit a near three-week low on 21-22 Dec as yields topped 5%. Haven bid still not reaching gold. Held at 2.",
+   "as_of": "2026-12-23"
   }
  },
  "XAG": {
   "Real yield direction": {
-   "score": 2,
-   "note": "10-year real yield ~2.79% (14-15 Dec), just off the 3 Dec 52-week high of 2.95%; nominal 10-year ~4.86%. Still a heavy headwind, slightly easing.",
-   "as_of": "2026-12-16"
+   "score": 1.5,
+   "note": "10-year real yield ~2.85% and nominal 10-year back above 5.0% (22 Dec), up from 2.79%/4.86% a week earlier. Headwind building again. 2 -> 1.5.",
+   "as_of": "2026-12-23"
   },
   "US dollar direction": {
    "score": 1,
-   "note": "Dollar index ~105.9 (14-15 Dec), reported as its highest since March 2025. Strong headwind.",
-   "as_of": "2026-12-16"
+   "note": "Dollar index holding ~106.1 (22 Dec), markets pricing ~85% for a January Fed hike. Strong headwind, unchanged.",
+   "as_of": "2026-12-23"
   },
   "Industrial demand": {
    "score": 2,
@@ -40,8 +40,8 @@
   },
   "Gold-silver ratio": {
    "score": 3,
-   "note": "Ratio ~87 (3691 / 42.3 on the 16 Dec feed), up from ~69 in October: silver is cheap versus the long-run level but still losing ground to gold. Two-sided, held at 3.",
-   "as_of": "2026-12-16"
+   "note": "Ratio ~88 (3610 / 41.1 on the 23 Dec feed), little changed from ~87 a week ago: cheap versus history but not yet catching up. Held at 3.",
+   "as_of": "2026-12-23"
   }
  },
  "WTI": {
@@ -61,9 +61,9 @@
    "as_of": "2026-12-16"
   },
   "Geopolitical risk premium": {
-   "score": 2.5,
-   "note": "A tanker was struck leaving Hormuz (14 Dec) and Iran sanctions are tightening, but Hormuz flows are improving and WTI is ~25% lower in six weeks. Cut 3.5 -> 2.5.",
-   "as_of": "2026-12-16"
+   "score": 3,
+   "note": "UKMTO: Hormuz vessel attacks up ~35% in 30 days; WTI jumped ~3% to ~$84.5 on 22 Dec, back above $80 from near $75 the prior week. Premium rebuilding. 2.5 -> 3.",
+   "as_of": "2026-12-23"
   }
  }
 }

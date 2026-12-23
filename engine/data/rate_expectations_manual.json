@@ -7,16 +7,24 @@
   "cut": 0,
   "next_meeting": "February 10, 2027",
   "override": true,
-  "src": "researched 2026-12-16: after the 9 Dec hike to 3.00%, reports (incl. Reuters) put a February hike at about even odds, with a move by March largely priced."
+  "src": "re-checked 2026-12-23, no newer figure found: after the 9 Dec hike to 3.00%, reports (incl. Reuters) put a February hike at about even odds, Westpac ~50% for Feb/March, with a move by March largely priced."
  },
  "CAD": {
-  "hike": 17,
-  "hold": 83,
+  "hike": 15,
+  "hold": 85,
   "cut": 0,
   "next_meeting": "January 27, 2027",
   "override": true,
-  "src": "researched 2026-12-16: OIS tracker 17.6%, CORRA-futures tracker 16.0% hike / 0% cut for 27 Jan after the 9 Dec hike to 2.75%; Financial Post had 25% a few days earlier."
+  "src": "researched 2026-12-23: OIS tracker 15% hike as of 20 Dec, bankofcanadaodds.com CORRA futures 15.0%, Blue Gamma 19% (18 Dec); hold favoured after Macklem called policy neutral at the 9 Dec hike to 2.75%."
  },
  "_note_CAD": "Rate-odds source rotated to public reporting after bankofcanadaodds.com; the TradingView scrape carries a stale 5.25% BoC rate and no real BoC block, so override stays true. If a cleaner current feed appears, prefer it.",
- "_note_JPY": "Removed 2026-12-22: the 95% entry was for the 18 Dec meeting, which has happened (hiked to 1.50%). No credible January 2027 BoJ OIS figure found (sources split Jan/Apr/Jun), so JPY is left out rather than guessed."
+ "_note_JPY": "Re-added 2026-12-23 from a dated OIS snapshot; sources disagree on the exact January meeting date (21 or 22 Jan).",
+ "JPY": {
+  "hike": 10,
+  "hold": 90,
+  "cut": 0,
+  "next_meeting": "January 22, 2027",
+  "override": true,
+  "src": "researched 2026-12-23: rateprobability.com OIS snapshot dated 23 Dec shows ~10% for a 25bp hike at the January meeting (after the 18 Dec hike to 1.50%); Daiwa and most BoJ watchers expect the next move in March. Older interestratedecision.com ~39% figure treated as stale."
+ }
 }
