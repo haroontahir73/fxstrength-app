@@ -466,13 +466,13 @@ def oi_positioning_reading():
     except Exception:                       # noqa: BLE001
         u = None
     if u:
-        color = _OI_STATE_COLOR.get(u["state"], "#888")
+        color = "#16a34a" if u["usd_px_pct"] > 0 else "#dc2626"
         px_cls = "pos" if u["usd_px_pct"] > 0 else "neg"
         rows_html.append(
             f'<div class="oir-card">'
             f'<div class="oir-top"><span class="oir-pair">USD*</span>'
             f'<span class="oir-px {px_cls}">{u["usd_px_pct"]:+.2f}%</span></div>'
-            f'<div class="oir-chg">derived &middot; {u["agree"]}% agree</div>'
+            f'<div class="oir-chg">direction only &middot; {u["agree"]}% agree</div>'
             f'<div class="oir-state" style="color:{color}">'
             f'<span class="oir-dot" style="background:{color}"></span>'
             f'{u["state"]}</div>'

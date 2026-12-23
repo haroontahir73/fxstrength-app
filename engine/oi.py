@@ -661,15 +661,18 @@ def _usd_from(parts):
     dir_w = sum(w * (1 if px < 0 else -1) for _, w, px, _ in parts)  # +w where USD rose
     if dir_w == 0:
         return None
-    new_w = sum(w for _, w, _, chg in parts if chg > 0)              # OI rising = new money
-    key = ("up" if dir_w > 0 else "down", "up" if new_w * 2 >= cover else "down")
-    label, cls, note = STATES[key]
+    # DIRECTION ONLY. Tested 23 Dec 2026 against real DX (TradingView ICEUS:DX1!_OI+DX2!_OI,
+    # 110 days Jul-Dec, roll weeks out): the dollar's direction from this basket was right
+    # 93% of days, but any "new money / closing" read built from the currency futures' OI
+    # was right 46-55% - a coin flip. DX open interest does not follow them. So no OI label
+    # here; the owner reads the real figure on TradingView. Do not add the 4-state read back.
+    up = dir_w > 0
     return {"usd_px_pct": round(usd_px, 3),
             "agree": round(abs(dir_w) / cover * 100),     # % of basket agreeing on direction
-            "new_share": round(new_w / cover * 100),      # % of basket where OI rose
-            "cover": round(cover, 1), "state": label, "cls": cls, "note": note,
-            "parts": [{"ccy": c, "w": w, "px": round(px, 2), "chg": chg,
-                       "usd": "up" if px < 0 else "down"} for c, w, px, chg in parts]}
+            "cover": round(cover, 1),
+            "state": "DOLLAR UP" if up else "DOLLAR DOWN", "cls": "pos" if up else "neg",
+            "parts": [{"ccy": c, "w": w, "px": round(px, 2),
+                       "usd": "up" if px < 0 else "down"} for c, w, px, _ in parts]}
 
 
 def usd_rows(hist, prices, n=TABLE_DAYS):
@@ -700,35 +703,34 @@ def usd_section(hist, prices):
     body = []
     for r in rows:
         mix = " &middot; ".join(
-            f"{p['ccy']} {'&uarr;' if p['usd'] == 'up' else '&darr;'}"
-            f"{'+' if p['chg'] > 0 else '&minus;'}OI" for p in r["parts"])
+            f"{p['ccy']} {'&uarr;' if p['usd'] == 'up' else '&darr;'}" for p in r["parts"])
         body.append(
             f"<tr><td class='oi-day'>{_fs(_daylabel(r['date']), _daylabel(r['date'])[:6])}</td>"
             f"<td class='{'up' if r['usd_px_pct'] > 0 else 'dn'}'>{r['usd_px_pct']:+.2f}%</td>"
-            f"<td>{r['agree']}%</td><td>{r['new_share']}%</td>"
-            f"<td class='st'><span class='oi-tag {r['cls']}'>"
-            f"{SHORT_STATE.get(r['state'], r['state'])}</span></td></tr>"
-            f"<tr><td></td><td colspan='4' style='font-size:10.5px;color:var(--mut,#8a8a94)'>"
+            f"<td>{r['agree']}%</td>"
+            f"<td class='st'><span class='oi-tag {r['cls']}'>{r['state'].title()}</span></td></tr>"
+            f"<tr><td></td><td colspan='3' style='font-size:10.5px;color:var(--mut,#8a8a94)'>"
             f"{mix}</td></tr>")
     return (
-        '<div class="oi-hist"><h2>USD &mdash; derived from the CME currency futures</h2>'
-        '<p class="oi-sub">The Dollar Index future trades on ICE, whose daily open interest '
-        'is not freely available, so USD is read as the <b>mirror image</b> of the five CME '
-        'currency futures, weighted like the Dollar Index (EUR 58%, JPY 14%, GBP 12%, CAD 9%, '
-        'CHF 4%). Euro falling with its OI rising = new euro shorts = new money <b>into</b> the '
-        'dollar. <b>Agree</b> = share of the basket where the dollar moved the same way; '
-        '<b>New money</b> = share where open interest rose. Under each day: which way the '
-        'dollar went against each currency (&uarr;/&darr;) and whether that future\'s OI rose '
-        'or fell. A proxy, not DX itself &mdash; check it against the CFTC weekly report.</p>'
+        '<div class="oi-hist"><h2>USD &mdash; direction from the CME currency futures</h2>'
+        '<p class="oi-sub">Which way the dollar moved, read as the <b>mirror image</b> of the '
+        'five CME currency futures, weighted like the Dollar Index (EUR 58%, JPY 14%, GBP 12%, '
+        'CAD 9%, CHF 4%). <b>Agree</b> = share of the basket where the dollar moved the same '
+        'way. Checked against the real Dollar Index: direction right on 93% of days. '
+        '<b>No open-interest read for USD:</b> the Dollar Index future trades on ICE, and its '
+        'open interest does not follow the CME currency futures (a derived read was right only '
+        'about half the time). For the real figure, check TradingView '
+        '<b>ICEUS:DX1!_OI+ICEUS:DX2!_OI</b> on the daily chart.</p>'
         f'<div class="oi-row"><div class="oi-nm">USD<span>{r0["date"]}</span></div>'
         f'<div class="oi-num" style="color:{"#3fbe83" if r0["usd_px_pct"] > 0 else "#ec6a5e"}">'
         f'{r0["usd_px_pct"]:+.2f}%</div>'
         f'<div class="oi-num">{r0["agree"]}%<br><span style="font-size:10.5px;'
         f'color:var(--mut,#8a8a94)">agree &middot; {strength}</span></div>'
         f'<div><span class="oi-tag {r0["cls"]}">{r0["state"]}</span>'
-        f'<div class="oi-note" style="margin-top:5px">{_esc(r0["note"])}</div></div></div>'
+        f'<div class="oi-note" style="margin-top:5px">Open interest: see TradingView '
+        f'DX1!_OI+DX2!_OI.</div></div></div>'
         "<table class='oi-tw'><thead><tr><th>Date</th><th>USD</th><th>Agree</th>"
-        "<th>New money</th><th>Read</th></tr></thead>"
+        "<th>Direction</th></tr></thead>"
         f"<tbody>{''.join(body)}</tbody></table></div>")
 
 
@@ -1508,9 +1510,8 @@ def main():
                   f"OI {r['chg']:+8,}  {r['state']}")
     for u in usd_rows(hist, prices, 1):
         print(f"  {'USD*':7} {u['date']}  px {u['usd_px_pct']:+6.2f}%  "
-              f"agree {u['agree']}%  new {u['new_share']}%  {u['state']}  (derived)")
-        reads["USD"] = {"state": u["state"]}      # strip lists only; render draws its own row
-    write_page(render(hist, state, {k: v for k, v in reads.items() if k != "USD"}, prices))
+              f"agree {u['agree']}%  {u['state']}  (direction only)")
+    write_page(render(hist, state, reads, prices))
     target = next((a for a in args if a.endswith(".html")), "dashboard.html")
     inject_strip(target, strip_block(state, reads, hist))
 
