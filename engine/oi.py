@@ -640,6 +640,98 @@ def analyse(hist, prices):
     return out
 
 
+# ---------------------------------------------------------------- USD (derived)
+# The Dollar Index future (DX) trades on ICE, whose daily OI sits behind a reCAPTCHA'd
+# click-through that forbids redistribution - so USD cannot be read directly (owner asked,
+# 23 Dec 2026). Every CME currency future IS a currency against the dollar, so the dollar's
+# read is the mirror image of theirs: euro falling with OI rising (new euro shorts) is new
+# money into the dollar. Weighted by the Dollar Index basket; the five CME currencies cover
+# ~96% of it (SEK, 4.2%, has no CME future here).
+USD_WEIGHTS = {"EUR": 57.6, "JPY": 13.6, "GBP": 11.9, "CAD": 9.1, "CHF": 3.6}
+USD_MIN_COVER = 70.0     # need at least this much of the basket on a day, or no read
+
+
+def _usd_from(parts):
+    """parts: [(ccy, weight, currency px %, currency OI chg)] for ONE day -> USD read or None."""
+    parts = [p for p in parts if p[2]]          # a zero/None price move has no direction
+    cover = sum(p[1] for p in parts)
+    if cover < USD_MIN_COVER:
+        return None
+    usd_px = sum(-w * px for _, w, px, _ in parts) / cover          # dollar = mirror image
+    dir_w = sum(w * (1 if px < 0 else -1) for _, w, px, _ in parts)  # +w where USD rose
+    if dir_w == 0:
+        return None
+    new_w = sum(w for _, w, _, chg in parts if chg > 0)              # OI rising = new money
+    key = ("up" if dir_w > 0 else "down", "up" if new_w * 2 >= cover else "down")
+    label, cls, note = STATES[key]
+    return {"usd_px_pct": round(usd_px, 3),
+            "agree": round(abs(dir_w) / cover * 100),     # % of basket agreeing on direction
+            "new_share": round(new_w / cover * 100),      # % of basket where OI rose
+            "cover": round(cover, 1), "state": label, "cls": cls, "note": note,
+            "parts": [{"ccy": c, "w": w, "px": round(px, 2), "chg": chg,
+                       "usd": "up" if px < 0 else "down"} for c, w, px, chg in parts]}
+
+
+def usd_rows(hist, prices, n=TABLE_DAYS):
+    """Derived USD read per trading day, newest first (same days as the currency tables)."""
+    by_day = {}
+    for ccy, w in USD_WEIGHTS.items():
+        for r in day_rows(hist, prices, ccy, n + 10):
+            if r["px_chg_pct"] is not None:
+                by_day.setdefault(r["date"], []).append((ccy, w, r["px_chg_pct"], r["chg"]))
+    out = []
+    for day in sorted(by_day, reverse=True):
+        rd = _usd_from(by_day[day])
+        if rd:
+            rd["date"] = day
+            out.append(rd)
+        if len(out) >= n:
+            break
+    return out
+
+
+def usd_section(hist, prices):
+    """The USD row + its last-7-days table, for the OI page."""
+    rows = usd_rows(hist, prices)
+    if not rows:
+        return ""
+    r0 = rows[0]
+    strength = ("strong" if r0["agree"] >= 80 else "mixed" if r0["agree"] < 50 else "moderate")
+    body = []
+    for r in rows:
+        mix = " &middot; ".join(
+            f"{p['ccy']} {'&uarr;' if p['usd'] == 'up' else '&darr;'}"
+            f"{'+' if p['chg'] > 0 else '&minus;'}OI" for p in r["parts"])
+        body.append(
+            f"<tr><td class='oi-day'>{_fs(_daylabel(r['date']), _daylabel(r['date'])[:6])}</td>"
+            f"<td class='{'up' if r['usd_px_pct'] > 0 else 'dn'}'>{r['usd_px_pct']:+.2f}%</td>"
+            f"<td>{r['agree']}%</td><td>{r['new_share']}%</td>"
+            f"<td class='st'><span class='oi-tag {r['cls']}'>"
+            f"{SHORT_STATE.get(r['state'], r['state'])}</span></td></tr>"
+            f"<tr><td></td><td colspan='4' style='font-size:10.5px;color:var(--mut,#8a8a94)'>"
+            f"{mix}</td></tr>")
+    return (
+        '<div class="oi-hist"><h2>USD &mdash; derived from the CME currency futures</h2>'
+        '<p class="oi-sub">The Dollar Index future trades on ICE, whose daily open interest '
+        'is not freely available, so USD is read as the <b>mirror image</b> of the five CME '
+        'currency futures, weighted like the Dollar Index (EUR 58%, JPY 14%, GBP 12%, CAD 9%, '
+        'CHF 4%). Euro falling with its OI rising = new euro shorts = new money <b>into</b> the '
+        'dollar. <b>Agree</b> = share of the basket where the dollar moved the same way; '
+        '<b>New money</b> = share where open interest rose. Under each day: which way the '
+        'dollar went against each currency (&uarr;/&darr;) and whether that future\'s OI rose '
+        'or fell. A proxy, not DX itself &mdash; check it against the CFTC weekly report.</p>'
+        f'<div class="oi-row"><div class="oi-nm">USD<span>{r0["date"]}</span></div>'
+        f'<div class="oi-num" style="color:{"#3fbe83" if r0["usd_px_pct"] > 0 else "#ec6a5e"}">'
+        f'{r0["usd_px_pct"]:+.2f}%</div>'
+        f'<div class="oi-num">{r0["agree"]}%<br><span style="font-size:10.5px;'
+        f'color:var(--mut,#8a8a94)">agree &middot; {strength}</span></div>'
+        f'<div><span class="oi-tag {r0["cls"]}">{r0["state"]}</span>'
+        f'<div class="oi-note" style="margin-top:5px">{_esc(r0["note"])}</div></div></div>'
+        "<table class='oi-tw'><thead><tr><th>Date</th><th>USD</th><th>Agree</th>"
+        "<th>New money</th><th>Read</th></tr></thead>"
+        f"<tbody>{''.join(body)}</tbody></table></div>")
+
+
 def pctile(hist, inst, field, weeks=52):
     """Percentile rank (0-100) of the latest value of `field` over ~`weeks` of trading days."""
     vals = [hist[d][inst][field] for d in sorted(hist)
@@ -1223,6 +1315,7 @@ def render(hist, state, reads, prices=None):
             'exit signal after a long run.</td></tr>'
             '</table>'
             f'<div class="oi-rows">{"".join(rows)}</div>'
+            + usd_section(hist, prices or {})
             + options_snapshot(hist)
             + history_tables(hist, prices or {})
             + options_tables(hist) +
@@ -1413,7 +1506,11 @@ def main():
         if r:
             print(f"  {inst:7} {r['date']}  px {r['px_chg_pct']:+6.2f}%  "
                   f"OI {r['chg']:+8,}  {r['state']}")
-    write_page(render(hist, state, reads, prices))
+    for u in usd_rows(hist, prices, 1):
+        print(f"  {'USD*':7} {u['date']}  px {u['usd_px_pct']:+6.2f}%  "
+              f"agree {u['agree']}%  new {u['new_share']}%  {u['state']}  (derived)")
+        reads["USD"] = {"state": u["state"]}      # strip lists only; render draws its own row
+    write_page(render(hist, state, {k: v for k, v in reads.items() if k != "USD"}, prices))
     target = next((a for a in args if a.endswith(".html")), "dashboard.html")
     inject_strip(target, strip_block(state, reads, hist))
 
