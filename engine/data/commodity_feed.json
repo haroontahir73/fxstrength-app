@@ -1,5 +1,61 @@
 [
  {
+  "when": "23 Dec 09:04 UTC",
+  "iso": "2026-12-23T09:04:41.479606+00:00",
+  "cat": "geo_deescalation",
+  "title": "OIL STRONG SHORT | GEOPOLITICS - calming down",
+  "body": "\ud83d\udd4a GEOPOLITICS \u2014 calming down\n\nRussia mounts ferocious attack on Kyiv a day before ceasefire - www.thenationalnews.com  (www.thenationalnews.com)\n\nWHY: Traders had pushed prices up because they were scared. Now the fear is easing, so that extra price comes back off.\n\nGOLD   \u2192    no clean read - measured both ways - fear-out vs yields-down cancel\nSILVER \u2192    no clean read - same, no reliable direction\nOIL    \u2193\u2193\u2193  STRONG \u2014 go hunt shorts - supply worry gone, barrels flow again\n        [some evidence - right 51% of 113 past cases]\n\nNOW  Gold 3,622 (+0.4%)   Silver 41.48 (+1.2%)   WTI 82.46 (-2.2%)   DXY 106.27 (+0.1%)   US10Y 5.01 (+0.6%)\n\nFLIP: these deals break \u2014 one broken truce and it all goes back on",
+  "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOVUNaS1lwbml5QWhpRGY0cHI0Sm1XVmwtWjlHUlZnb1M0a0pRS2QyUTFSVzlsblJCbVY1Mzl5QWwzN1NNWDVFUGItUEc3X1Q5b3gxbkhBekRBY0NxZlpWWVZHSW92ZjBsUWhaZDBqOXdld1BjN1FZelU3V2U1aC1qbk9tXzJSSnB0Zk1qSkdXME00bW03MndYRnB1N2Jkc0RnNFFyZFo5LTFvbUQ2eUZyM2NWb0J3QVpC?oc=5",
+  "talk": false,
+  "pushed": true,
+  "queued_for_retry": false,
+  "push_error": "",
+  "px": {
+   "Gold": 3621.7,
+   "Silver": 41.475,
+   "WTI": 82.46
+  },
+  "parts": {
+   "emoji": "\ud83d\udd4a",
+   "label": "GEOPOLITICS \u2014 calming down",
+   "headline": "Russia mounts ferocious attack on Kyiv a day before ceasefire - www.thenationalnews.com",
+   "src": "www.thenationalnews.com",
+   "why": "Traders had pushed prices up because they were scared. Now the fear is easing, so that extra price comes back off.",
+   "leans": [
+    {
+     "label": "GOLD",
+     "arrow": "\u2192",
+     "dir": "flat",
+     "strength": 0,
+     "call": "no clean read",
+     "reason": "measured both ways - fear-out vs yields-down cancel",
+     "record": ""
+    },
+    {
+     "label": "SILVER",
+     "arrow": "\u2192",
+     "dir": "flat",
+     "strength": 0,
+     "call": "no clean read",
+     "reason": "same, no reliable direction",
+     "record": ""
+    },
+    {
+     "label": "OIL",
+     "arrow": "\u2193\u2193\u2193",
+     "dir": "down",
+     "strength": 3,
+     "call": "STRONG \u2014 go hunt shorts",
+     "reason": "supply worry gone, barrels flow again",
+     "record": "some evidence - right 51% of 113 past cases"
+    }
+   ],
+   "snap": "NOW  Gold 3,622 (+0.4%)   Silver 41.48 (+1.2%)   WTI 82.46 (-2.2%)   DXY 106.27 (+0.1%)   US10Y 5.01 (+0.6%)",
+   "reality": "",
+   "flip": "these deals break \u2014 one broken truce and it all goes back on"
+  }
+ },
+ {
   "when": "23 Dec 08:21 UTC",
   "iso": "2026-12-23T08:21:45.662344+00:00",
   "cat": "oil_supply_tight",
@@ -3301,62 +3357,6 @@
    "snap": "NOW  Gold 3,678 (-1.5%)   Silver 43.14 (-0.4%)   WTI 80.69 (-1.0%)   DXY 106.44 (+0.4%)   US10Y 4.98 (+0.2%)",
    "reality": "",
    "flip": "if the disruption turns out to be small or short, it fades within days"
-  }
- },
- {
-  "when": "20 Dec 19:43 UTC",
-  "iso": "2026-12-20T19:43:44.442122+00:00",
-  "cat": "geo_escalation",
-  "title": "OIL STRONG LONG | GEOPOLITICS - escalation",
-  "body": "\ud83d\udea8 GEOPOLITICS \u2014 escalation\n\nUkraine Ballistic Missile Attack on Moscow: Russia Claims S-200 - ClashReport  (ClashReport)\n\nWHY: War scares people into buying safety, and it threatens the supply of oil coming out of the region.\n\nGOLD   \u2191    mild long bias - the classic panic buy\n        [often right (61% of 83) but the move is tiny]\nSILVER \u2192    no clean read - no measurable edge - it is half an industrial metal\nOIL    \u2191\u2191\u2191  STRONG \u2014 go hunt longs - supply at risk = price up fast\n        [CONFIDENT - right 63% of 83 past cases]\n\nNOW  Gold 3,678 (-1.5%)   Silver 43.14 (-0.4%)   WTI 80.69 (-1.0%)   DXY 106.44 (+0.4%)   US10Y 4.98 (+0.2%)\n^ MARKETS ARE SHUT - that is the last close, not a live price. Expect a gap in this direction when they reopen Sunday 22:00 UTC.\n\nFLIP: any hint of a ceasefire and the whole premium comes straight out",
-  "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOcU9fS1Fwc0VhX2J4bWhNclNHZHlVd2VyOHVrTHNXcmFHMTc4bFhHMnBiSGIySHItY0VQUzJZZ1VUQWlfal9UZFRreUdCZjlHWEhEOUpmRzJrT2x4eElwbzNGU3lIcHU4dnNRZnBPVHpVekk5dzFSOVdYZ2czVmotNFZBdFJyNVZnMTBFblFwVGw1Vi1oeWJFVFhjaGZfMmpZRFV5V0N3NVRfSUlpc1M1c1dqYkt5dGxxUWdXUWxGYWw?oc=5",
-  "talk": false,
-  "pushed": true,
-  "queued_for_retry": false,
-  "push_error": "",
-  "px": {
-   "Gold": 3677.9,
-   "Silver": 43.139,
-   "WTI": 80.69
-  },
-  "parts": {
-   "emoji": "\ud83d\udea8",
-   "label": "GEOPOLITICS \u2014 escalation",
-   "headline": "Ukraine Ballistic Missile Attack on Moscow: Russia Claims S-200 - ClashReport",
-   "src": "ClashReport",
-   "why": "War scares people into buying safety, and it threatens the supply of oil coming out of the region.",
-   "leans": [
-    {
-     "label": "GOLD",
-     "arrow": "\u2191",
-     "dir": "up",
-     "strength": 1,
-     "call": "mild long bias",
-     "reason": "the classic panic buy",
-     "record": "often right (61% of 83) but the move is tiny"
-    },
-    {
-     "label": "SILVER",
-     "arrow": "\u2192",
-     "dir": "flat",
-     "strength": 0,
-     "call": "no clean read",
-     "reason": "no measurable edge - it is half an industrial metal",
-     "record": ""
-    },
-    {
-     "label": "OIL",
-     "arrow": "\u2191\u2191\u2191",
-     "dir": "up",
-     "strength": 3,
-     "call": "STRONG \u2014 go hunt longs",
-     "reason": "supply at risk = price up fast",
-     "record": "CONFIDENT - right 63% of 83 past cases"
-    }
-   ],
-   "snap": "NOW  Gold 3,678 (-1.5%)   Silver 43.14 (-0.4%)   WTI 80.69 (-1.0%)   DXY 106.44 (+0.4%)   US10Y 4.98 (+0.2%)",
-   "reality": "",
-   "flip": "any hint of a ceasefire and the whole premium comes straight out"
   }
  }
 ]
