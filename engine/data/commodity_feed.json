@@ -1,5 +1,61 @@
 [
  {
+  "when": "23 Dec 23:00 UTC",
+  "iso": "2026-12-23T23:00:28.314251+00:00",
+  "cat": "oil_supply_loose",
+  "title": "OIL STRONG SHORT | OIL - more barrels coming",
+  "body": "\ud83d\udee2 OIL \u2014 more barrels coming\n\n$320 Billion LNG Investment Boom Revives Oversupply Fears\n\nWHY: More supply than the market expected. Too much oil chasing the same buyers means a lower price.\n\nGOLD   \u2192    no clean read - no direct link\nSILVER \u2192    no clean read - no direct link\nOIL    \u2193\u2193\u2193  STRONG \u2014 go hunt shorts - extra barrels push the price down\n        [NOT TESTED - no history to judge this on]\n\nNOW  Gold 3,641 (+0.9%)   Silver 42.29 (+3.2%)   WTI 81.18 (-3.7%)   DXY 106.34 (+0.2%)   US10Y 5.03 (+0.4%)\n\nFLIP: OPEC often says more than it actually pumps \u2014 watch the real exports",
+  "link": "https://oilprice.com/Energy/Natural-Gas/320-Billion-LNG-Investment-Boom-Revives-Oversupply-Fears.html",
+  "talk": false,
+  "pushed": true,
+  "queued_for_retry": false,
+  "push_error": "",
+  "px": {
+   "Gold": 3641.4,
+   "Silver": 42.29,
+   "WTI": 81.18
+  },
+  "parts": {
+   "emoji": "\ud83d\udee2",
+   "label": "OIL \u2014 more barrels coming",
+   "headline": "$320 Billion LNG Investment Boom Revives Oversupply Fears",
+   "src": "",
+   "why": "More supply than the market expected. Too much oil chasing the same buyers means a lower price.",
+   "leans": [
+    {
+     "label": "GOLD",
+     "arrow": "\u2192",
+     "dir": "flat",
+     "strength": 0,
+     "call": "no clean read",
+     "reason": "no direct link",
+     "record": ""
+    },
+    {
+     "label": "SILVER",
+     "arrow": "\u2192",
+     "dir": "flat",
+     "strength": 0,
+     "call": "no clean read",
+     "reason": "no direct link",
+     "record": ""
+    },
+    {
+     "label": "OIL",
+     "arrow": "\u2193\u2193\u2193",
+     "dir": "down",
+     "strength": 3,
+     "call": "STRONG \u2014 go hunt shorts",
+     "reason": "extra barrels push the price down",
+     "record": "NOT TESTED - no history to judge this on"
+    }
+   ],
+   "snap": "NOW  Gold 3,641 (+0.9%)   Silver 42.29 (+3.2%)   WTI 81.18 (-3.7%)   DXY 106.34 (+0.2%)   US10Y 5.03 (+0.4%)",
+   "reality": "",
+   "flip": "OPEC often says more than it actually pumps \u2014 watch the real exports"
+  }
+ },
+ {
   "when": "23 Dec 20:47 UTC",
   "iso": "2026-12-23T20:47:43.460572+00:00",
   "cat": "rates_up",
@@ -3301,62 +3357,6 @@
    "snap": "NOW  Gold 3,630 (-1.3%)   Silver 42.17 (-1.3%)   WTI 81.58 (+0.4%)   DXY 106.18 (-0.1%)   US10Y 5.01 (+0.6%)",
    "reality": "",
    "flip": "if the disruption turns out to be small or short, it fades within days"
-  }
- },
- {
-  "when": "21 Dec 18:56 UTC",
-  "iso": "2026-12-21T18:56:41.065842+00:00",
-  "cat": "geo_escalation",
-  "title": "OIL STRONG LONG | GEOPOLITICS - escalation",
-  "body": "\ud83d\udea8 GEOPOLITICS \u2014 escalation\n\nNetanyahu says attack on Iran scrapped, successor's party calls him liar - A News  (A News)\n\nWHY: War scares people into buying safety, and it threatens the supply of oil coming out of the region.\n\nGOLD   \u2191    mild long bias - the classic panic buy\n        [often right (61% of 83) but the move is tiny]\nSILVER \u2192    no clean read - no measurable edge - it is half an industrial metal\nOIL    \u2191\u2191\u2191  STRONG \u2014 go hunt longs - supply at risk = price up fast\n        [CONFIDENT - right 63% of 83 past cases]\n\nNOW  Gold 3,642 (-1.0%)   Silver 42.40 (-0.8%)   WTI 81.53 (+0.3%)   DXY 106.15 (-0.1%)   US10Y 5.02 (+0.7%)\n\nFLIP: any hint of a ceasefire and the whole premium comes straight out",
-  "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOS252QlRGcFRwOThEUDdOSEVpWEktOS1yR3J5NlkwZGF2TkZLV0RCUEdOMTcyc1RlYkl3RFhIdzdid0RQcTlUdjI3Mno3UlAyZTRzc0RWV1JUekJSWkUzZ2poTU1yNWd1QlRJc3E2UGdyVDR0STc3VE5GR1I3SFA4MlZYU29XTW54c3NVSU1zZm5BcndYQ045SXZxMFpGWkxJeFh3Qm5reHExZHY3MHEzSU130gG3AUFVX3lxTE9FSnJxdm1sT0FrYnRubV85bnpBZEpCdXNOX2M2RXFzb0ljOG9rZ2pKbnJrcXFWb3FuRXZQbVJ5SVJMUnVZMmM2RFd6SkFlVjc1bEsxbDl0b1NEZmFWOElRSmFvNmw4cnRPN1JNRlI1bGNTNWpkVDV4QmtxbTBqSFV2cW11bC1KdEU0OGNoVkk5VWctNUl6b21xek5hZ1dlMkhES2YwdWg5eVVKekhVN05XOElwajRSSQ?oc=5",
-  "talk": false,
-  "pushed": true,
-  "queued_for_retry": false,
-  "push_error": "",
-  "px": {
-   "Gold": 3641.7,
-   "Silver": 42.4,
-   "WTI": 81.53
-  },
-  "parts": {
-   "emoji": "\ud83d\udea8",
-   "label": "GEOPOLITICS \u2014 escalation",
-   "headline": "Netanyahu says attack on Iran scrapped, successor's party calls him liar - A News",
-   "src": "A News",
-   "why": "War scares people into buying safety, and it threatens the supply of oil coming out of the region.",
-   "leans": [
-    {
-     "label": "GOLD",
-     "arrow": "\u2191",
-     "dir": "up",
-     "strength": 1,
-     "call": "mild long bias",
-     "reason": "the classic panic buy",
-     "record": "often right (61% of 83) but the move is tiny"
-    },
-    {
-     "label": "SILVER",
-     "arrow": "\u2192",
-     "dir": "flat",
-     "strength": 0,
-     "call": "no clean read",
-     "reason": "no measurable edge - it is half an industrial metal",
-     "record": ""
-    },
-    {
-     "label": "OIL",
-     "arrow": "\u2191\u2191\u2191",
-     "dir": "up",
-     "strength": 3,
-     "call": "STRONG \u2014 go hunt longs",
-     "reason": "supply at risk = price up fast",
-     "record": "CONFIDENT - right 63% of 83 past cases"
-    }
-   ],
-   "snap": "NOW  Gold 3,642 (-1.0%)   Silver 42.40 (-0.8%)   WTI 81.53 (+0.3%)   DXY 106.15 (-0.1%)   US10Y 5.02 (+0.7%)",
-   "reality": "",
-   "flip": "any hint of a ceasefire and the whole premium comes straight out"
   }
  }
 ]
