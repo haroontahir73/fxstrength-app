@@ -1,5 +1,61 @@
 [
  {
+  "when": "24 Dec 09:08 UTC",
+  "iso": "2026-12-24T09:08:58.208226+00:00",
+  "cat": "rates_down",
+  "title": "SILVER STRONG LONG | FED - leaning toward rate cuts",
+  "body": "\ud83d\udcb8 FED \u2014 leaning toward rate cuts\n\nFed Chair Warsh asserts Fed\u2019s independence from Trump\u2019s rate cut pressure - Crypto Briefing  (Crypto Briefing)\n\nWHY: Lower US rates mean cash pays you less, so holding gold costs you nothing in lost interest. The dollar usually weakens too, and everything priced in dollars gets cheaper for the rest of the world.\n\nGOLD   \u2191    mild long bias - cheaper money is gold's best friend (eased by self-check)\n        [NOT TESTED - no history to judge this on]\nSILVER \u2191\u2191\u2191  STRONG \u2014 go hunt longs - follows gold up, only harder\n        [NOT TESTED - no history to judge this on]\nOIL    \u2191    mild long bias - weaker dollar + a bit more growth\n        [NOT TESTED - no history to judge this on]\n\nNOW  Gold 3,671 (+1.4%)   Silver 42.85 (+3.4%)   WTI 80.98 (-0.4%)   DXY 106.34 (-0.0%)   US10Y 5.03 (+0.3%)\n\nFLIP: a hot inflation print would kill the cut hopes",
+  "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQRThZYTlEc3NZOExxeXBlVmxOSG5CSllHTktzYVN1dnY2cVdydDEtT212ekdGdDlLWnc2XzdRa3FxUTN1V2VWYUhNeDFSVU00eEFJUnRLNG9IUTMtTW1xRjdlNWx5dTlVbnR3c1pwVjF5OUotdFM0amVoTUZsVWNYTVdHaFcxRVpydUt4U1RraGhITmRzMFRJYVBMbzAwRUgw?oc=5",
+  "talk": false,
+  "pushed": true,
+  "queued_for_retry": false,
+  "push_error": "",
+  "px": {
+   "Gold": 3671.0,
+   "Silver": 42.85,
+   "WTI": 80.98
+  },
+  "parts": {
+   "emoji": "\ud83d\udcb8",
+   "label": "FED \u2014 leaning toward rate cuts",
+   "headline": "Fed Chair Warsh asserts Fed\u2019s independence from Trump\u2019s rate cut pressure - Crypto Briefing",
+   "src": "Crypto Briefing",
+   "why": "Lower US rates mean cash pays you less, so holding gold costs you nothing in lost interest. The dollar usually weakens too, and everything priced in dollars gets cheaper for the rest of the world.",
+   "leans": [
+    {
+     "label": "GOLD",
+     "arrow": "\u2191",
+     "dir": "up",
+     "strength": 1,
+     "call": "mild long bias",
+     "reason": "cheaper money is gold's best friend (eased by self-check)",
+     "record": "NOT TESTED - no history to judge this on"
+    },
+    {
+     "label": "SILVER",
+     "arrow": "\u2191\u2191\u2191",
+     "dir": "up",
+     "strength": 3,
+     "call": "STRONG \u2014 go hunt longs",
+     "reason": "follows gold up, only harder",
+     "record": "NOT TESTED - no history to judge this on"
+    },
+    {
+     "label": "OIL",
+     "arrow": "\u2191",
+     "dir": "up",
+     "strength": 1,
+     "call": "mild long bias",
+     "reason": "weaker dollar + a bit more growth",
+     "record": "NOT TESTED - no history to judge this on"
+    }
+   ],
+   "snap": "NOW  Gold 3,671 (+1.4%)   Silver 42.85 (+3.4%)   WTI 80.98 (-0.4%)   DXY 106.34 (-0.0%)   US10Y 5.03 (+0.3%)",
+   "reality": "",
+   "flip": "a hot inflation print would kill the cut hopes"
+  }
+ },
+ {
   "when": "24 Dec 08:25 UTC",
   "iso": "2026-12-24T08:25:21.929473+00:00",
   "cat": "oil_supply_tight",
@@ -3301,62 +3357,6 @@
    "snap": "NOW  Gold 3,612 (-0.6%)   Silver 41.70 (-0.5%)   WTI 81.58 (-0.4%)   DXY 106.25 (+0.1%)   US10Y 5.01 (+0.6%)",
    "reality": "",
    "flip": "a weak US jobs or inflation number takes this straight back off"
-  }
- },
- {
-  "when": "22 Dec 04:06 UTC",
-  "iso": "2026-12-22T04:06:33.684973+00:00",
-  "cat": "oil_supply_loose",
-  "title": "TALK | OIL SHORT | OIL - more barrels coming",
-  "body": "\ud83d\udee2 OIL \u2014 more barrels coming\n\nOil prices may defy supply glut as gold, silver face Fed rate pressure - Khaleej Times  (Khaleej Times)\n\n^ This is TALK, not something that has happened yet. Conviction cut one notch.\n\nWHY: More supply than the market expected. Too much oil chasing the same buyers means a lower price.\n\nGOLD   \u2192    no clean read - no direct link\nSILVER \u2192    no clean read - no direct link\nOIL    \u2193\u2193   look for shorts - extra barrels push the price down (talk, not action yet)\n        [NOT TESTED - no history to judge this on]\n\nNOW  Gold 3,628 (-0.2%)   Silver 41.91 (-0.0%)   WTI 81.23 (-0.9%)   DXY 106.26 (+0.1%)   US10Y 5.01 (+0.6%)\n\nFLIP: OPEC often says more than it actually pumps \u2014 watch the real exports",
-  "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPSlRXa3BJeFQxeC0wbFJEQkRRUF9IY3k5dkNLU21SMDZJOXdudU1VaEVxNUhaVWJIVWxsLXRwZWZNWFhEN3hhNHE1RHZGdVNheENTQ3RvZFRtNkViTGptWGJ6Tl9iTDlxdXNCNVdrZkhnaWhKSGtKMFl4bmMtak5wM1VQQ1RhZlhzWGI1VU9mUS1tWGVTbkdNRVkta1g2Wm50Z0pjcnk4U3puanPSAbMBQVVfeXFMTmFJTEZHTXMtNURzaVdXamV1S29oT1l1Yzhla3plRVdCVHYzRmR1cU1RT29lX3I4X2lVLXJoM1pmVl9rU0pnTHRjSkVOcGtUVmExQWgtTzdUZFM4cVQxUHNYMzRvYklsT3dKQTh6WVNqdUlmcGFRM3FyMXdQYjd5dEwzbXBCbVBwWXlBT2hwemY3cDBGX28zWHVMaEd2eGdhZFZxbHlZYWtnbDNGTUI5TmdkMVk?oc=5",
-  "talk": true,
-  "pushed": true,
-  "queued_for_retry": false,
-  "push_error": "",
-  "px": {
-   "Gold": 3627.9,
-   "Silver": 41.905,
-   "WTI": 81.23
-  },
-  "parts": {
-   "emoji": "\ud83d\udee2",
-   "label": "OIL \u2014 more barrels coming",
-   "headline": "Oil prices may defy supply glut as gold, silver face Fed rate pressure - Khaleej Times",
-   "src": "Khaleej Times",
-   "why": "More supply than the market expected. Too much oil chasing the same buyers means a lower price.",
-   "leans": [
-    {
-     "label": "GOLD",
-     "arrow": "\u2192",
-     "dir": "flat",
-     "strength": 0,
-     "call": "no clean read",
-     "reason": "no direct link",
-     "record": ""
-    },
-    {
-     "label": "SILVER",
-     "arrow": "\u2192",
-     "dir": "flat",
-     "strength": 0,
-     "call": "no clean read",
-     "reason": "no direct link",
-     "record": ""
-    },
-    {
-     "label": "OIL",
-     "arrow": "\u2193\u2193",
-     "dir": "down",
-     "strength": 2,
-     "call": "look for shorts",
-     "reason": "extra barrels push the price down (talk, not action yet)",
-     "record": "NOT TESTED - no history to judge this on"
-    }
-   ],
-   "snap": "NOW  Gold 3,628 (-0.2%)   Silver 41.91 (-0.0%)   WTI 81.23 (-0.9%)   DXY 106.26 (+0.1%)   US10Y 5.01 (+0.6%)",
-   "reality": "",
-   "flip": "OPEC often says more than it actually pumps \u2014 watch the real exports"
   }
  }
 ]
