@@ -1,5 +1,61 @@
 [
  {
+  "when": "24 Dec 01:18 UTC",
+  "iso": "2026-12-24T01:18:55.466797+00:00",
+  "cat": "geo_escalation",
+  "title": "OIL STRONG LONG | GEOPOLITICS - escalation",
+  "body": "\ud83d\udea8 GEOPOLITICS \u2014 escalation\n\nReport: US blockade brings Iran's oil exports to a near standstill - Israel National News  (Israel National News)\n\nWHY: War scares people into buying safety, and it threatens the supply of oil coming out of the region.\n\nGOLD   \u2191    mild long bias - the classic panic buy\n        [often right (61% of 83) but the move is tiny]\nSILVER \u2192    no clean read - no measurable edge - it is half an industrial metal\nOIL    \u2191\u2191\u2191  STRONG \u2014 go hunt longs - supply at risk = price up fast\n        [CONFIDENT - right 63% of 83 past cases]\n\nNOW  Gold 3,628 (+0.3%)   Silver 42.09 (+1.5%)   WTI 81.17 (-0.1%)   DXY 106.32 (+0.2%)   US10Y 5.03 (+0.3%)\n\nFLIP: any hint of a ceasefire and the whole premium comes straight out",
+  "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1XdmpHY3FYcTJuaWt5WTBtTGg5T0h2N3JLVHBzVFZ0WE82WnN2YTJabUhIZ0dWVlNrejhMSzg5eFhRTnVBVXphUExIa3o2YVdDNnkySUhPRVhydw?oc=5",
+  "talk": false,
+  "pushed": true,
+  "queued_for_retry": false,
+  "push_error": "",
+  "px": {
+   "Gold": 3627.8,
+   "Silver": 42.085,
+   "WTI": 81.17
+  },
+  "parts": {
+   "emoji": "\ud83d\udea8",
+   "label": "GEOPOLITICS \u2014 escalation",
+   "headline": "Report: US blockade brings Iran's oil exports to a near standstill - Israel National News",
+   "src": "Israel National News",
+   "why": "War scares people into buying safety, and it threatens the supply of oil coming out of the region.",
+   "leans": [
+    {
+     "label": "GOLD",
+     "arrow": "\u2191",
+     "dir": "up",
+     "strength": 1,
+     "call": "mild long bias",
+     "reason": "the classic panic buy",
+     "record": "often right (61% of 83) but the move is tiny"
+    },
+    {
+     "label": "SILVER",
+     "arrow": "\u2192",
+     "dir": "flat",
+     "strength": 0,
+     "call": "no clean read",
+     "reason": "no measurable edge - it is half an industrial metal",
+     "record": ""
+    },
+    {
+     "label": "OIL",
+     "arrow": "\u2191\u2191\u2191",
+     "dir": "up",
+     "strength": 3,
+     "call": "STRONG \u2014 go hunt longs",
+     "reason": "supply at risk = price up fast",
+     "record": "CONFIDENT - right 63% of 83 past cases"
+    }
+   ],
+   "snap": "NOW  Gold 3,628 (+0.3%)   Silver 42.09 (+1.5%)   WTI 81.17 (-0.1%)   DXY 106.32 (+0.2%)   US10Y 5.03 (+0.3%)",
+   "reality": "",
+   "flip": "any hint of a ceasefire and the whole premium comes straight out"
+  }
+ },
+ {
   "when": "23 Dec 23:53 UTC",
   "iso": "2026-12-23T23:53:08.647400+00:00",
   "cat": "rates_up",
@@ -3301,62 +3357,6 @@
    "snap": "NOW  Gold 3,635 (-1.2%)   Silver 42.28 (-1.1%)   WTI 81.81 (+0.7%)   DXY 106.14 (-0.1%)   US10Y 5.01 (+0.6%)",
    "reality": "",
    "flip": "any hint of a ceasefire and the whole premium comes straight out"
-  }
- },
- {
-  "when": "21 Dec 21:56 UTC",
-  "iso": "2026-12-21T21:56:09.085489+00:00",
-  "cat": "oil_supply_tight",
-  "title": "OIL STRONG LONG | OIL - supply getting tighter",
-  "body": "\ud83d\udee2 OIL \u2014 supply getting tighter\n\nSecretary of State Marco Rubio Says US Is Not Closer to Ending Iran War as Tanker Attacks Hit Strait of Hormuz - Military.com  (Military.com)\n\nWHY: Fewer barrels reaching the market than people expected. Buyers chase what is left, so the price goes up.\n\nGOLD   \u2192    no clean read - the inflation-hedge step does not hold up in the data\nSILVER \u2192    no clean read - measured against the call\nOIL    \u2191\u2191\u2191  STRONG \u2014 go hunt longs - the direct hit\n        [CONFIDENT - right 63% of 54 past cases]\n\nNOW  Gold 3,634 (-1.2%)   Silver 42.23 (-1.2%)   WTI 81.83 (+0.7%)   DXY 106.19 (-0.1%)   US10Y 5.01 (+0.6%)\n\nFLIP: if the disruption turns out to be small or short, it fades within days",
-  "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNODFQNkV6LWZBOXdjMVh6LWRYYkVSd3p1S3E1SkFaQWhMdVBacjVUMHRPU3lSemNydGFuaHdTN0VNcXVqaWVLYUFnSmtlVWRfbVlVeE5sSXVobGRjR1lPRHJnTDRSdEY5Y2Q2dm1TMlBuZjlocTZpVHFxdDZNNE5SZXBmLVAwU29HYTRYa1ZWV2Q4RUNhRmpBR3FBdFdJdm9Ud09tWTBDSGhXdm01QmtrYWp6Y2tzdw?oc=5",
-  "talk": false,
-  "pushed": true,
-  "queued_for_retry": false,
-  "push_error": "",
-  "px": {
-   "Gold": 3633.7,
-   "Silver": 42.235,
-   "WTI": 81.83
-  },
-  "parts": {
-   "emoji": "\ud83d\udee2",
-   "label": "OIL \u2014 supply getting tighter",
-   "headline": "Secretary of State Marco Rubio Says US Is Not Closer to Ending Iran War as Tanker Attacks Hit Strait of Hormuz - Military.com",
-   "src": "Military.com",
-   "why": "Fewer barrels reaching the market than people expected. Buyers chase what is left, so the price goes up.",
-   "leans": [
-    {
-     "label": "GOLD",
-     "arrow": "\u2192",
-     "dir": "flat",
-     "strength": 0,
-     "call": "no clean read",
-     "reason": "the inflation-hedge step does not hold up in the data",
-     "record": ""
-    },
-    {
-     "label": "SILVER",
-     "arrow": "\u2192",
-     "dir": "flat",
-     "strength": 0,
-     "call": "no clean read",
-     "reason": "measured against the call",
-     "record": ""
-    },
-    {
-     "label": "OIL",
-     "arrow": "\u2191\u2191\u2191",
-     "dir": "up",
-     "strength": 3,
-     "call": "STRONG \u2014 go hunt longs",
-     "reason": "the direct hit",
-     "record": "CONFIDENT - right 63% of 54 past cases"
-    }
-   ],
-   "snap": "NOW  Gold 3,634 (-1.2%)   Silver 42.23 (-1.2%)   WTI 81.83 (+0.7%)   DXY 106.19 (-0.1%)   US10Y 5.01 (+0.6%)",
-   "reality": "",
-   "flip": "if the disruption turns out to be small or short, it fades within days"
   }
  }
 ]
