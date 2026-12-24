@@ -1,5 +1,61 @@
 [
  {
+  "when": "24 Dec 08:25 UTC",
+  "iso": "2026-12-24T08:25:21.929473+00:00",
+  "cat": "oil_supply_tight",
+  "title": "OIL STRONG LONG | OIL - supply getting tighter",
+  "body": "\ud83d\udee2 OIL \u2014 supply getting tighter\n\nIran says 4 more oil tankers caught fire after striking sea mines near Strait of Hormuz - Middle East Monitor  (Middle East Monitor)\n\nWHY: Fewer barrels reaching the market than people expected. Buyers chase what is left, so the price goes up.\n\nGOLD   \u2192    no clean read - the inflation-hedge step does not hold up in the data\nSILVER \u2192    no clean read - measured against the call\nOIL    \u2191\u2191\u2191  STRONG \u2014 go hunt longs - the direct hit\n        [CONFIDENT - right 63% of 54 past cases]\n\nNOW  Gold 3,668 (+1.4%)   Silver 42.74 (+3.1%)   WTI 80.82 (-0.6%)   DXY 106.29 (-0.1%)   US10Y 5.03 (+0.3%)\n\nFLIP: if the disruption turns out to be small or short, it fades within days",
+  "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOREgxX1dxZzNXbnZUSDlLanVrRTBzTlFjMi1xdVdHQ19IWi1yY1QxWVJockQ4QlQxUWpGT3F6cmV1c2NDelp4TGpHT1RYbTQ4WFRaWk9NVnZMZmtDdkVCVDFEeEVaYTdKNnM3Y2pyTFgzWjNpcGlWN3dINkhDcEFjeFp2Y1JOb0RVNGlXd09qcjM1VDBvZUlOYl9wdkFlanY2ZXdvcnB4Zm9PSjhuTEFVUFBRWHdnZVpHNmdVd05KVjUtcGtjVlJsdWctVdIB0AFBVV95cUxQRzJUcU5KWWMxVlVlSEI2YnJhOHg4elhZTklpUFVUVkhxRHZidzAyZXp5LXR1X1JXODJNQU1OUFpicVFlSWQ4bFNELTBBeWNELUJwWXNrV21XTk1PQkxQNlh4Y3FjVjN4MVFsT0VsTUt4N1IwVVhnWDVQREhwYURBYTZFR1NhWXk3RUUteF9vVDB2Sm9tSFFpRnhvTVVocHhURHE1N29mM2JJU3E0b3A5Um5xdTZ0TnZhQmtZelNfanNpT1VPU0lveHpyLVlkWjRJ?oc=5",
+  "talk": false,
+  "pushed": true,
+  "queued_for_retry": false,
+  "push_error": "",
+  "px": {
+   "Gold": 3667.9,
+   "Silver": 42.745,
+   "WTI": 80.82
+  },
+  "parts": {
+   "emoji": "\ud83d\udee2",
+   "label": "OIL \u2014 supply getting tighter",
+   "headline": "Iran says 4 more oil tankers caught fire after striking sea mines near Strait of Hormuz - Middle East Monitor",
+   "src": "Middle East Monitor",
+   "why": "Fewer barrels reaching the market than people expected. Buyers chase what is left, so the price goes up.",
+   "leans": [
+    {
+     "label": "GOLD",
+     "arrow": "\u2192",
+     "dir": "flat",
+     "strength": 0,
+     "call": "no clean read",
+     "reason": "the inflation-hedge step does not hold up in the data",
+     "record": ""
+    },
+    {
+     "label": "SILVER",
+     "arrow": "\u2192",
+     "dir": "flat",
+     "strength": 0,
+     "call": "no clean read",
+     "reason": "measured against the call",
+     "record": ""
+    },
+    {
+     "label": "OIL",
+     "arrow": "\u2191\u2191\u2191",
+     "dir": "up",
+     "strength": 3,
+     "call": "STRONG \u2014 go hunt longs",
+     "reason": "the direct hit",
+     "record": "CONFIDENT - right 63% of 54 past cases"
+    }
+   ],
+   "snap": "NOW  Gold 3,668 (+1.4%)   Silver 42.74 (+3.1%)   WTI 80.82 (-0.6%)   DXY 106.29 (-0.1%)   US10Y 5.03 (+0.3%)",
+   "reality": "",
+   "flip": "if the disruption turns out to be small or short, it fades within days"
+  }
+ },
+ {
   "when": "24 Dec 08:18 UTC",
   "iso": "2026-12-24T08:18:49.149639+00:00",
   "cat": "rates_up",
@@ -3301,62 +3357,6 @@
    "snap": "NOW  Gold 3,628 (-0.2%)   Silver 41.91 (-0.0%)   WTI 81.23 (-0.9%)   DXY 106.26 (+0.1%)   US10Y 5.01 (+0.6%)",
    "reality": "",
    "flip": "OPEC often says more than it actually pumps \u2014 watch the real exports"
-  }
- },
- {
-  "when": "22 Dec 03:18 UTC",
-  "iso": "2026-12-22T03:18:01.906779+00:00",
-  "cat": "geo_escalation",
-  "title": "OIL STRONG LONG | GEOPOLITICS - escalation",
-  "body": "\ud83d\udea8 GEOPOLITICS \u2014 escalation\n\nKuwait responds to missile and drone attack as Iran targets US Patriot system - South China Morning Post  (South China Morning Post)\n\nWHY: War scares people into buying safety, and it threatens the supply of oil coming out of the region.\n\nGOLD   \u2191    mild long bias - the classic panic buy\n        [often right (61% of 83) but the move is tiny]\nSILVER \u2192    no clean read - no measurable edge - it is half an industrial metal\nOIL    \u2191\u2191\u2191  STRONG \u2014 go hunt longs - supply at risk = price up fast\n        [CONFIDENT - right 63% of 83 past cases]\n\nNOW  Gold 3,631 (-0.1%)   Silver 42.05 (+0.3%)   WTI 81.51 (-0.5%)   DXY 106.28 (+0.1%)   US10Y 5.01 (+0.6%)\n\nFLIP: any hint of a ceasefire and the whole premium comes straight out",
-  "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOeXVjR2NuS29tR1BHdzlVQkN0aVU3YnB5Z2ZaY2d4U3pVNTJpVW9WaHU5ZXpMNVdLSjFrWnVTNDl6dTdNQV95TXBlVjRxMVFQRzZhTWZDOW5QVTAxeHZ2ZkpUMm9YTjNkc1N2c0txS29EamNVemNJQkUwMEZYOUJPc1B4TGpJWTE4Zzg1TXNFaVpkQy14NnV5RDVIX0pGSi1naVBnT0dXYTBNOER2S3BvNkMxVk1xX3laM2hrS0sydk5ZbDFpYjBUWDV2UdIBywFBVV95cUxPcm50Y1N3NVlGby1PbmhmZW5IU0ZjSXplOTFYWG9LRm8zdFc5ajRRcmV3enVzLXNHV0Rqd1lEN0dObjV0WUhFSC1jb0xHS01JckFESjZUZDlaVjBnRndXWGtLNG02akl0eU5teVBOQ1VYd3hEb2daTlhuM05jY05aaUtPX1NURXAtVlRCMkVwSDZUbkJKT1Vhb1Fxdy1fcmstUHlMYzYyWjF6M2ZyZVBxT080VG05Q1Z3eEw2N3dlQzRsS1hKbFNMQmtwVQ?oc=5",
-  "talk": false,
-  "pushed": true,
-  "queued_for_retry": false,
-  "push_error": "",
-  "px": {
-   "Gold": 3630.7,
-   "Silver": 42.045,
-   "WTI": 81.51
-  },
-  "parts": {
-   "emoji": "\ud83d\udea8",
-   "label": "GEOPOLITICS \u2014 escalation",
-   "headline": "Kuwait responds to missile and drone attack as Iran targets US Patriot system - South China Morning Post",
-   "src": "South China Morning Post",
-   "why": "War scares people into buying safety, and it threatens the supply of oil coming out of the region.",
-   "leans": [
-    {
-     "label": "GOLD",
-     "arrow": "\u2191",
-     "dir": "up",
-     "strength": 1,
-     "call": "mild long bias",
-     "reason": "the classic panic buy",
-     "record": "often right (61% of 83) but the move is tiny"
-    },
-    {
-     "label": "SILVER",
-     "arrow": "\u2192",
-     "dir": "flat",
-     "strength": 0,
-     "call": "no clean read",
-     "reason": "no measurable edge - it is half an industrial metal",
-     "record": ""
-    },
-    {
-     "label": "OIL",
-     "arrow": "\u2191\u2191\u2191",
-     "dir": "up",
-     "strength": 3,
-     "call": "STRONG \u2014 go hunt longs",
-     "reason": "supply at risk = price up fast",
-     "record": "CONFIDENT - right 63% of 83 past cases"
-    }
-   ],
-   "snap": "NOW  Gold 3,631 (-0.1%)   Silver 42.05 (+0.3%)   WTI 81.51 (-0.5%)   DXY 106.28 (+0.1%)   US10Y 5.01 (+0.6%)",
-   "reality": "",
-   "flip": "any hint of a ceasefire and the whole premium comes straight out"
   }
  }
 ]
