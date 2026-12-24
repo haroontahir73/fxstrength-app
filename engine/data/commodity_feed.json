@@ -1,5 +1,61 @@
 [
  {
+  "when": "24 Dec 01:58 UTC",
+  "iso": "2026-12-24T01:58:22.450756+00:00",
+  "cat": "geo_deescalation",
+  "title": "OIL STRONG SHORT | GEOPOLITICS - calming down",
+  "body": "\ud83d\udd4a GEOPOLITICS \u2014 calming down\n\nOil Drops Over 3% on Easing US-Iran Conflict and Russia-Ukraine Ceasefire - NewsBreak: Local News & Alerts  (NewsBreak: Local News & Alerts)\n\nWHY: Traders had pushed prices up because they were scared. Now the fear is easing, so that extra price comes back off.\n\nGOLD   \u2192    no clean read - measured both ways - fear-out vs yields-down cancel\nSILVER \u2192    no clean read - same, no reliable direction\nOIL    \u2193\u2193\u2193  STRONG \u2014 go hunt shorts - supply worry gone, barrels flow again\n        [some evidence - right 51% of 113 past cases]\n\nNOW  Gold 3,639 (+0.6%)   Silver 42.23 (+1.8%)   WTI 81.31 (+0.0%)   DXY 106.25 (+0.1%)   US10Y 5.03 (+0.3%)\n\nFLIP: these deals break \u2014 one broken truce and it all goes back on",
+  "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxON1prbGZfa3NMNm5ieEZrMi1ZMF9uX28zdnZ1MVVKaGJ5djBWU1dNNVp6M0MxZGtWQTlheEx3czVUNWRJaUZzc3Z5bGR2ZVRxeWVqYlFma3JqRy1OVnBhdTJENEpCLUtZTnlSRnllelBHbndJZnVTLXRDLXZnc2dsR2lsRWplalhRMlRGZlhrZXRhTHNJcS1LQkJjZk5OeVB2aUd5Q2FibzNkVEtucWtzSHMwLUZjLWhYTzI1ODg0UUlSRUk4VDZRWlNZUUFmQQ?oc=5",
+  "talk": false,
+  "pushed": true,
+  "queued_for_retry": false,
+  "push_error": "",
+  "px": {
+   "Gold": 3638.6,
+   "Silver": 42.225,
+   "WTI": 81.31
+  },
+  "parts": {
+   "emoji": "\ud83d\udd4a",
+   "label": "GEOPOLITICS \u2014 calming down",
+   "headline": "Oil Drops Over 3% on Easing US-Iran Conflict and Russia-Ukraine Ceasefire - NewsBreak: Local News & Alerts",
+   "src": "NewsBreak: Local News & Alerts",
+   "why": "Traders had pushed prices up because they were scared. Now the fear is easing, so that extra price comes back off.",
+   "leans": [
+    {
+     "label": "GOLD",
+     "arrow": "\u2192",
+     "dir": "flat",
+     "strength": 0,
+     "call": "no clean read",
+     "reason": "measured both ways - fear-out vs yields-down cancel",
+     "record": ""
+    },
+    {
+     "label": "SILVER",
+     "arrow": "\u2192",
+     "dir": "flat",
+     "strength": 0,
+     "call": "no clean read",
+     "reason": "same, no reliable direction",
+     "record": ""
+    },
+    {
+     "label": "OIL",
+     "arrow": "\u2193\u2193\u2193",
+     "dir": "down",
+     "strength": 3,
+     "call": "STRONG \u2014 go hunt shorts",
+     "reason": "supply worry gone, barrels flow again",
+     "record": "some evidence - right 51% of 113 past cases"
+    }
+   ],
+   "snap": "NOW  Gold 3,639 (+0.6%)   Silver 42.23 (+1.8%)   WTI 81.31 (+0.0%)   DXY 106.25 (+0.1%)   US10Y 5.03 (+0.3%)",
+   "reality": "",
+   "flip": "these deals break \u2014 one broken truce and it all goes back on"
+  }
+ },
+ {
   "when": "24 Dec 01:18 UTC",
   "iso": "2026-12-24T01:18:55.466797+00:00",
   "cat": "geo_escalation",
@@ -3301,62 +3357,6 @@
    "snap": "NOW  Gold 3,644 (-0.9%)   Silver 42.49 (-0.6%)   WTI 81.82 (+0.7%)   DXY 106.14 (-0.1%)   US10Y 5.01 (+0.6%)",
    "reality": "",
    "flip": "a hot inflation print would kill the cut hopes"
-  }
- },
- {
-  "when": "21 Dec 22:22 UTC",
-  "iso": "2026-12-21T22:22:13.280607+00:00",
-  "cat": "geo_escalation",
-  "title": "OIL STRONG LONG | GEOPOLITICS - escalation",
-  "body": "\ud83d\udea8 GEOPOLITICS \u2014 escalation\n\nFinancialJuice: Saudi-led coalition: ballistic missile launched by Yemen's Houthis towards east Saudi Arabia intercepted and destroyed\n\nWHY: War scares people into buying safety, and it threatens the supply of oil coming out of the region.\n\nGOLD   \u2191    mild long bias - the classic panic buy\n        [often right (61% of 83) but the move is tiny]\nSILVER \u2192    no clean read - no measurable edge - it is half an industrial metal\nOIL    \u2191\u2191\u2191  STRONG \u2014 go hunt longs - supply at risk = price up fast\n        [CONFIDENT - right 63% of 83 past cases]\n\nNOW  Gold 3,635 (-1.2%)   Silver 42.28 (-1.1%)   WTI 81.81 (+0.7%)   DXY 106.14 (-0.1%)   US10Y 5.01 (+0.6%)\n\nFLIP: any hint of a ceasefire and the whole premium comes straight out",
-  "link": "https://www.financialjuice.com/News/9903714/Saudi-led-coalition-ballistic-missile-launched-by-Yemens-Houthis-towards-east-Saudi-Arabia-intercepted-and-destroyed.aspx?xy=rss",
-  "talk": false,
-  "pushed": true,
-  "queued_for_retry": false,
-  "push_error": "",
-  "px": {
-   "Gold": 3634.6,
-   "Silver": 42.285,
-   "WTI": 81.81
-  },
-  "parts": {
-   "emoji": "\ud83d\udea8",
-   "label": "GEOPOLITICS \u2014 escalation",
-   "headline": "FinancialJuice: Saudi-led coalition: ballistic missile launched by Yemen's Houthis towards east Saudi Arabia intercepted and destroyed",
-   "src": "",
-   "why": "War scares people into buying safety, and it threatens the supply of oil coming out of the region.",
-   "leans": [
-    {
-     "label": "GOLD",
-     "arrow": "\u2191",
-     "dir": "up",
-     "strength": 1,
-     "call": "mild long bias",
-     "reason": "the classic panic buy",
-     "record": "often right (61% of 83) but the move is tiny"
-    },
-    {
-     "label": "SILVER",
-     "arrow": "\u2192",
-     "dir": "flat",
-     "strength": 0,
-     "call": "no clean read",
-     "reason": "no measurable edge - it is half an industrial metal",
-     "record": ""
-    },
-    {
-     "label": "OIL",
-     "arrow": "\u2191\u2191\u2191",
-     "dir": "up",
-     "strength": 3,
-     "call": "STRONG \u2014 go hunt longs",
-     "reason": "supply at risk = price up fast",
-     "record": "CONFIDENT - right 63% of 83 past cases"
-    }
-   ],
-   "snap": "NOW  Gold 3,635 (-1.2%)   Silver 42.28 (-1.1%)   WTI 81.81 (+0.7%)   DXY 106.14 (-0.1%)   US10Y 5.01 (+0.6%)",
-   "reality": "",
-   "flip": "any hint of a ceasefire and the whole premium comes straight out"
   }
  }
 ]
