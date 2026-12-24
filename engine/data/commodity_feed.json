@@ -1,5 +1,61 @@
 [
  {
+  "when": "24 Dec 10:20 UTC",
+  "iso": "2026-12-24T10:20:19.936422+00:00",
+  "cat": "geo_escalation",
+  "title": "OIL STRONG LONG | GEOPOLITICS - escalation",
+  "body": "\ud83d\udea8 GEOPOLITICS \u2014 escalation\n\nReport: US blockade brings Iran's oil exports to a near standstill - NewsCord  (NewsCord)\n\nWHY: War scares people into buying safety, and it threatens the supply of oil coming out of the region.\n\nGOLD   \u2191    mild long bias - the classic panic buy\n        [often right (61% of 83) but the move is tiny]\nSILVER \u2192    no clean read - no measurable edge - it is half an industrial metal\nOIL    \u2191\u2191\u2191  STRONG \u2014 go hunt longs - supply at risk = price up fast\n        [CONFIDENT - right 63% of 83 past cases]\n\nNOW  Gold 3,667 (+1.3%)   Silver 42.75 (+3.1%)   WTI 80.81 (-0.6%)   DXY 106.30 (-0.1%)   US10Y 5.03 (+0.3%)\n\nFLIP: any hint of a ceasefire and the whole premium comes straight out",
+  "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBCY19fX0NVWE9FYzZwMlh4QWVnYUJ2OGlFVTRKbEdmVWh6eEpKNVRxZTQ5ekZjVDk2dDAtR0ZIY1ZwWTFuSzdGblVRdU85Ql8xajdDZjNJTkI2YU5qV2JGemdkSE82bUNROHJ5VzFzOTNHM3RfM3VFUzhPbDNuQTg?oc=5",
+  "talk": false,
+  "pushed": true,
+  "queued_for_retry": false,
+  "push_error": "",
+  "px": {
+   "Gold": 3667.3,
+   "Silver": 42.75,
+   "WTI": 80.81
+  },
+  "parts": {
+   "emoji": "\ud83d\udea8",
+   "label": "GEOPOLITICS \u2014 escalation",
+   "headline": "Report: US blockade brings Iran's oil exports to a near standstill - NewsCord",
+   "src": "NewsCord",
+   "why": "War scares people into buying safety, and it threatens the supply of oil coming out of the region.",
+   "leans": [
+    {
+     "label": "GOLD",
+     "arrow": "\u2191",
+     "dir": "up",
+     "strength": 1,
+     "call": "mild long bias",
+     "reason": "the classic panic buy",
+     "record": "often right (61% of 83) but the move is tiny"
+    },
+    {
+     "label": "SILVER",
+     "arrow": "\u2192",
+     "dir": "flat",
+     "strength": 0,
+     "call": "no clean read",
+     "reason": "no measurable edge - it is half an industrial metal",
+     "record": ""
+    },
+    {
+     "label": "OIL",
+     "arrow": "\u2191\u2191\u2191",
+     "dir": "up",
+     "strength": 3,
+     "call": "STRONG \u2014 go hunt longs",
+     "reason": "supply at risk = price up fast",
+     "record": "CONFIDENT - right 63% of 83 past cases"
+    }
+   ],
+   "snap": "NOW  Gold 3,667 (+1.3%)   Silver 42.75 (+3.1%)   WTI 80.81 (-0.6%)   DXY 106.30 (-0.1%)   US10Y 5.03 (+0.3%)",
+   "reality": "",
+   "flip": "any hint of a ceasefire and the whole premium comes straight out"
+  }
+ },
+ {
   "when": "24 Dec 10:13 UTC",
   "iso": "2026-12-24T10:13:48.963572+00:00",
   "cat": "rates_up",
@@ -3301,62 +3357,6 @@
    "snap": "NOW  Gold 3,610 (-0.7%)   Silver 41.41 (-1.2%)   WTI 81.81 (-0.2%)   DXY 106.31 (+0.1%)   US10Y 5.01 (+0.6%)",
    "reality": "",
    "flip": "a weak US jobs or inflation number takes this straight back off"
-  }
- },
- {
-  "when": "22 Dec 05:04 UTC",
-  "iso": "2026-12-22T05:04:54.063703+00:00",
-  "cat": "geo_escalation",
-  "title": "OIL STRONG LONG | GEOPOLITICS - escalation",
-  "body": "\ud83d\udea8 GEOPOLITICS \u2014 escalation\n\nFinancialJuice: Russian military strikes bridge in Ukraine's Zaporizhzhia: Russian newswires cite defense ministry\n\nWHY: War scares people into buying safety, and it threatens the supply of oil coming out of the region.\n\nGOLD   \u2191    mild long bias - the classic panic buy\n        [often right (61% of 83) but the move is tiny]\nSILVER \u2192    no clean read - no measurable edge - it is half an industrial metal\nOIL    \u2191\u2191\u2191  STRONG \u2014 go hunt longs - supply at risk = price up fast\n        [CONFIDENT - right 63% of 83 past cases]\n\nNOW  Gold 3,613 (-1.8%)   Silver 41.73 (-2.4%)   WTI 81.43 (+0.2%)   DXY 106.27 (-0.0%)   US10Y 5.01 (+0.6%)\n\nFLIP: any hint of a ceasefire and the whole premium comes straight out",
-  "link": "https://www.financialjuice.com/News/9904119/Russian-military-strikes-bridge-in-Ukraines-Zaporizhzhia-Russian-newswires-cite-defense-ministry.aspx?xy=rss",
-  "talk": false,
-  "pushed": true,
-  "queued_for_retry": false,
-  "push_error": "",
-  "px": {
-   "Gold": 3613.2,
-   "Silver": 41.73,
-   "WTI": 81.43
-  },
-  "parts": {
-   "emoji": "\ud83d\udea8",
-   "label": "GEOPOLITICS \u2014 escalation",
-   "headline": "FinancialJuice: Russian military strikes bridge in Ukraine's Zaporizhzhia: Russian newswires cite defense ministry",
-   "src": "",
-   "why": "War scares people into buying safety, and it threatens the supply of oil coming out of the region.",
-   "leans": [
-    {
-     "label": "GOLD",
-     "arrow": "\u2191",
-     "dir": "up",
-     "strength": 1,
-     "call": "mild long bias",
-     "reason": "the classic panic buy",
-     "record": "often right (61% of 83) but the move is tiny"
-    },
-    {
-     "label": "SILVER",
-     "arrow": "\u2192",
-     "dir": "flat",
-     "strength": 0,
-     "call": "no clean read",
-     "reason": "no measurable edge - it is half an industrial metal",
-     "record": ""
-    },
-    {
-     "label": "OIL",
-     "arrow": "\u2191\u2191\u2191",
-     "dir": "up",
-     "strength": 3,
-     "call": "STRONG \u2014 go hunt longs",
-     "reason": "supply at risk = price up fast",
-     "record": "CONFIDENT - right 63% of 83 past cases"
-    }
-   ],
-   "snap": "NOW  Gold 3,613 (-1.8%)   Silver 41.73 (-2.4%)   WTI 81.43 (+0.2%)   DXY 106.27 (-0.0%)   US10Y 5.01 (+0.6%)",
-   "reality": "",
-   "flip": "any hint of a ceasefire and the whole premium comes straight out"
   }
  }
 ]
