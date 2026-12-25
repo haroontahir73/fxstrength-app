@@ -1,5 +1,61 @@
 [
  {
+  "when": "25 Dec 11:12 UTC",
+  "iso": "2026-12-25T11:12:11.045126+00:00",
+  "cat": "rates_up",
+  "title": "GOLD STRONG SHORT | FED - leaning toward higher rates",
+  "body": "\ud83d\udcb5 FED \u2014 leaning toward higher rates\n\nPCE Inflation Today: New Data Make Another Fed Rate Hike Look Likely - Barron's  (Barron's)\n\nWHY: Higher US rates make cash and bonds pay more. Gold pays you nothing to hold it, so it becomes less attractive and money leaves it.\n\nGOLD   \u2193\u2193\u2193  STRONG \u2014 go hunt shorts - rates up = gold's worst enemy\n        [NOT TESTED - no history to judge this on]\nSILVER \u2193    mild short bias - same hit as gold, only bigger (eased by self-check)\n        [NOT TESTED - no history to judge this on]\nOIL    \u2193    mild short bias - only indirectly, via slower growth\n        [NOT TESTED - no history to judge this on]\n\nNOW  Gold 3,647 (+0.8%)   Silver 42.75 (+3.1%)   WTI 80.93 (-0.4%)   DXY 106.06 (-0.3%)   US10Y 5.03 (+0.0%)\n\nFLIP: a weak US jobs or inflation number takes this straight back off",
+  "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNSWRoOE4zTzRjeHdORTJneTRIQnBwWm5TWUhEVFpiVEs2X2JqZ19waWJkTFBuR2hoNC13MkZCcDN4OUgzam5GWkc5Y1FHX3ZPTS1YcFpsRWs4VXMtT3RKZno4WGJlcXA3VlJzbEh6V3pPU0dLRmNHblQ5SjdWQVZ5Mk1aV1NYMmx0Q2c?oc=5",
+  "talk": false,
+  "pushed": true,
+  "queued_for_retry": false,
+  "push_error": "",
+  "px": {
+   "Gold": 3646.7,
+   "Silver": 42.753,
+   "WTI": 80.93
+  },
+  "parts": {
+   "emoji": "\ud83d\udcb5",
+   "label": "FED \u2014 leaning toward higher rates",
+   "headline": "PCE Inflation Today: New Data Make Another Fed Rate Hike Look Likely - Barron's",
+   "src": "Barron's",
+   "why": "Higher US rates make cash and bonds pay more. Gold pays you nothing to hold it, so it becomes less attractive and money leaves it.",
+   "leans": [
+    {
+     "label": "GOLD",
+     "arrow": "\u2193\u2193\u2193",
+     "dir": "down",
+     "strength": 3,
+     "call": "STRONG \u2014 go hunt shorts",
+     "reason": "rates up = gold's worst enemy",
+     "record": "NOT TESTED - no history to judge this on"
+    },
+    {
+     "label": "SILVER",
+     "arrow": "\u2193",
+     "dir": "down",
+     "strength": 1,
+     "call": "mild short bias",
+     "reason": "same hit as gold, only bigger (eased by self-check)",
+     "record": "NOT TESTED - no history to judge this on"
+    },
+    {
+     "label": "OIL",
+     "arrow": "\u2193",
+     "dir": "down",
+     "strength": 1,
+     "call": "mild short bias",
+     "reason": "only indirectly, via slower growth",
+     "record": "NOT TESTED - no history to judge this on"
+    }
+   ],
+   "snap": "NOW  Gold 3,647 (+0.8%)   Silver 42.75 (+3.1%)   WTI 80.93 (-0.4%)   DXY 106.06 (-0.3%)   US10Y 5.03 (+0.0%)",
+   "reality": "",
+   "flip": "a weak US jobs or inflation number takes this straight back off"
+  }
+ },
+ {
   "when": "25 Dec 10:46 UTC",
   "iso": "2026-12-25T10:46:13.766341+00:00",
   "cat": "geo_escalation",
@@ -3301,62 +3357,6 @@
    "snap": "NOW  Gold 3,598 (-1.0%)   Silver 41.13 (-1.9%)   WTI 83.84 (+2.3%)   DXY 106.31 (+0.0%)   US10Y 5.01 (+0.0%)",
    "reality": "",
    "flip": "any hint of a ceasefire and the whole premium comes straight out"
-  }
- },
- {
-  "when": "23 Dec 02:43 UTC",
-  "iso": "2026-12-23T02:43:01.445838+00:00",
-  "cat": "rates_up",
-  "title": "GOLD STRONG SHORT | FED - leaning toward higher rates",
-  "body": "\ud83d\udcb5 FED \u2014 leaning toward higher rates\n\nNew York Fed president John Williams expects more rate hikes in 2027 as inflation stays high - Bushwick Daily  (Bushwick Daily)\n\nWHY: Higher US rates make cash and bonds pay more. Gold pays you nothing to hold it, so it becomes less attractive and money leaves it.\n\nGOLD   \u2193\u2193\u2193  STRONG \u2014 go hunt shorts - rates up = gold's worst enemy\n        [NOT TESTED - no history to judge this on]\nSILVER \u2193    mild short bias - same hit as gold, only bigger (eased by self-check)\n        [NOT TESTED - no history to judge this on]\nOIL    \u2193    mild short bias - only indirectly, via slower growth\n        [NOT TESTED - no history to judge this on]\n\nNOW  Gold 3,623 (+0.4%)   Silver 41.74 (+1.9%)   WTI 83.94 (-0.5%)   DXY 106.16 (+0.0%)   US10Y 5.01 (+0.0%)\n\nFLIP: a weak US jobs or inflation number takes this straight back off",
-  "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOaFAwekgwTUFrenZkbVRCcGtNYW43TE1MakFfSUtVVmdpNXhGSHlVOGNQTWppVm9uQ3kyRzJiTERaTHM4YzZrOTBFUGV6NDFuZ19OeV9XS2xxdmNSZ2NLY2RFWklZSDMyOU02YnY3SFdfOGF6dHppcnVXaS02U2I2MUh2ZlVEeHJMdHlQVUJHVUpuUVVwbmhUbFlpQWtJUGhOMktEYnRDaVNNQ3QybjhrSGxIZDlkeGNQSU5PNWFKZE1Ydw?oc=5",
-  "talk": false,
-  "pushed": true,
-  "queued_for_retry": false,
-  "push_error": "",
-  "px": {
-   "Gold": 3623.2,
-   "Silver": 41.74,
-   "WTI": 83.94
-  },
-  "parts": {
-   "emoji": "\ud83d\udcb5",
-   "label": "FED \u2014 leaning toward higher rates",
-   "headline": "New York Fed president John Williams expects more rate hikes in 2027 as inflation stays high - Bushwick Daily",
-   "src": "Bushwick Daily",
-   "why": "Higher US rates make cash and bonds pay more. Gold pays you nothing to hold it, so it becomes less attractive and money leaves it.",
-   "leans": [
-    {
-     "label": "GOLD",
-     "arrow": "\u2193\u2193\u2193",
-     "dir": "down",
-     "strength": 3,
-     "call": "STRONG \u2014 go hunt shorts",
-     "reason": "rates up = gold's worst enemy",
-     "record": "NOT TESTED - no history to judge this on"
-    },
-    {
-     "label": "SILVER",
-     "arrow": "\u2193",
-     "dir": "down",
-     "strength": 1,
-     "call": "mild short bias",
-     "reason": "same hit as gold, only bigger (eased by self-check)",
-     "record": "NOT TESTED - no history to judge this on"
-    },
-    {
-     "label": "OIL",
-     "arrow": "\u2193",
-     "dir": "down",
-     "strength": 1,
-     "call": "mild short bias",
-     "reason": "only indirectly, via slower growth",
-     "record": "NOT TESTED - no history to judge this on"
-    }
-   ],
-   "snap": "NOW  Gold 3,623 (+0.4%)   Silver 41.74 (+1.9%)   WTI 83.94 (-0.5%)   DXY 106.16 (+0.0%)   US10Y 5.01 (+0.0%)",
-   "reality": "",
-   "flip": "a weak US jobs or inflation number takes this straight back off"
   }
  }
 ]
