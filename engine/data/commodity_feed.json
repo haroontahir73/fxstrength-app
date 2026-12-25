@@ -1,5 +1,61 @@
 [
  {
+  "when": "25 Dec 10:46 UTC",
+  "iso": "2026-12-25T10:46:13.766341+00:00",
+  "cat": "geo_escalation",
+  "title": "OIL STRONG LONG | GEOPOLITICS - escalation",
+  "body": "\ud83d\udea8 GEOPOLITICS \u2014 escalation\n\nFinancialJuice: Finland's President Stubb: Object shot down Wednesday in Finnish airspace likely a Russian missile with explosives\n\nWHY: War scares people into buying safety, and it threatens the supply of oil coming out of the region.\n\nGOLD   \u2191    mild long bias - the classic panic buy\n        [often right (61% of 83) but the move is tiny]\nSILVER \u2192    no clean read - no measurable edge - it is half an industrial metal\nOIL    \u2191\u2191\u2191  STRONG \u2014 go hunt longs - supply at risk = price up fast\n        [CONFIDENT - right 63% of 83 past cases]\n\nNOW  Gold 3,647 (+0.8%)   Silver 42.75 (+3.1%)   WTI 80.93 (-0.4%)   DXY 106.06 (-0.3%)   US10Y 5.03 (+0.0%)\n\nFLIP: any hint of a ceasefire and the whole premium comes straight out",
+  "link": "https://www.financialjuice.com/News/9907959/Finlands-President-Stubb-Object-shot-down-Wednesday-in-Finnish-airspace-likely-a-Russian-missile-with-explosives.aspx?xy=rss",
+  "talk": false,
+  "pushed": true,
+  "queued_for_retry": false,
+  "push_error": "",
+  "px": {
+   "Gold": 3646.7,
+   "Silver": 42.753,
+   "WTI": 80.93
+  },
+  "parts": {
+   "emoji": "\ud83d\udea8",
+   "label": "GEOPOLITICS \u2014 escalation",
+   "headline": "FinancialJuice: Finland's President Stubb: Object shot down Wednesday in Finnish airspace likely a Russian missile with explosives",
+   "src": "",
+   "why": "War scares people into buying safety, and it threatens the supply of oil coming out of the region.",
+   "leans": [
+    {
+     "label": "GOLD",
+     "arrow": "\u2191",
+     "dir": "up",
+     "strength": 1,
+     "call": "mild long bias",
+     "reason": "the classic panic buy",
+     "record": "often right (61% of 83) but the move is tiny"
+    },
+    {
+     "label": "SILVER",
+     "arrow": "\u2192",
+     "dir": "flat",
+     "strength": 0,
+     "call": "no clean read",
+     "reason": "no measurable edge - it is half an industrial metal",
+     "record": ""
+    },
+    {
+     "label": "OIL",
+     "arrow": "\u2191\u2191\u2191",
+     "dir": "up",
+     "strength": 3,
+     "call": "STRONG \u2014 go hunt longs",
+     "reason": "supply at risk = price up fast",
+     "record": "CONFIDENT - right 63% of 83 past cases"
+    }
+   ],
+   "snap": "NOW  Gold 3,647 (+0.8%)   Silver 42.75 (+3.1%)   WTI 80.93 (-0.4%)   DXY 106.06 (-0.3%)   US10Y 5.03 (+0.0%)",
+   "reality": "",
+   "flip": "any hint of a ceasefire and the whole premium comes straight out"
+  }
+ },
+ {
   "when": "25 Dec 10:07 UTC",
   "iso": "2026-12-25T10:07:31.549657+00:00",
   "cat": "oil_supply_tight",
@@ -3301,62 +3357,6 @@
    "snap": "NOW  Gold 3,623 (+0.4%)   Silver 41.74 (+1.9%)   WTI 83.94 (-0.5%)   DXY 106.16 (+0.0%)   US10Y 5.01 (+0.0%)",
    "reality": "",
    "flip": "a weak US jobs or inflation number takes this straight back off"
-  }
- },
- {
-  "when": "23 Dec 02:00 UTC",
-  "iso": "2026-12-23T02:00:40.161142+00:00",
-  "cat": "geo_escalation",
-  "title": "OIL STRONG LONG | GEOPOLITICS - escalation",
-  "body": "\ud83d\udea8 GEOPOLITICS \u2014 escalation\n\nAfter first Eisenkot meeting, Trump says no plan to strike Iran now - Politico  (Politico)\n\nWHY: War scares people into buying safety, and it threatens the supply of oil coming out of the region.\n\nGOLD   \u2191    mild long bias - the classic panic buy\n        [often right (61% of 83) but the move is tiny]\nSILVER \u2192    no clean read - no measurable edge - it is half an industrial metal\nOIL    \u2191\u2191\u2191  STRONG \u2014 go hunt longs - supply at risk = price up fast\n        [CONFIDENT - right 63% of 83 past cases]\n\nNOW  Gold 3,613 (+0.2%)   Silver 41.62 (-0.7%)   WTI 84.16 (-0.2%)   DXY 106.17 (+0.0%)   US10Y 5.01 (+0.0%)\n\nFLIP: any hint of a ceasefire and the whole premium comes straight out",
-  "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNNGdDX19oNlVsRTRTaXpHZkhhVUxJdW1wLTdUS3lFakZXTjdncDQxOG1pZEMyMUEyLVZ3UWFxbzFRanJzMXYwek93VVFycWVqZ21nczJ0aGxRXzhOcGtRM0tjLXpaZ2FfZlRvc1V4LWhMYTJFdHozZkVqQU5TZHNWYnp3?oc=5",
-  "talk": false,
-  "pushed": true,
-  "queued_for_retry": false,
-  "push_error": "",
-  "px": {
-   "Gold": 3613.2,
-   "Silver": 41.625,
-   "WTI": 84.16
-  },
-  "parts": {
-   "emoji": "\ud83d\udea8",
-   "label": "GEOPOLITICS \u2014 escalation",
-   "headline": "After first Eisenkot meeting, Trump says no plan to strike Iran now - Politico",
-   "src": "Politico",
-   "why": "War scares people into buying safety, and it threatens the supply of oil coming out of the region.",
-   "leans": [
-    {
-     "label": "GOLD",
-     "arrow": "\u2191",
-     "dir": "up",
-     "strength": 1,
-     "call": "mild long bias",
-     "reason": "the classic panic buy",
-     "record": "often right (61% of 83) but the move is tiny"
-    },
-    {
-     "label": "SILVER",
-     "arrow": "\u2192",
-     "dir": "flat",
-     "strength": 0,
-     "call": "no clean read",
-     "reason": "no measurable edge - it is half an industrial metal",
-     "record": ""
-    },
-    {
-     "label": "OIL",
-     "arrow": "\u2191\u2191\u2191",
-     "dir": "up",
-     "strength": 3,
-     "call": "STRONG \u2014 go hunt longs",
-     "reason": "supply at risk = price up fast",
-     "record": "CONFIDENT - right 63% of 83 past cases"
-    }
-   ],
-   "snap": "NOW  Gold 3,613 (+0.2%)   Silver 41.62 (-0.7%)   WTI 84.16 (-0.2%)   DXY 106.17 (+0.0%)   US10Y 5.01 (+0.0%)",
-   "reality": "",
-   "flip": "any hint of a ceasefire and the whole premium comes straight out"
   }
  }
 ]
