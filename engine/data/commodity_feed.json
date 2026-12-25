@@ -1,5 +1,61 @@
 [
  {
+  "when": "25 Dec 20:17 UTC",
+  "iso": "2026-12-25T20:17:05.359407+00:00",
+  "cat": "oil_supply_tight",
+  "title": "OIL STRONG LONG | OIL - supply getting tighter",
+  "body": "\ud83d\udee2 OIL \u2014 supply getting tighter\n\nTwo Oil Tankers Catch Fire After Hitting Naval Mines in Eastern Strait of Hormuz - WANA News Agency  (WANA News Agency)\n\nWHY: Fewer barrels reaching the market than people expected. Buyers chase what is left, so the price goes up.\n\nGOLD   \u2192    no clean read - the inflation-hedge step does not hold up in the data\nSILVER \u2192    no clean read - measured against the call\nOIL    \u2191\u2191\u2191  STRONG \u2014 go hunt longs - the direct hit\n        [CONFIDENT - right 63% of 54 past cases]\n\nNOW  Gold 3,647 (+0.8%)   Silver 42.75 (+3.1%)   WTI 80.93 (-0.4%)   DXY 106.06 (-0.3%)   US10Y 5.03 (+0.0%)\n\nFLIP: if the disruption turns out to be small or short, it fades within days",
+  "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOWTRzRGZxR3l0VUFjc3lUVW56YU94VElnVWd6Sld1WnkzdktnOE4wNEVOVXVLcEZsYW91OTE3dm9pZzhvb1p6U0c3eUF4WmhHR3pHdW9yd2VYbXRjVEVaMzg1NHI5dnlwRnR0ZmFIdXV5djZFTDdiWjdVanJlYlljTVNBUEtKaGhnTms1U2tIeDlXWlNvVG53eWwzZU81ZW1XZkE?oc=5",
+  "talk": false,
+  "pushed": true,
+  "queued_for_retry": false,
+  "push_error": "",
+  "px": {
+   "Gold": 3646.7,
+   "Silver": 42.753,
+   "WTI": 80.93
+  },
+  "parts": {
+   "emoji": "\ud83d\udee2",
+   "label": "OIL \u2014 supply getting tighter",
+   "headline": "Two Oil Tankers Catch Fire After Hitting Naval Mines in Eastern Strait of Hormuz - WANA News Agency",
+   "src": "WANA News Agency",
+   "why": "Fewer barrels reaching the market than people expected. Buyers chase what is left, so the price goes up.",
+   "leans": [
+    {
+     "label": "GOLD",
+     "arrow": "\u2192",
+     "dir": "flat",
+     "strength": 0,
+     "call": "no clean read",
+     "reason": "the inflation-hedge step does not hold up in the data",
+     "record": ""
+    },
+    {
+     "label": "SILVER",
+     "arrow": "\u2192",
+     "dir": "flat",
+     "strength": 0,
+     "call": "no clean read",
+     "reason": "measured against the call",
+     "record": ""
+    },
+    {
+     "label": "OIL",
+     "arrow": "\u2191\u2191\u2191",
+     "dir": "up",
+     "strength": 3,
+     "call": "STRONG \u2014 go hunt longs",
+     "reason": "the direct hit",
+     "record": "CONFIDENT - right 63% of 54 past cases"
+    }
+   ],
+   "snap": "NOW  Gold 3,647 (+0.8%)   Silver 42.75 (+3.1%)   WTI 80.93 (-0.4%)   DXY 106.06 (-0.3%)   US10Y 5.03 (+0.0%)",
+   "reality": "",
+   "flip": "if the disruption turns out to be small or short, it fades within days"
+  }
+ },
+ {
   "when": "25 Dec 20:07 UTC",
   "iso": "2026-12-25T20:07:19.939264+00:00",
   "cat": "geo_escalation",
@@ -3301,62 +3357,6 @@
    "snap": "NOW  Gold 3,619 (+0.3%)   Silver 41.47 (+1.2%)   WTI 81.95 (-2.8%)   DXY 106.26 (+0.1%)   US10Y 5.01 (+0.6%)",
    "reality": "",
    "flip": "any hint of a ceasefire and the whole premium comes straight out"
-  }
- },
- {
-  "when": "23 Dec 09:04 UTC",
-  "iso": "2026-12-23T09:04:41.479606+00:00",
-  "cat": "geo_deescalation",
-  "title": "OIL STRONG SHORT | GEOPOLITICS - calming down",
-  "body": "\ud83d\udd4a GEOPOLITICS \u2014 calming down\n\nRussia mounts ferocious attack on Kyiv a day before ceasefire - www.thenationalnews.com  (www.thenationalnews.com)\n\nWHY: Traders had pushed prices up because they were scared. Now the fear is easing, so that extra price comes back off.\n\nGOLD   \u2192    no clean read - measured both ways - fear-out vs yields-down cancel\nSILVER \u2192    no clean read - same, no reliable direction\nOIL    \u2193\u2193\u2193  STRONG \u2014 go hunt shorts - supply worry gone, barrels flow again\n        [some evidence - right 51% of 113 past cases]\n\nNOW  Gold 3,622 (+0.4%)   Silver 41.48 (+1.2%)   WTI 82.46 (-2.2%)   DXY 106.27 (+0.1%)   US10Y 5.01 (+0.6%)\n\nFLIP: these deals break \u2014 one broken truce and it all goes back on",
-  "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOVUNaS1lwbml5QWhpRGY0cHI0Sm1XVmwtWjlHUlZnb1M0a0pRS2QyUTFSVzlsblJCbVY1Mzl5QWwzN1NNWDVFUGItUEc3X1Q5b3gxbkhBekRBY0NxZlpWWVZHSW92ZjBsUWhaZDBqOXdld1BjN1FZelU3V2U1aC1qbk9tXzJSSnB0Zk1qSkdXME00bW03MndYRnB1N2Jkc0RnNFFyZFo5LTFvbUQ2eUZyM2NWb0J3QVpC?oc=5",
-  "talk": false,
-  "pushed": true,
-  "queued_for_retry": false,
-  "push_error": "",
-  "px": {
-   "Gold": 3621.7,
-   "Silver": 41.475,
-   "WTI": 82.46
-  },
-  "parts": {
-   "emoji": "\ud83d\udd4a",
-   "label": "GEOPOLITICS \u2014 calming down",
-   "headline": "Russia mounts ferocious attack on Kyiv a day before ceasefire - www.thenationalnews.com",
-   "src": "www.thenationalnews.com",
-   "why": "Traders had pushed prices up because they were scared. Now the fear is easing, so that extra price comes back off.",
-   "leans": [
-    {
-     "label": "GOLD",
-     "arrow": "\u2192",
-     "dir": "flat",
-     "strength": 0,
-     "call": "no clean read",
-     "reason": "measured both ways - fear-out vs yields-down cancel",
-     "record": ""
-    },
-    {
-     "label": "SILVER",
-     "arrow": "\u2192",
-     "dir": "flat",
-     "strength": 0,
-     "call": "no clean read",
-     "reason": "same, no reliable direction",
-     "record": ""
-    },
-    {
-     "label": "OIL",
-     "arrow": "\u2193\u2193\u2193",
-     "dir": "down",
-     "strength": 3,
-     "call": "STRONG \u2014 go hunt shorts",
-     "reason": "supply worry gone, barrels flow again",
-     "record": "some evidence - right 51% of 113 past cases"
-    }
-   ],
-   "snap": "NOW  Gold 3,622 (+0.4%)   Silver 41.48 (+1.2%)   WTI 82.46 (-2.2%)   DXY 106.27 (+0.1%)   US10Y 5.01 (+0.6%)",
-   "reality": "",
-   "flip": "these deals break \u2014 one broken truce and it all goes back on"
   }
  }
 ]
