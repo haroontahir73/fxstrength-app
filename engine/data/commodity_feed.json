@@ -1,5 +1,61 @@
 [
  {
+  "when": "26 Dec 00:06 UTC",
+  "iso": "2026-12-26T00:06:09.466434+00:00",
+  "cat": "geo_deescalation",
+  "title": "OIL STRONG SHORT | GEOPOLITICS - calming down",
+  "body": "\ud83d\udd4a GEOPOLITICS \u2014 calming down\n\nRussia launches new attack on Ukraine as Christmas ceasefire expires - NBC News  (NBC News)\n\nWHY: Traders had pushed prices up because they were scared. Now the fear is easing, so that extra price comes back off.\n\nGOLD   \u2192    no clean read - measured both ways - fear-out vs yields-down cancel\nSILVER \u2192    no clean read - same, no reliable direction\nOIL    \u2193\u2193\u2193  STRONG \u2014 go hunt shorts - supply worry gone, barrels flow again\n        [some evidence - right 51% of 113 past cases]\n\nNOW  Gold 3,647 (+0.8%)   Silver 42.75 (+3.1%)   WTI 80.93 (-0.4%)   DXY 106.06 (-0.3%)   US10Y 5.03 (+0.0%)\n^ MARKETS ARE SHUT - that is the last close, not a live price. Expect a gap in this direction when they reopen Sunday 22:00 UTC.\n\nFLIP: these deals break \u2014 one broken truce and it all goes back on",
+  "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQNTRwbktUcGw1V0FpU05fSTJyMHlNVnRIWGNEMDFsa1dfQnVfZm9iajVtVkVUZUtSd2VfM1MzV0JHVFRYNTlpajNpMGNiVnE2UkxUVHBZbTJBZlZiYUVXWjdseXgtOTYzUHNubmdHcXFIVXp1bUhGdTh6dmR3cl94TVdNNHA3WlUyRWtZYThhRXRENDFBSy1Bbk9qcTdHYVVhM0lEajRuaFRCRm5xSEtOYjV0dWxhWEV2UHF1TjY4dnBBQQ?oc=5",
+  "talk": false,
+  "pushed": true,
+  "queued_for_retry": false,
+  "push_error": "",
+  "px": {
+   "Gold": 3646.7,
+   "Silver": 42.753,
+   "WTI": 80.93
+  },
+  "parts": {
+   "emoji": "\ud83d\udd4a",
+   "label": "GEOPOLITICS \u2014 calming down",
+   "headline": "Russia launches new attack on Ukraine as Christmas ceasefire expires - NBC News",
+   "src": "NBC News",
+   "why": "Traders had pushed prices up because they were scared. Now the fear is easing, so that extra price comes back off.",
+   "leans": [
+    {
+     "label": "GOLD",
+     "arrow": "\u2192",
+     "dir": "flat",
+     "strength": 0,
+     "call": "no clean read",
+     "reason": "measured both ways - fear-out vs yields-down cancel",
+     "record": ""
+    },
+    {
+     "label": "SILVER",
+     "arrow": "\u2192",
+     "dir": "flat",
+     "strength": 0,
+     "call": "no clean read",
+     "reason": "same, no reliable direction",
+     "record": ""
+    },
+    {
+     "label": "OIL",
+     "arrow": "\u2193\u2193\u2193",
+     "dir": "down",
+     "strength": 3,
+     "call": "STRONG \u2014 go hunt shorts",
+     "reason": "supply worry gone, barrels flow again",
+     "record": "some evidence - right 51% of 113 past cases"
+    }
+   ],
+   "snap": "NOW  Gold 3,647 (+0.8%)   Silver 42.75 (+3.1%)   WTI 80.93 (-0.4%)   DXY 106.06 (-0.3%)   US10Y 5.03 (+0.0%)",
+   "reality": "",
+   "flip": "these deals break \u2014 one broken truce and it all goes back on"
+  }
+ },
+ {
   "when": "25 Dec 23:23 UTC",
   "iso": "2026-12-25T23:23:38.203146+00:00",
   "cat": "geo_escalation",
@@ -3301,62 +3357,6 @@
    "snap": "NOW  Gold 3,619 (+0.3%)   Silver 41.52 (+1.3%)   WTI 81.69 (-3.1%)   DXY 106.26 (+0.1%)   US10Y 5.01 (+0.6%)",
    "reality": "",
    "flip": "if the disruption turns out to be small or short, it fades within days"
-  }
- },
- {
-  "when": "23 Dec 10:02 UTC",
-  "iso": "2026-12-23T10:02:39.074039+00:00",
-  "cat": "rates_up",
-  "title": "TALK | GOLD SHORT | FED - leaning toward higher rates",
-  "body": "\ud83d\udcb5 FED \u2014 leaning toward higher rates\n\nUS November PCE Inflation Data Due Tonight; Core Reading Could Decide March Rate Hike Question - BigGo Finance  (BigGo Finance)\n\n^ This is TALK, not something that has happened yet. Conviction cut one notch.\n\nWHY: Higher US rates make cash and bonds pay more. Gold pays you nothing to hold it, so it becomes less attractive and money leaves it.\n\nGOLD   \u2193\u2193   look for shorts - rates up = gold's worst enemy (talk, not action yet)\n        [NOT TESTED - no history to judge this on]\nSILVER \u2193    mild short bias - same hit as gold, only bigger (eased by self-check)\n        [NOT TESTED - no history to judge this on]\nOIL    \u2193    mild short bias - only indirectly, via slower growth\n        [NOT TESTED - no history to judge this on]\n\nNOW  Gold 3,619 (+0.3%)   Silver 41.52 (+1.3%)   WTI 81.69 (-3.1%)   DXY 106.26 (+0.1%)   US10Y 5.01 (+0.6%)\n\nFLIP: a weak US jobs or inflation number takes this straight back off",
-  "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBsd3lac2VzSG5LQkNRSjhxTDRYamR0bjJZX19wZWlrRlNfMGhtS2VqYnZhNi13bHVzR1VrNFl1VGU4b1drTFpVT09kaDQ4dENmNEc1Zm9pbFY3NlltYy1OcjdfNXZ6WjR1REZqZzB6QkNtaFY3SkE?oc=5",
-  "talk": true,
-  "pushed": true,
-  "queued_for_retry": false,
-  "push_error": "",
-  "px": {
-   "Gold": 3619.4,
-   "Silver": 41.52,
-   "WTI": 81.69
-  },
-  "parts": {
-   "emoji": "\ud83d\udcb5",
-   "label": "FED \u2014 leaning toward higher rates",
-   "headline": "US November PCE Inflation Data Due Tonight; Core Reading Could Decide March Rate Hike Question - BigGo Finance",
-   "src": "BigGo Finance",
-   "why": "Higher US rates make cash and bonds pay more. Gold pays you nothing to hold it, so it becomes less attractive and money leaves it.",
-   "leans": [
-    {
-     "label": "GOLD",
-     "arrow": "\u2193\u2193",
-     "dir": "down",
-     "strength": 2,
-     "call": "look for shorts",
-     "reason": "rates up = gold's worst enemy (talk, not action yet)",
-     "record": "NOT TESTED - no history to judge this on"
-    },
-    {
-     "label": "SILVER",
-     "arrow": "\u2193",
-     "dir": "down",
-     "strength": 1,
-     "call": "mild short bias",
-     "reason": "same hit as gold, only bigger (eased by self-check)",
-     "record": "NOT TESTED - no history to judge this on"
-    },
-    {
-     "label": "OIL",
-     "arrow": "\u2193",
-     "dir": "down",
-     "strength": 1,
-     "call": "mild short bias",
-     "reason": "only indirectly, via slower growth",
-     "record": "NOT TESTED - no history to judge this on"
-    }
-   ],
-   "snap": "NOW  Gold 3,619 (+0.3%)   Silver 41.52 (+1.3%)   WTI 81.69 (-3.1%)   DXY 106.26 (+0.1%)   US10Y 5.01 (+0.6%)",
-   "reality": "",
-   "flip": "a weak US jobs or inflation number takes this straight back off"
   }
  }
 ]
