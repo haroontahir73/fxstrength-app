@@ -1,5 +1,61 @@
 [
  {
+  "when": "27 Dec 08:40 UTC",
+  "iso": "2026-12-27T08:40:00.403332+00:00",
+  "cat": "geo_escalation",
+  "title": "TALK | OIL LONG | GEOPOLITICS - escalation",
+  "body": "\ud83d\udea8 GEOPOLITICS \u2014 escalation\n\nPolish psychic predicts US-Israeli strike on Iran in March 2027, warns of nuclear disaster - The Jerusalem Post  (The Jerusalem Post)\n\n^ This is TALK, not something that has happened yet. Conviction cut one notch.\n\nWHY: War scares people into buying safety, and it threatens the supply of oil coming out of the region.\n\nGOLD   \u2191    mild long bias - the classic panic buy\n        [often right (61% of 83) but the move is tiny]\nSILVER \u2192    no clean read - no measurable edge - it is half an industrial metal\nOIL    \u2191\u2191   look for longs - supply at risk = price up fast (talk, not action yet)\n        [CONFIDENT - right 63% of 83 past cases]\n\nNOW  Gold 3,652 (+0.9%)   Silver 42.81 (+3.3%)   WTI 80.63 (-0.8%)   DXY 106.12 (-0.2%)   US10Y 5.03 (+0.0%)\n^ MARKETS ARE SHUT - that is the last close, not a live price. Expect a gap in this direction when they reopen Sunday 22:00 UTC.\n\nFLIP: any hint of a ceasefire and the whole premium comes straight out",
+  "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1wQVY5R2RPRjZZSnVKeTRrVC1MLVFJc2Y3NDMtUklsdld4azZsWlBya0RQeWJqdDNqV29KYnNTWlZ2MUdfWl9UX2tYZXFkbHFNdkE?oc=5",
+  "talk": true,
+  "pushed": true,
+  "queued_for_retry": false,
+  "push_error": "",
+  "px": {
+   "Gold": 3651.5,
+   "Silver": 42.81,
+   "WTI": 80.63
+  },
+  "parts": {
+   "emoji": "\ud83d\udea8",
+   "label": "GEOPOLITICS \u2014 escalation",
+   "headline": "Polish psychic predicts US-Israeli strike on Iran in March 2027, warns of nuclear disaster - The Jerusalem Post",
+   "src": "The Jerusalem Post",
+   "why": "War scares people into buying safety, and it threatens the supply of oil coming out of the region.",
+   "leans": [
+    {
+     "label": "GOLD",
+     "arrow": "\u2191",
+     "dir": "up",
+     "strength": 1,
+     "call": "mild long bias",
+     "reason": "the classic panic buy",
+     "record": "often right (61% of 83) but the move is tiny"
+    },
+    {
+     "label": "SILVER",
+     "arrow": "\u2192",
+     "dir": "flat",
+     "strength": 0,
+     "call": "no clean read",
+     "reason": "no measurable edge - it is half an industrial metal",
+     "record": ""
+    },
+    {
+     "label": "OIL",
+     "arrow": "\u2191\u2191",
+     "dir": "up",
+     "strength": 2,
+     "call": "look for longs",
+     "reason": "supply at risk = price up fast (talk, not action yet)",
+     "record": "CONFIDENT - right 63% of 83 past cases"
+    }
+   ],
+   "snap": "NOW  Gold 3,652 (+0.9%)   Silver 42.81 (+3.3%)   WTI 80.63 (-0.8%)   DXY 106.12 (-0.2%)   US10Y 5.03 (+0.0%)",
+   "reality": "",
+   "flip": "any hint of a ceasefire and the whole premium comes straight out"
+  }
+ },
+ {
   "when": "27 Dec 07:01 UTC",
   "iso": "2026-12-27T07:01:56.453880+00:00",
   "cat": "geo_escalation",
@@ -3301,62 +3357,6 @@
    "snap": "NOW  Gold 3,639 (+0.6%)   Silver 42.23 (+1.8%)   WTI 81.31 (+0.0%)   DXY 106.25 (+0.1%)   US10Y 5.03 (+0.3%)",
    "reality": "",
    "flip": "these deals break \u2014 one broken truce and it all goes back on"
-  }
- },
- {
-  "when": "24 Dec 01:18 UTC",
-  "iso": "2026-12-24T01:18:55.466797+00:00",
-  "cat": "geo_escalation",
-  "title": "OIL STRONG LONG | GEOPOLITICS - escalation",
-  "body": "\ud83d\udea8 GEOPOLITICS \u2014 escalation\n\nReport: US blockade brings Iran's oil exports to a near standstill - Israel National News  (Israel National News)\n\nWHY: War scares people into buying safety, and it threatens the supply of oil coming out of the region.\n\nGOLD   \u2191    mild long bias - the classic panic buy\n        [often right (61% of 83) but the move is tiny]\nSILVER \u2192    no clean read - no measurable edge - it is half an industrial metal\nOIL    \u2191\u2191\u2191  STRONG \u2014 go hunt longs - supply at risk = price up fast\n        [CONFIDENT - right 63% of 83 past cases]\n\nNOW  Gold 3,628 (+0.3%)   Silver 42.09 (+1.5%)   WTI 81.17 (-0.1%)   DXY 106.32 (+0.2%)   US10Y 5.03 (+0.3%)\n\nFLIP: any hint of a ceasefire and the whole premium comes straight out",
-  "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1XdmpHY3FYcTJuaWt5WTBtTGg5T0h2N3JLVHBzVFZ0WE82WnN2YTJabUhIZ0dWVlNrejhMSzg5eFhRTnVBVXphUExIa3o2YVdDNnkySUhPRVhydw?oc=5",
-  "talk": false,
-  "pushed": true,
-  "queued_for_retry": false,
-  "push_error": "",
-  "px": {
-   "Gold": 3627.8,
-   "Silver": 42.085,
-   "WTI": 81.17
-  },
-  "parts": {
-   "emoji": "\ud83d\udea8",
-   "label": "GEOPOLITICS \u2014 escalation",
-   "headline": "Report: US blockade brings Iran's oil exports to a near standstill - Israel National News",
-   "src": "Israel National News",
-   "why": "War scares people into buying safety, and it threatens the supply of oil coming out of the region.",
-   "leans": [
-    {
-     "label": "GOLD",
-     "arrow": "\u2191",
-     "dir": "up",
-     "strength": 1,
-     "call": "mild long bias",
-     "reason": "the classic panic buy",
-     "record": "often right (61% of 83) but the move is tiny"
-    },
-    {
-     "label": "SILVER",
-     "arrow": "\u2192",
-     "dir": "flat",
-     "strength": 0,
-     "call": "no clean read",
-     "reason": "no measurable edge - it is half an industrial metal",
-     "record": ""
-    },
-    {
-     "label": "OIL",
-     "arrow": "\u2191\u2191\u2191",
-     "dir": "up",
-     "strength": 3,
-     "call": "STRONG \u2014 go hunt longs",
-     "reason": "supply at risk = price up fast",
-     "record": "CONFIDENT - right 63% of 83 past cases"
-    }
-   ],
-   "snap": "NOW  Gold 3,628 (+0.3%)   Silver 42.09 (+1.5%)   WTI 81.17 (-0.1%)   DXY 106.32 (+0.2%)   US10Y 5.03 (+0.3%)",
-   "reality": "",
-   "flip": "any hint of a ceasefire and the whole premium comes straight out"
   }
  }
 ]
