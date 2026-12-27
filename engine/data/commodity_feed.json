@@ -1,5 +1,61 @@
 [
  {
+  "when": "27 Dec 23:00 UTC",
+  "iso": "2026-12-27T23:00:18.966694+00:00",
+  "cat": "geo_escalation",
+  "title": "OIL STRONG LONG | GEOPOLITICS - escalation",
+  "body": "\ud83d\udea8 GEOPOLITICS \u2014 escalation\n\nUkraine Ballistic Missile Strike on Russia: What the FP-7 Is and What International Law Allows - Diplomacy and Law  (Diplomacy and Law)\n\nWHY: War scares people into buying safety, and it threatens the supply of oil coming out of the region.\n\nGOLD   \u2191    mild long bias - the classic panic buy\n        [often right (61% of 83) but the move is tiny]\nSILVER \u2192    no clean read - no measurable edge - it is half an industrial metal\nOIL    \u2191\u2191\u2191  STRONG \u2014 go hunt longs - supply at risk = price up fast\n        [CONFIDENT - right 63% of 83 past cases]\n\nNOW  Gold 3,652 (+0.9%)   Silver 42.81 (+3.3%)   WTI 80.63 (-0.8%)   DXY 106.12 (-0.2%)   US10Y 5.03 (+0.0%)\n\nFLIP: any hint of a ceasefire and the whole premium comes straight out",
+  "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE95ak1KVG55YndNX0FTQm5xS2xveExXQWpJMUtvNHBETzVGbnBOLWRwQkN5WDlIMkJWQ2xOc2hvclE0S1NPcTFmQmZrRmNQaWo4dXFfN1RGWDZMMld4XzFweWhqejgxZlVRM0FpTEE5Zw?oc=5",
+  "talk": false,
+  "pushed": true,
+  "queued_for_retry": false,
+  "push_error": "",
+  "px": {
+   "Gold": 3651.5,
+   "Silver": 42.81,
+   "WTI": 80.63
+  },
+  "parts": {
+   "emoji": "\ud83d\udea8",
+   "label": "GEOPOLITICS \u2014 escalation",
+   "headline": "Ukraine Ballistic Missile Strike on Russia: What the FP-7 Is and What International Law Allows - Diplomacy and Law",
+   "src": "Diplomacy and Law",
+   "why": "War scares people into buying safety, and it threatens the supply of oil coming out of the region.",
+   "leans": [
+    {
+     "label": "GOLD",
+     "arrow": "\u2191",
+     "dir": "up",
+     "strength": 1,
+     "call": "mild long bias",
+     "reason": "the classic panic buy",
+     "record": "often right (61% of 83) but the move is tiny"
+    },
+    {
+     "label": "SILVER",
+     "arrow": "\u2192",
+     "dir": "flat",
+     "strength": 0,
+     "call": "no clean read",
+     "reason": "no measurable edge - it is half an industrial metal",
+     "record": ""
+    },
+    {
+     "label": "OIL",
+     "arrow": "\u2191\u2191\u2191",
+     "dir": "up",
+     "strength": 3,
+     "call": "STRONG \u2014 go hunt longs",
+     "reason": "supply at risk = price up fast",
+     "record": "CONFIDENT - right 63% of 83 past cases"
+    }
+   ],
+   "snap": "NOW  Gold 3,652 (+0.9%)   Silver 42.81 (+3.3%)   WTI 80.63 (-0.8%)   DXY 106.12 (-0.2%)   US10Y 5.03 (+0.0%)",
+   "reality": "",
+   "flip": "any hint of a ceasefire and the whole premium comes straight out"
+  }
+ },
+ {
   "when": "27 Dec 21:42 UTC",
   "iso": "2026-12-27T21:42:16.961681+00:00",
   "cat": "geo_deescalation",
@@ -3301,62 +3357,6 @@
    "snap": "NOW  Gold 3,653 (+1.0%)   Silver 42.59 (+2.7%)   WTI 80.65 (-0.8%)   DXY 106.22 (-0.1%)   US10Y 5.03 (+0.3%)",
    "reality": "",
    "flip": "a weak US jobs or inflation number takes this straight back off"
-  }
- },
- {
-  "when": "24 Dec 11:21 UTC",
-  "iso": "2026-12-24T11:21:38.881971+00:00",
-  "cat": "rates_down",
-  "title": "SILVER STRONG LONG | FED - leaning toward rate cuts",
-  "body": "\ud83d\udcb8 FED \u2014 leaning toward rate cuts\n\nCrescat sees an earlier dovish Fed turn as bullish for gold and silver - PrimeXBT  (PrimeXBT)\n\nWHY: Lower US rates mean cash pays you less, so holding gold costs you nothing in lost interest. The dollar usually weakens too, and everything priced in dollars gets cheaper for the rest of the world.\n\nGOLD   \u2191    mild long bias - cheaper money is gold's best friend (eased by self-check)\n        [NOT TESTED - no history to judge this on]\nSILVER \u2191\u2191\u2191  STRONG \u2014 go hunt longs - follows gold up, only harder\n        [NOT TESTED - no history to judge this on]\nOIL    \u2191    mild long bias - weaker dollar + a bit more growth\n        [NOT TESTED - no history to judge this on]\n\nNOW  Gold 3,662 (+1.2%)   Silver 42.62 (+2.8%)   WTI 81.12 (-0.2%)   DXY 106.29 (-0.1%)   US10Y 5.03 (+0.3%)\n\nFLIP: a hot inflation print would kill the cut hopes",
-  "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQcXg0cWJ5WUpXS3B3OUpCRXNGQnpHZ1hzc0p3WHRvT3NUUUtPS1RVdDBLV25UVC1qd21RUE04NnZSalNIUnlXRWNhNXFqZWFzQThmUkEtb3AwOXdkdFJYUzBsaW9lUWVZbGtIcGlkNHVvUTE1aUVaVmJxMmo5VkU1MmQ1NF9YeGlDa1NYN0RJcTdFd1VOd1N3ZHFLU2QtQQ?oc=5",
-  "talk": false,
-  "pushed": true,
-  "queued_for_retry": false,
-  "push_error": "",
-  "px": {
-   "Gold": 3662.0,
-   "Silver": 42.62,
-   "WTI": 81.12
-  },
-  "parts": {
-   "emoji": "\ud83d\udcb8",
-   "label": "FED \u2014 leaning toward rate cuts",
-   "headline": "Crescat sees an earlier dovish Fed turn as bullish for gold and silver - PrimeXBT",
-   "src": "PrimeXBT",
-   "why": "Lower US rates mean cash pays you less, so holding gold costs you nothing in lost interest. The dollar usually weakens too, and everything priced in dollars gets cheaper for the rest of the world.",
-   "leans": [
-    {
-     "label": "GOLD",
-     "arrow": "\u2191",
-     "dir": "up",
-     "strength": 1,
-     "call": "mild long bias",
-     "reason": "cheaper money is gold's best friend (eased by self-check)",
-     "record": "NOT TESTED - no history to judge this on"
-    },
-    {
-     "label": "SILVER",
-     "arrow": "\u2191\u2191\u2191",
-     "dir": "up",
-     "strength": 3,
-     "call": "STRONG \u2014 go hunt longs",
-     "reason": "follows gold up, only harder",
-     "record": "NOT TESTED - no history to judge this on"
-    },
-    {
-     "label": "OIL",
-     "arrow": "\u2191",
-     "dir": "up",
-     "strength": 1,
-     "call": "mild long bias",
-     "reason": "weaker dollar + a bit more growth",
-     "record": "NOT TESTED - no history to judge this on"
-    }
-   ],
-   "snap": "NOW  Gold 3,662 (+1.2%)   Silver 42.62 (+2.8%)   WTI 81.12 (-0.2%)   DXY 106.29 (-0.1%)   US10Y 5.03 (+0.3%)",
-   "reality": "",
-   "flip": "a hot inflation print would kill the cut hopes"
   }
  }
 ]
