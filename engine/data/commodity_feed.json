@@ -1,5 +1,61 @@
 [
  {
+  "when": "28 Dec 04:34 UTC",
+  "iso": "2026-12-28T04:34:03.352640+00:00",
+  "cat": "rates_down",
+  "title": "SILVER STRONG LONG | FED - leaning toward rate cuts",
+  "body": "\ud83d\udcb8 FED \u2014 leaning toward rate cuts\n\nTrump Calls Federal Reserve US\u2019s Most Dangerous Enemy, Demands Rate Cuts: 21 outlets compared - NewsCord  (NewsCord)\n\nWHY: Lower US rates mean cash pays you less, so holding gold costs you nothing in lost interest. The dollar usually weakens too, and everything priced in dollars gets cheaper for the rest of the world.\n\nGOLD   \u2191    mild long bias - cheaper money is gold's best friend (eased by self-check)\n        [NOT TESTED - no history to judge this on]\nSILVER \u2191\u2191\u2191  STRONG \u2014 go hunt longs - follows gold up, only harder\n        [NOT TESTED - no history to judge this on]\nOIL    \u2191    mild long bias - weaker dollar + a bit more growth\n        [NOT TESTED - no history to judge this on]\n\nNOW  Gold 3,605 (-1.1%)   Silver 41.94 (-1.1%)   WTI 81.05 (+0.1%)   DXY 106.36 (+0.3%)   US10Y 5.03 (+0.0%)\n\nFLIP: a hot inflation print would kill the cut hopes",
+  "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQZ2c2YUZ6bzUtazRuLUw2QmhTTHlLcjQ4dnhYQlpMQjlDWUtoYUtOelRvckdsbzZON1Ntcnp3Qm5DaGREVk85NWUzTUo3ZjhlWXN0NV9STDRZNFVfS0pfRjZiVHlnY0IydkYzVlRsNVhfSTJ0b0JDLTNUajR5UHNtVXU3TEZEeTRUY1p5c010bjRCU1dXeEtEUnlNN0toRGlIcHBYSzh5ZVdFdEdSMkdxcW9PZEoyeHk2MmRZTEdnbjhzdw?oc=5",
+  "talk": false,
+  "pushed": true,
+  "queued_for_retry": false,
+  "push_error": "",
+  "px": {
+   "Gold": 3605.0,
+   "Silver": 41.94,
+   "WTI": 81.05
+  },
+  "parts": {
+   "emoji": "\ud83d\udcb8",
+   "label": "FED \u2014 leaning toward rate cuts",
+   "headline": "Trump Calls Federal Reserve US\u2019s Most Dangerous Enemy, Demands Rate Cuts: 21 outlets compared - NewsCord",
+   "src": "NewsCord",
+   "why": "Lower US rates mean cash pays you less, so holding gold costs you nothing in lost interest. The dollar usually weakens too, and everything priced in dollars gets cheaper for the rest of the world.",
+   "leans": [
+    {
+     "label": "GOLD",
+     "arrow": "\u2191",
+     "dir": "up",
+     "strength": 1,
+     "call": "mild long bias",
+     "reason": "cheaper money is gold's best friend (eased by self-check)",
+     "record": "NOT TESTED - no history to judge this on"
+    },
+    {
+     "label": "SILVER",
+     "arrow": "\u2191\u2191\u2191",
+     "dir": "up",
+     "strength": 3,
+     "call": "STRONG \u2014 go hunt longs",
+     "reason": "follows gold up, only harder",
+     "record": "NOT TESTED - no history to judge this on"
+    },
+    {
+     "label": "OIL",
+     "arrow": "\u2191",
+     "dir": "up",
+     "strength": 1,
+     "call": "mild long bias",
+     "reason": "weaker dollar + a bit more growth",
+     "record": "NOT TESTED - no history to judge this on"
+    }
+   ],
+   "snap": "NOW  Gold 3,605 (-1.1%)   Silver 41.94 (-1.1%)   WTI 81.05 (+0.1%)   DXY 106.36 (+0.3%)   US10Y 5.03 (+0.0%)",
+   "reality": "",
+   "flip": "a hot inflation print would kill the cut hopes"
+  }
+ },
+ {
   "when": "28 Dec 03:37 UTC",
   "iso": "2026-12-28T03:37:54.042885+00:00",
   "cat": "rates_up",
@@ -3301,62 +3357,6 @@
    "snap": "NOW  Gold 3,647 (+0.8%)   Silver 42.75 (+3.1%)   WTI 80.93 (-0.4%)   DXY 106.06 (-0.3%)   US10Y 5.03 (+0.0%)",
    "reality": "",
    "flip": "a weak US jobs or inflation number takes this straight back off"
-  }
- },
- {
-  "when": "24 Dec 19:47 UTC",
-  "iso": "2026-12-24T19:47:45.963006+00:00",
-  "cat": "geo_escalation",
-  "title": "OIL STRONG LONG | GEOPOLITICS - escalation",
-  "body": "\ud83d\udea8 GEOPOLITICS \u2014 escalation\n\nTrump says there's no plan to strike Iran after meeting with new Israeli prime minister - WLNE-TV (ABC6)  (WLNE-TV (ABC6))\n\nWHY: War scares people into buying safety, and it threatens the supply of oil coming out of the region.\n\nGOLD   \u2191    mild long bias - the classic panic buy\n        [often right (61% of 83) but the move is tiny]\nSILVER \u2192    no clean read - no measurable edge - it is half an industrial metal\nOIL    \u2191\u2191\u2191  STRONG \u2014 go hunt longs - supply at risk = price up fast\n        [CONFIDENT - right 63% of 83 past cases]\n\nNOW  Gold 3,647 (+0.8%)   Silver 42.75 (+3.1%)   WTI 80.93 (-0.4%)   DXY 106.06 (-0.3%)   US10Y 5.03 (+0.0%)\n\nFLIP: any hint of a ceasefire and the whole premium comes straight out",
-  "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPUE94X1pHWmZQRF9QaUpXU0d4NjNNX2RlX2Y5U1hIWUNFd0ZnNWREZEI0M3o3bFdnRG9fLTc0ZTdsRWJFX0ZUSl9PYm1VOFQ5dXc5NjI5YUdJQ05FWi0zTHpDaXFZMjVMWnYtTVUyVGdIbzlIM3JZdmZDaGlEcHlWM3p1SXRKdlc1MFdmdGxkNmJxczJBeHpkMVBWNDhaWUZmQXkzMS13d2tCbkRyMXBKVW1lTTFVUE5lcmgwX0c0cDJVdjlZOVE?oc=5",
-  "talk": false,
-  "pushed": true,
-  "queued_for_retry": false,
-  "push_error": "",
-  "px": {
-   "Gold": 3646.7,
-   "Silver": 42.753,
-   "WTI": 80.93
-  },
-  "parts": {
-   "emoji": "\ud83d\udea8",
-   "label": "GEOPOLITICS \u2014 escalation",
-   "headline": "Trump says there's no plan to strike Iran after meeting with new Israeli prime minister - WLNE-TV (ABC6)",
-   "src": "WLNE-TV (ABC6)",
-   "why": "War scares people into buying safety, and it threatens the supply of oil coming out of the region.",
-   "leans": [
-    {
-     "label": "GOLD",
-     "arrow": "\u2191",
-     "dir": "up",
-     "strength": 1,
-     "call": "mild long bias",
-     "reason": "the classic panic buy",
-     "record": "often right (61% of 83) but the move is tiny"
-    },
-    {
-     "label": "SILVER",
-     "arrow": "\u2192",
-     "dir": "flat",
-     "strength": 0,
-     "call": "no clean read",
-     "reason": "no measurable edge - it is half an industrial metal",
-     "record": ""
-    },
-    {
-     "label": "OIL",
-     "arrow": "\u2191\u2191\u2191",
-     "dir": "up",
-     "strength": 3,
-     "call": "STRONG \u2014 go hunt longs",
-     "reason": "supply at risk = price up fast",
-     "record": "CONFIDENT - right 63% of 83 past cases"
-    }
-   ],
-   "snap": "NOW  Gold 3,647 (+0.8%)   Silver 42.75 (+3.1%)   WTI 80.93 (-0.4%)   DXY 106.06 (-0.3%)   US10Y 5.03 (+0.0%)",
-   "reality": "",
-   "flip": "any hint of a ceasefire and the whole premium comes straight out"
   }
  }
 ]
