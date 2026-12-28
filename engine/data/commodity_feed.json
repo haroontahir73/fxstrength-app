@@ -1,5 +1,61 @@
 [
  {
+  "when": "28 Dec 02:21 UTC",
+  "iso": "2026-12-28T02:21:52.339585+00:00",
+  "cat": "rates_down",
+  "title": "SILVER STRONG LONG | FED - leaning toward rate cuts",
+  "body": "\ud83d\udcb8 FED \u2014 leaning toward rate cuts\n\nTrump calls Federal Reserve the country's 'biggest and most dangerous enemy', presses for rate cuts - Goa Chronicle  (Goa Chronicle)\n\nWHY: Lower US rates mean cash pays you less, so holding gold costs you nothing in lost interest. The dollar usually weakens too, and everything priced in dollars gets cheaper for the rest of the world.\n\nGOLD   \u2191    mild long bias - cheaper money is gold's best friend (eased by self-check)\n        [NOT TESTED - no history to judge this on]\nSILVER \u2191\u2191\u2191  STRONG \u2014 go hunt longs - follows gold up, only harder\n        [NOT TESTED - no history to judge this on]\nOIL    \u2191    mild long bias - weaker dollar + a bit more growth\n        [NOT TESTED - no history to judge this on]\n\nNOW  Gold 3,623 (-0.7%)   Silver 42.23 (-0.5%)   WTI 80.58 (-0.4%)   DXY 106.25 (+0.2%)   US10Y 5.03 (+0.0%)\n\nFLIP: a hot inflation print would kill the cut hopes",
+  "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPTmhhUVBLU0tOdUc5VXJfZlJoOWk4dEZGQTdFRW0zZmNwUjUwWE1Oa1NJU0ZYZkhRb2JGT0VqMnUxaXc4NFM0X3lUb0ZlOVpodE9wQjB2MVBtSzZYMzlZYTQtUkJET2xSTWRndnJWWS1tVDVacnF2d1dEQlJwaW1kNnQyVGloVV9LWmViLUNGUXRCQkJBTl91VU80aUVwanJwNkRUVDY4NVRwOF9Tc0ZXSVNoOHlqM2RWMjdJYkNR?oc=5",
+  "talk": false,
+  "pushed": true,
+  "queued_for_retry": false,
+  "push_error": "",
+  "px": {
+   "Gold": 3622.7,
+   "Silver": 42.225,
+   "WTI": 80.58
+  },
+  "parts": {
+   "emoji": "\ud83d\udcb8",
+   "label": "FED \u2014 leaning toward rate cuts",
+   "headline": "Trump calls Federal Reserve the country's 'biggest and most dangerous enemy', presses for rate cuts - Goa Chronicle",
+   "src": "Goa Chronicle",
+   "why": "Lower US rates mean cash pays you less, so holding gold costs you nothing in lost interest. The dollar usually weakens too, and everything priced in dollars gets cheaper for the rest of the world.",
+   "leans": [
+    {
+     "label": "GOLD",
+     "arrow": "\u2191",
+     "dir": "up",
+     "strength": 1,
+     "call": "mild long bias",
+     "reason": "cheaper money is gold's best friend (eased by self-check)",
+     "record": "NOT TESTED - no history to judge this on"
+    },
+    {
+     "label": "SILVER",
+     "arrow": "\u2191\u2191\u2191",
+     "dir": "up",
+     "strength": 3,
+     "call": "STRONG \u2014 go hunt longs",
+     "reason": "follows gold up, only harder",
+     "record": "NOT TESTED - no history to judge this on"
+    },
+    {
+     "label": "OIL",
+     "arrow": "\u2191",
+     "dir": "up",
+     "strength": 1,
+     "call": "mild long bias",
+     "reason": "weaker dollar + a bit more growth",
+     "record": "NOT TESTED - no history to judge this on"
+    }
+   ],
+   "snap": "NOW  Gold 3,623 (-0.7%)   Silver 42.23 (-0.5%)   WTI 80.58 (-0.4%)   DXY 106.25 (+0.2%)   US10Y 5.03 (+0.0%)",
+   "reality": "",
+   "flip": "a hot inflation print would kill the cut hopes"
+  }
+ },
+ {
   "when": "28 Dec 01:45 UTC",
   "iso": "2026-12-28T01:45:19.655619+00:00",
   "cat": "rates_up",
@@ -3301,62 +3357,6 @@
    "snap": "NOW  Gold 3,648 (+0.8%)   Silver 42.72 (+3.0%)   WTI 80.54 (-0.9%)   DXY 106.04 (-0.3%)   US10Y 5.03 (+0.1%)",
    "reality": "",
    "flip": "if the disruption turns out to be small or short, it fades within days"
-  }
- },
- {
-  "when": "24 Dec 18:17 UTC",
-  "iso": "2026-12-24T18:17:01.251238+00:00",
-  "cat": "geo_deescalation",
-  "title": "OIL STRONG SHORT | GEOPOLITICS - calming down",
-  "body": "\ud83d\udd4a GEOPOLITICS \u2014 calming down\n\nUkraine and Russia accuse each other of violating Christmas ceasefire - Al Jazeera  (Al Jazeera)\n\nWHY: Traders had pushed prices up because they were scared. Now the fear is easing, so that extra price comes back off.\n\nGOLD   \u2192    no clean read - measured both ways - fear-out vs yields-down cancel\nSILVER \u2192    no clean read - same, no reliable direction\nOIL    \u2193\u2193\u2193  STRONG \u2014 go hunt shorts - supply worry gone, barrels flow again\n        [some evidence - right 51% of 113 past cases]\n\nNOW  Gold 3,648 (+0.8%)   Silver 42.72 (+3.0%)   WTI 80.54 (-0.9%)   DXY 106.04 (-0.3%)   US10Y 5.03 (+0.1%)\n\nFLIP: these deals break \u2014 one broken truce and it all goes back on",
-  "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOVkxWOG53Zzg0VmY1WTRTcUxYZjB2OFp0UHk5WjMwN1RVQXdpd3FPTjJmZHFpX3VUS21lNWZ2QmFBMzhiejJhNVVYYmozejN3U0RJVk9HQ1FGMll1aTQxYzd1X2hHdlowWU5rYk1Xck5mWmpreUNHbEhkcV9IejRob1d2eFUycUN1Tmt5NjBmdXUxNmN4aEJVOE9EdHhrUVVaUktGNHJCMGZuZU1aUm1PZ3Vn0gG3AUFVX3lxTE14VUMwdDRteVhIUmdtWUtwQmhqaHZqb2VuRjhsd2dkZEp6enFsOTVYOWF5cmFkRFNTSlhrUUFxNHl2czkxNk9pek50LVR5M1ByTUFoLTNsVzg5SWc0T3h4MjE4cDZNVHJwejdTMnhZWktYQ3FkWmQzWTFULVFzWmZiX1VHRGQ2VGpvY2xCcnN5cHNmQTFaVklEckRkMVNFSlFYNV96TDBoZWdSMXZfcExXQ09keURBbw?oc=5",
-  "talk": false,
-  "pushed": true,
-  "queued_for_retry": false,
-  "push_error": "",
-  "px": {
-   "Gold": 3648.3,
-   "Silver": 42.72,
-   "WTI": 80.54
-  },
-  "parts": {
-   "emoji": "\ud83d\udd4a",
-   "label": "GEOPOLITICS \u2014 calming down",
-   "headline": "Ukraine and Russia accuse each other of violating Christmas ceasefire - Al Jazeera",
-   "src": "Al Jazeera",
-   "why": "Traders had pushed prices up because they were scared. Now the fear is easing, so that extra price comes back off.",
-   "leans": [
-    {
-     "label": "GOLD",
-     "arrow": "\u2192",
-     "dir": "flat",
-     "strength": 0,
-     "call": "no clean read",
-     "reason": "measured both ways - fear-out vs yields-down cancel",
-     "record": ""
-    },
-    {
-     "label": "SILVER",
-     "arrow": "\u2192",
-     "dir": "flat",
-     "strength": 0,
-     "call": "no clean read",
-     "reason": "same, no reliable direction",
-     "record": ""
-    },
-    {
-     "label": "OIL",
-     "arrow": "\u2193\u2193\u2193",
-     "dir": "down",
-     "strength": 3,
-     "call": "STRONG \u2014 go hunt shorts",
-     "reason": "supply worry gone, barrels flow again",
-     "record": "some evidence - right 51% of 113 past cases"
-    }
-   ],
-   "snap": "NOW  Gold 3,648 (+0.8%)   Silver 42.72 (+3.0%)   WTI 80.54 (-0.9%)   DXY 106.04 (-0.3%)   US10Y 5.03 (+0.1%)",
-   "reality": "",
-   "flip": "these deals break \u2014 one broken truce and it all goes back on"
   }
  }
 ]
