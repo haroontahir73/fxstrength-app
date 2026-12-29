@@ -1,5 +1,61 @@
 [
  {
+  "when": "29 Dec 06:04 UTC",
+  "iso": "2026-12-29T06:04:45.228256+00:00",
+  "cat": "rates_down",
+  "title": "SILVER STRONG LONG | FED - leaning toward rate cuts",
+  "body": "\ud83d\udcb8 FED \u2014 leaning toward rate cuts\n\nTrump Calls Fed \"Biggest and Most Dangerous Enemy,\" Renews Pressure for Rate Cuts - BigGo Finance  (BigGo Finance)\n\nWHY: Lower US rates mean cash pays you less, so holding gold costs you nothing in lost interest. The dollar usually weakens too, and everything priced in dollars gets cheaper for the rest of the world.\n\nGOLD   \u2191    mild long bias - cheaper money is gold's best friend (eased by self-check)\n        [NOT TESTED - no history to judge this on]\nSILVER \u2191\u2191\u2191  STRONG \u2014 go hunt longs - follows gold up, only harder\n        [NOT TESTED - no history to judge this on]\nOIL    \u2191    mild long bias - weaker dollar + a bit more growth\n        [NOT TESTED - no history to judge this on]\n\nNOW  Gold 3,622 (+0.5%)   Silver 42.60 (+2.5%)   WTI 80.78 (+1.1%)   DXY 106.43 (+0.0%)   US10Y 5.04 (+0.2%)\n\nFLIP: a hot inflation print would kill the cut hopes",
+  "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9YT1FBcGw0LVZjTUtXbV9WM1c1U28zQlM2ejdqTUtlMGxpQzRleFdnWENzdHRJR1UtdUxoYnY3NkRiajdVemVzaVdjX21MeWRuVjNCOGxvQ0VXYkFfdXVZX09KOTFlZjRkbzcyd3dqRWdhcUdYcUE?oc=5",
+  "talk": false,
+  "pushed": true,
+  "queued_for_retry": false,
+  "push_error": "",
+  "px": {
+   "Gold": 3622.3,
+   "Silver": 42.6,
+   "WTI": 80.78
+  },
+  "parts": {
+   "emoji": "\ud83d\udcb8",
+   "label": "FED \u2014 leaning toward rate cuts",
+   "headline": "Trump Calls Fed \"Biggest and Most Dangerous Enemy,\" Renews Pressure for Rate Cuts - BigGo Finance",
+   "src": "BigGo Finance",
+   "why": "Lower US rates mean cash pays you less, so holding gold costs you nothing in lost interest. The dollar usually weakens too, and everything priced in dollars gets cheaper for the rest of the world.",
+   "leans": [
+    {
+     "label": "GOLD",
+     "arrow": "\u2191",
+     "dir": "up",
+     "strength": 1,
+     "call": "mild long bias",
+     "reason": "cheaper money is gold's best friend (eased by self-check)",
+     "record": "NOT TESTED - no history to judge this on"
+    },
+    {
+     "label": "SILVER",
+     "arrow": "\u2191\u2191\u2191",
+     "dir": "up",
+     "strength": 3,
+     "call": "STRONG \u2014 go hunt longs",
+     "reason": "follows gold up, only harder",
+     "record": "NOT TESTED - no history to judge this on"
+    },
+    {
+     "label": "OIL",
+     "arrow": "\u2191",
+     "dir": "up",
+     "strength": 1,
+     "call": "mild long bias",
+     "reason": "weaker dollar + a bit more growth",
+     "record": "NOT TESTED - no history to judge this on"
+    }
+   ],
+   "snap": "NOW  Gold 3,622 (+0.5%)   Silver 42.60 (+2.5%)   WTI 80.78 (+1.1%)   DXY 106.43 (+0.0%)   US10Y 5.04 (+0.2%)",
+   "reality": "",
+   "flip": "a hot inflation print would kill the cut hopes"
+  }
+ },
+ {
   "when": "29 Dec 05:06 UTC",
   "iso": "2026-12-29T05:06:25.560053+00:00",
   "cat": "oil_supply_tight",
@@ -3301,62 +3357,6 @@
    "snap": "NOW  Gold 3,647 (+0.8%)   Silver 42.75 (+3.1%)   WTI 80.93 (-0.4%)   DXY 106.06 (-0.3%)   US10Y 5.03 (+0.0%)",
    "reality": "",
    "flip": "a weak US jobs or inflation number takes this straight back off"
-  }
- },
- {
-  "when": "26 Dec 04:31 UTC",
-  "iso": "2026-12-26T04:31:57.758248+00:00",
-  "cat": "geo_deescalation",
-  "title": "OIL STRONG SHORT | GEOPOLITICS - calming down",
-  "body": "\ud83d\udd4a GEOPOLITICS \u2014 calming down\n\nChristmas truce ends, Russian missiles strike Kyiv; uncertainty looms over upcoming holiday ceasefires - The Statesman  (The Statesman)\n\nWHY: Traders had pushed prices up because they were scared. Now the fear is easing, so that extra price comes back off.\n\nGOLD   \u2192    no clean read - measured both ways - fear-out vs yields-down cancel\nSILVER \u2192    no clean read - same, no reliable direction\nOIL    \u2193\u2193\u2193  STRONG \u2014 go hunt shorts - supply worry gone, barrels flow again\n        [some evidence - right 51% of 113 past cases]\n\nNOW  Gold 3,647 (+0.8%)   Silver 42.75 (+3.1%)   WTI 80.93 (-0.4%)   DXY 106.06 (-0.3%)   US10Y 5.03 (+0.0%)\n^ MARKETS ARE SHUT - that is the last close, not a live price. Expect a gap in this direction when they reopen Sunday 22:00 UTC.\n\nFLIP: these deals break \u2014 one broken truce and it all goes back on",
-  "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQdjh5aFhWLXR2XzUxM0ZTMk1mZS1xNUFBYXNzeENHd1R1c2dCcVVZb0I3SHJtdW1oWW5PNTRlcjJzVXI0VzJrWm5nY1ZKeFBUeU1iZ1FXMlU1Vk42TlA0UmJaT09FOUFxbFlORWZmeG00NGRUdkUxbk0zRHNBZzlRal9sRUVnRGZseUNSbUd2X2tBNUFQVmpvNmpxVVZGWWVncHVQODg5Rzk1aTUwQVNxUHd0Z1RUMlNHX2dTeV9jczU3MzYxVmZB0gHMAUFVX3lxTFBISFZySkd0Zi02Rm9CY296SHF3aHBrZGFCN056MGotX0FScmFvOUJXcnA2dEQzakhqcUd3VU9HSFlhSElRZWZ1MmJVeHJKU09Oc2FwbnJIMk1FTEVSeUw1emhDMUc1RkFJVy1YNWxwTTFmSzUyRXdSR1VPaWVFREJqUGE0MVFpLUJPUVJFYzl0V1owcnBOOFZ1aElJWl9pcl9KcWxnNzFWWFU3NFNybVcwaVM0dVhUY1d4bml3cWZKZzJzM1l0M1JsRHJWZw?oc=5",
-  "talk": false,
-  "pushed": true,
-  "queued_for_retry": false,
-  "push_error": "",
-  "px": {
-   "Gold": 3646.7,
-   "Silver": 42.753,
-   "WTI": 80.93
-  },
-  "parts": {
-   "emoji": "\ud83d\udd4a",
-   "label": "GEOPOLITICS \u2014 calming down",
-   "headline": "Christmas truce ends, Russian missiles strike Kyiv; uncertainty looms over upcoming holiday ceasefires - The Statesman",
-   "src": "The Statesman",
-   "why": "Traders had pushed prices up because they were scared. Now the fear is easing, so that extra price comes back off.",
-   "leans": [
-    {
-     "label": "GOLD",
-     "arrow": "\u2192",
-     "dir": "flat",
-     "strength": 0,
-     "call": "no clean read",
-     "reason": "measured both ways - fear-out vs yields-down cancel",
-     "record": ""
-    },
-    {
-     "label": "SILVER",
-     "arrow": "\u2192",
-     "dir": "flat",
-     "strength": 0,
-     "call": "no clean read",
-     "reason": "same, no reliable direction",
-     "record": ""
-    },
-    {
-     "label": "OIL",
-     "arrow": "\u2193\u2193\u2193",
-     "dir": "down",
-     "strength": 3,
-     "call": "STRONG \u2014 go hunt shorts",
-     "reason": "supply worry gone, barrels flow again",
-     "record": "some evidence - right 51% of 113 past cases"
-    }
-   ],
-   "snap": "NOW  Gold 3,647 (+0.8%)   Silver 42.75 (+3.1%)   WTI 80.93 (-0.4%)   DXY 106.06 (-0.3%)   US10Y 5.03 (+0.0%)",
-   "reality": "",
-   "flip": "these deals break \u2014 one broken truce and it all goes back on"
   }
  }
 ]
