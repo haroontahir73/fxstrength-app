@@ -1,5 +1,61 @@
 [
  {
+  "when": "29 Dec 06:56 UTC",
+  "iso": "2026-12-29T06:56:37.740960+00:00",
+  "cat": "oil_supply_loose",
+  "title": "OIL STRONG SHORT | OIL - more barrels coming",
+  "body": "\ud83d\udee2 OIL \u2014 more barrels coming\n\nCrude Oil Prices Fall as US Inventory Build, Supply Glut Fears Weigh - APAC Media  (APAC Media)\n\nWHY: More supply than the market expected. Too much oil chasing the same buyers means a lower price.\n\nGOLD   \u2192    no clean read - no direct link\nSILVER \u2192    no clean read - no direct link\nOIL    \u2193\u2193\u2193  STRONG \u2014 go hunt shorts - extra barrels push the price down\n        [NOT TESTED - no history to judge this on]\n\nNOW  Gold 3,632 (+0.8%)   Silver 42.75 (+2.9%)   WTI 80.55 (+0.8%)   DXY 106.45 (+0.1%)   US10Y 5.04 (+0.2%)\n\nFLIP: OPEC often says more than it actually pumps \u2014 watch the real exports",
+  "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNMkNVaFFUSy1xY2hTdjNLNm42c2ZlV2VrNWxOTkZuaTFRb2tVS2wxemRmZGhsRERWcEdHT1AwNlI1YXpFSlpVUGpFeHhTNC1qcjFCdWJkY3ZHNWZsSWJ2QXMtUEVTSXgzWDNwM0pJMTVGVXgyWTRaYUEybHpVSWJFRmxYdXNlUExiNDhPcXN6SEk5OFhzYmI4RVNoSQ?oc=5",
+  "talk": false,
+  "pushed": true,
+  "queued_for_retry": false,
+  "push_error": "",
+  "px": {
+   "Gold": 3631.5,
+   "Silver": 42.75,
+   "WTI": 80.55
+  },
+  "parts": {
+   "emoji": "\ud83d\udee2",
+   "label": "OIL \u2014 more barrels coming",
+   "headline": "Crude Oil Prices Fall as US Inventory Build, Supply Glut Fears Weigh - APAC Media",
+   "src": "APAC Media",
+   "why": "More supply than the market expected. Too much oil chasing the same buyers means a lower price.",
+   "leans": [
+    {
+     "label": "GOLD",
+     "arrow": "\u2192",
+     "dir": "flat",
+     "strength": 0,
+     "call": "no clean read",
+     "reason": "no direct link",
+     "record": ""
+    },
+    {
+     "label": "SILVER",
+     "arrow": "\u2192",
+     "dir": "flat",
+     "strength": 0,
+     "call": "no clean read",
+     "reason": "no direct link",
+     "record": ""
+    },
+    {
+     "label": "OIL",
+     "arrow": "\u2193\u2193\u2193",
+     "dir": "down",
+     "strength": 3,
+     "call": "STRONG \u2014 go hunt shorts",
+     "reason": "extra barrels push the price down",
+     "record": "NOT TESTED - no history to judge this on"
+    }
+   ],
+   "snap": "NOW  Gold 3,632 (+0.8%)   Silver 42.75 (+2.9%)   WTI 80.55 (+0.8%)   DXY 106.45 (+0.1%)   US10Y 5.04 (+0.2%)",
+   "reality": "",
+   "flip": "OPEC often says more than it actually pumps \u2014 watch the real exports"
+  }
+ },
+ {
   "when": "29 Dec 06:04 UTC",
   "iso": "2026-12-29T06:04:45.228256+00:00",
   "cat": "rates_down",
@@ -3268,62 +3324,6 @@
    "label": "FED \u2014 leaning toward higher rates",
    "headline": "Persistent inflation keeps Fed on track for further rate hikes in 2027 - Anadolu Ajans\u0131",
    "src": "Anadolu Ajans\u0131",
-   "why": "Higher US rates make cash and bonds pay more. Gold pays you nothing to hold it, so it becomes less attractive and money leaves it.",
-   "leans": [
-    {
-     "label": "GOLD",
-     "arrow": "\u2193\u2193\u2193",
-     "dir": "down",
-     "strength": 3,
-     "call": "STRONG \u2014 go hunt shorts",
-     "reason": "rates up = gold's worst enemy",
-     "record": "NOT TESTED - no history to judge this on"
-    },
-    {
-     "label": "SILVER",
-     "arrow": "\u2193",
-     "dir": "down",
-     "strength": 1,
-     "call": "mild short bias",
-     "reason": "same hit as gold, only bigger (eased by self-check)",
-     "record": "NOT TESTED - no history to judge this on"
-    },
-    {
-     "label": "OIL",
-     "arrow": "\u2193",
-     "dir": "down",
-     "strength": 1,
-     "call": "mild short bias",
-     "reason": "only indirectly, via slower growth",
-     "record": "NOT TESTED - no history to judge this on"
-    }
-   ],
-   "snap": "NOW  Gold 3,647 (+0.8%)   Silver 42.75 (+3.1%)   WTI 80.93 (-0.4%)   DXY 106.06 (-0.3%)   US10Y 5.03 (+0.0%)",
-   "reality": "",
-   "flip": "a weak US jobs or inflation number takes this straight back off"
-  }
- },
- {
-  "when": "26 Dec 07:36 UTC",
-  "iso": "2026-12-26T07:36:22.122817+00:00",
-  "cat": "rates_up",
-  "title": "GOLD STRONG SHORT | FED - leaning toward higher rates",
-  "body": "\ud83d\udcb5 FED \u2014 leaning toward higher rates\n\nFed: Markets Price in an 85% Chance of Another Rate Hike in January - Cointribune  (Cointribune)\n\nWHY: Higher US rates make cash and bonds pay more. Gold pays you nothing to hold it, so it becomes less attractive and money leaves it.\n\nGOLD   \u2193\u2193\u2193  STRONG \u2014 go hunt shorts - rates up = gold's worst enemy\n        [NOT TESTED - no history to judge this on]\nSILVER \u2193    mild short bias - same hit as gold, only bigger (eased by self-check)\n        [NOT TESTED - no history to judge this on]\nOIL    \u2193    mild short bias - only indirectly, via slower growth\n        [NOT TESTED - no history to judge this on]\n\nNOW  Gold 3,647 (+0.8%)   Silver 42.75 (+3.1%)   WTI 80.93 (-0.4%)   DXY 106.06 (-0.3%)   US10Y 5.03 (+0.0%)\n^ MARKETS ARE SHUT - that is the last close, not a live price. Expect a gap in this direction when they reopen Sunday 22:00 UTC.\n\nFLIP: a weak US jobs or inflation number takes this straight back off",
-  "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOSUpLMVFTRm1CZkExRVRHd2U4ZGdfLTBjajRoQUNCbWxMUHlnQ3QyS2NLTnFBenFEMGNoOElYS0x1a3ZkWVBacVlaTXhUU0NXTzRrb1lQWFE4bGNhUm9zV0QxcDhzRXNrcy1acTJBLWpJQ2ZuWEhSUnNla3NlaU1sT2tvYWExakJRejBxcF83RDhyaTlVUDJEQWszVFhoUQ?oc=5",
-  "talk": false,
-  "pushed": true,
-  "queued_for_retry": false,
-  "push_error": "",
-  "px": {
-   "Gold": 3646.7,
-   "Silver": 42.753,
-   "WTI": 80.93
-  },
-  "parts": {
-   "emoji": "\ud83d\udcb5",
-   "label": "FED \u2014 leaning toward higher rates",
-   "headline": "Fed: Markets Price in an 85% Chance of Another Rate Hike in January - Cointribune",
-   "src": "Cointribune",
    "why": "Higher US rates make cash and bonds pay more. Gold pays you nothing to hold it, so it becomes less attractive and money leaves it.",
    "leans": [
     {
