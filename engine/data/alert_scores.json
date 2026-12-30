@@ -40346,5 +40346,16 @@
   "outcome": "loss",
   "talk": false,
   "at": "2026-12-30T08:46:15.811698+00:00"
+ },
+ {
+  "id": "2026-12-30T09:05:48.909458+00:00|SILVER",
+  "cat": "rates_up",
+  "instr": "SILVER",
+  "dir": "down",
+  "strength": 1,
+  "chg": -1.243,
+  "outcome": "win",
+  "talk": false,
+  "at": "2026-12-30T09:05:48.909458+00:00"
  }
 ]
