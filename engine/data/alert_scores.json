@@ -40456,5 +40456,27 @@
   "outcome": "loss",
   "talk": false,
   "at": "2026-12-30T12:53:59.155757+00:00"
+ },
+ {
+  "id": "2026-12-30T15:37:00.151084+00:00|GOLD",
+  "cat": "rates_up",
+  "instr": "GOLD",
+  "dir": "down",
+  "strength": 3,
+  "chg": -0.621,
+  "outcome": "win",
+  "talk": false,
+  "at": "2026-12-30T15:37:00.151084+00:00"
+ },
+ {
+  "id": "2026-12-30T15:37:00.151084+00:00|OIL",
+  "cat": "rates_up",
+  "instr": "OIL",
+  "dir": "down",
+  "strength": 1,
+  "chg": -0.625,
+  "outcome": "win",
+  "talk": false,
+  "at": "2026-12-30T15:37:00.151084+00:00"
  }
 ]
