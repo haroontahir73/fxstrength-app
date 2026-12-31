@@ -1,5 +1,57 @@
 [
  {
+  "when": "31 Dec 12:32 UTC",
+  "iso": "2026-12-31T12:32:38.857839+00:00",
+  "cat": "geo_escalation",
+  "title": "OIL STRONG LONG | GEOPOLITICS - escalation",
+  "body": "\ud83d\udea8 GEOPOLITICS \u2014 escalation\n\nRisk of Fresh Iran Strikes Sees Israel Convene Security Cabinet - Bloomberg.com  (Bloomberg.com)\n\nWHY: War scares people into buying safety, and it threatens the supply of oil coming out of the region.\n\nGOLD   \u2193    mild short bias - FLIPPED - see the reality check below\n        [often right (61% of 83) but the move is tiny]\nSILVER \u2192    no clean read - no measurable edge - it is half an industrial metal\nOIL    \u2191\u2191\u2191  STRONG \u2014 go hunt longs - supply at risk = price up fast\n        [CONFIDENT - right 63% of 83 past cases]\n\nNOW  DXY 107.05 (+0.0%)   US10Y 5.06 (-0.2%)\n\nREALITY CHECK: gold is FALLING while yields and oil RISE. The market is trading oil -> inflation -> rates stay high, NOT safety. Right now scary news pushes gold DOWN, not up.\n\nFLIP: any hint of a ceasefire and the whole premium comes straight out",
+  "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQVGhwMnJfT1g5T0d3b3RhVHBkekg0ZnhUNnI0dDN0UnR5VzJSUFFtX1F4c0RYcDMxZ080a2k0SVNVQ2tBcTc5SUFHSVhUbHlYYmVwRWRGX05DN0F4WmhaVm5pVDM5ZmdRbGxQRE1VTGwzTFdyaVQ1YW1oNmpDallDRURPS2NjYy1XdWxEWmRhZHltaGlWVkRaLV9YV2s0ckJNd20yWERIRWh2ZVptVjh3M1BZWkFtZw?oc=5",
+  "talk": false,
+  "pushed": true,
+  "queued_for_retry": false,
+  "push_error": "",
+  "px": {},
+  "parts": {
+   "emoji": "\ud83d\udea8",
+   "label": "GEOPOLITICS \u2014 escalation",
+   "headline": "Risk of Fresh Iran Strikes Sees Israel Convene Security Cabinet - Bloomberg.com",
+   "src": "Bloomberg.com",
+   "why": "War scares people into buying safety, and it threatens the supply of oil coming out of the region.",
+   "leans": [
+    {
+     "label": "GOLD",
+     "arrow": "\u2193",
+     "dir": "down",
+     "strength": 1,
+     "call": "mild short bias",
+     "reason": "FLIPPED - see the reality check below",
+     "record": "often right (61% of 83) but the move is tiny"
+    },
+    {
+     "label": "SILVER",
+     "arrow": "\u2192",
+     "dir": "flat",
+     "strength": 0,
+     "call": "no clean read",
+     "reason": "no measurable edge - it is half an industrial metal",
+     "record": ""
+    },
+    {
+     "label": "OIL",
+     "arrow": "\u2191\u2191\u2191",
+     "dir": "up",
+     "strength": 3,
+     "call": "STRONG \u2014 go hunt longs",
+     "reason": "supply at risk = price up fast",
+     "record": "CONFIDENT - right 63% of 83 past cases"
+    }
+   ],
+   "snap": "NOW  DXY 107.05 (+0.0%)   US10Y 5.06 (-0.2%)",
+   "reality": "REALITY CHECK: gold is FALLING while yields and oil RISE. The market is trading oil -> inflation -> rates stay high, NOT safety. Right now scary news pushes gold DOWN, not up.",
+   "flip": "any hint of a ceasefire and the whole premium comes straight out"
+  }
+ },
+ {
   "when": "31 Dec 10:55 UTC",
   "iso": "2026-12-31T10:55:22.537825+00:00",
   "cat": "rates_up",
@@ -3221,62 +3273,6 @@
    "snap": "NOW  Gold 3,599 (-1.3%)   Silver 41.86 (-1.3%)   WTI 79.99 (-1.2%)   DXY 106.46 (+0.4%)   US10Y 5.04 (+0.2%)",
    "reality": "",
    "flip": "these deals break \u2014 one broken truce and it all goes back on"
-  }
- },
- {
-  "when": "28 Dec 14:54 UTC",
-  "iso": "2026-12-28T14:54:27.250515+00:00",
-  "cat": "rates_up",
-  "title": "GOLD STRONG SHORT | FED - leaning toward higher rates",
-  "body": "\ud83d\udcb5 FED \u2014 leaning toward higher rates\n\nGold slides over 1% as strong dollar, Fed hike bets weigh - MSN  (MSN)\n\nWHY: Higher US rates make cash and bonds pay more. Gold pays you nothing to hold it, so it becomes less attractive and money leaves it.\n\nGOLD   \u2193\u2193\u2193  STRONG \u2014 go hunt shorts - rates up = gold's worst enemy\n        [NOT TESTED - no history to judge this on]\nSILVER \u2193    mild short bias - same hit as gold, only bigger (eased by self-check)\n        [NOT TESTED - no history to judge this on]\nOIL    \u2193    mild short bias - only indirectly, via slower growth\n        [NOT TESTED - no history to judge this on]\n\nNOW  Gold 3,599 (-1.3%)   Silver 41.91 (-1.2%)   WTI 80.43 (-0.6%)   DXY 106.35 (+0.3%)   US10Y 5.01 (-0.3%)\n\nFLIP: a weak US jobs or inflation number takes this straight back off",
-  "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQOXNQMEZrT0xINmZudkswSGp2ejVxVUx6VE9JLWRyTVNJQk1sZ2U4UmtVSndDUldaSkNJbVZmRVdPZmFOQlZxckFWOTRycEdGclF6Ni1yVl9uczRVR0dPaEVZd0NEczJjYnZDb3pldDdHdjBhbG5qenh1a1Q0QWM3M3VYY29BdTU4VWxUclFxMDJUeHJYRDJHLTAwbFg1cV9Td0xjQ0U4UmRvZUVLbE9wb1RzeW80OGtVaDN2RXJBS1ZDU092cFV2bDJiSURpZw?oc=5",
-  "talk": false,
-  "pushed": true,
-  "queued_for_retry": false,
-  "push_error": "",
-  "px": {
-   "Gold": 3598.9,
-   "Silver": 41.905,
-   "WTI": 80.43
-  },
-  "parts": {
-   "emoji": "\ud83d\udcb5",
-   "label": "FED \u2014 leaning toward higher rates",
-   "headline": "Gold slides over 1% as strong dollar, Fed hike bets weigh - MSN",
-   "src": "MSN",
-   "why": "Higher US rates make cash and bonds pay more. Gold pays you nothing to hold it, so it becomes less attractive and money leaves it.",
-   "leans": [
-    {
-     "label": "GOLD",
-     "arrow": "\u2193\u2193\u2193",
-     "dir": "down",
-     "strength": 3,
-     "call": "STRONG \u2014 go hunt shorts",
-     "reason": "rates up = gold's worst enemy",
-     "record": "NOT TESTED - no history to judge this on"
-    },
-    {
-     "label": "SILVER",
-     "arrow": "\u2193",
-     "dir": "down",
-     "strength": 1,
-     "call": "mild short bias",
-     "reason": "same hit as gold, only bigger (eased by self-check)",
-     "record": "NOT TESTED - no history to judge this on"
-    },
-    {
-     "label": "OIL",
-     "arrow": "\u2193",
-     "dir": "down",
-     "strength": 1,
-     "call": "mild short bias",
-     "reason": "only indirectly, via slower growth",
-     "record": "NOT TESTED - no history to judge this on"
-    }
-   ],
-   "snap": "NOW  Gold 3,599 (-1.3%)   Silver 41.91 (-1.2%)   WTI 80.43 (-0.6%)   DXY 106.35 (+0.3%)   US10Y 5.01 (-0.3%)",
-   "reality": "",
-   "flip": "a weak US jobs or inflation number takes this straight back off"
   }
  }
 ]
