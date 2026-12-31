@@ -1,5 +1,57 @@
 [
  {
+  "when": "31 Dec 10:55 UTC",
+  "iso": "2026-12-31T10:55:22.537825+00:00",
+  "cat": "rates_up",
+  "title": "GOLD STRONG SHORT | FED - leaning toward higher rates",
+  "body": "\ud83d\udcb5 FED \u2014 leaning toward higher rates\n\nGold heads for worst year since 2013 amid hawkish Fed outlook - FXStreet  (FXStreet)\n\nWHY: Higher US rates make cash and bonds pay more. Gold pays you nothing to hold it, so it becomes less attractive and money leaves it.\n\nGOLD   \u2193\u2193\u2193  STRONG \u2014 go hunt shorts - rates up = gold's worst enemy\n        [NOT TESTED - no history to judge this on]\nSILVER \u2193    mild short bias - same hit as gold, only bigger (eased by self-check)\n        [NOT TESTED - no history to judge this on]\nOIL    \u2193    mild short bias - only indirectly, via slower growth\n        [NOT TESTED - no history to judge this on]\n\nNOW  DXY 106.98 (-0.0%)   US10Y 5.06 (-0.2%)\n\nREALITY CHECK: gold is FALLING while yields and oil RISE. The market is trading oil -> inflation -> rates stay high, NOT safety. Right now scary news pushes gold DOWN, not up.\n\nFLIP: a weak US jobs or inflation number takes this straight back off",
+  "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNckd3aXBxNzZON2dORl94TWd6ZkZGV3BvQ1ItR0h2Ykx3Y2xPMndnTnJXODd1R2JQZERTY3VWVU5pa1RXUUxNeFEtS01WeFJETlFZZUIya0o4QjVOTE5GZTRnZXhlN1hUQTJ0QzAwNDRoRGRIUnNacUZBdkcweGxRZFdmejUybVd0MG9mMVByYUVMczg5OG9UTHdPX2diVGpHc0VxMWloOFQ4bGtXWThxN0Vn?oc=5",
+  "talk": false,
+  "pushed": true,
+  "queued_for_retry": false,
+  "push_error": "",
+  "px": {},
+  "parts": {
+   "emoji": "\ud83d\udcb5",
+   "label": "FED \u2014 leaning toward higher rates",
+   "headline": "Gold heads for worst year since 2013 amid hawkish Fed outlook - FXStreet",
+   "src": "FXStreet",
+   "why": "Higher US rates make cash and bonds pay more. Gold pays you nothing to hold it, so it becomes less attractive and money leaves it.",
+   "leans": [
+    {
+     "label": "GOLD",
+     "arrow": "\u2193\u2193\u2193",
+     "dir": "down",
+     "strength": 3,
+     "call": "STRONG \u2014 go hunt shorts",
+     "reason": "rates up = gold's worst enemy",
+     "record": "NOT TESTED - no history to judge this on"
+    },
+    {
+     "label": "SILVER",
+     "arrow": "\u2193",
+     "dir": "down",
+     "strength": 1,
+     "call": "mild short bias",
+     "reason": "same hit as gold, only bigger (eased by self-check)",
+     "record": "NOT TESTED - no history to judge this on"
+    },
+    {
+     "label": "OIL",
+     "arrow": "\u2193",
+     "dir": "down",
+     "strength": 1,
+     "call": "mild short bias",
+     "reason": "only indirectly, via slower growth",
+     "record": "NOT TESTED - no history to judge this on"
+    }
+   ],
+   "snap": "NOW  DXY 106.98 (-0.0%)   US10Y 5.06 (-0.2%)",
+   "reality": "REALITY CHECK: gold is FALLING while yields and oil RISE. The market is trading oil -> inflation -> rates stay high, NOT safety. Right now scary news pushes gold DOWN, not up.",
+   "flip": "a weak US jobs or inflation number takes this straight back off"
+  }
+ },
+ {
   "when": "31 Dec 10:45 UTC",
   "iso": "2026-12-31T10:45:39.243255+00:00",
   "cat": "rates_up",
@@ -3225,62 +3277,6 @@
    "snap": "NOW  Gold 3,599 (-1.3%)   Silver 41.91 (-1.2%)   WTI 80.43 (-0.6%)   DXY 106.35 (+0.3%)   US10Y 5.01 (-0.3%)",
    "reality": "",
    "flip": "a weak US jobs or inflation number takes this straight back off"
-  }
- },
- {
-  "when": "28 Dec 13:05 UTC",
-  "iso": "2026-12-28T13:05:15.234172+00:00",
-  "cat": "rates_down",
-  "title": "SILVER STRONG LONG | FED - leaning toward rate cuts",
-  "body": "\ud83d\udcb8 FED \u2014 leaning toward rate cuts\n\nTrump Blasts Fed as 'Most Dangerous Enemy,' Demands Rate Cuts - Bitcoin News  (Bitcoin News)\n\nWHY: Lower US rates mean cash pays you less, so holding gold costs you nothing in lost interest. The dollar usually weakens too, and everything priced in dollars gets cheaper for the rest of the world.\n\nGOLD   \u2191    mild long bias - cheaper money is gold's best friend (eased by self-check)\n        [NOT TESTED - no history to judge this on]\nSILVER \u2191\u2191\u2191  STRONG \u2014 go hunt longs - follows gold up, only harder\n        [NOT TESTED - no history to judge this on]\nOIL    \u2191    mild long bias - weaker dollar + a bit more growth\n        [NOT TESTED - no history to judge this on]\n\nNOW  Gold 3,609 (-1.0%)   Silver 41.95 (-1.1%)   WTI 80.88 (-0.1%)   DXY 106.39 (+0.3%)   US10Y 5.03 (+0.0%)\n\nFLIP: a hot inflation print would kill the cut hopes",
-  "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNTm9WTkFESEYybjI1RS1UTU1TUW85QkVYWWh3R051U2VsaGh4NzVsVFhIc0xrd1RRcmVUTnY3a2ktR0dKbUNDLWVDNTgyUF9GaFBHaTdKbjB0VVhFSlpETE9xS3EtRUR3clhGdVhLQnZqY3R1bThVTDE1LXp2bkdlZW5VbkpoTGNfdVkzLXBFYXZ1RkVUTVc0?oc=5",
-  "talk": false,
-  "pushed": true,
-  "queued_for_retry": false,
-  "push_error": "",
-  "px": {
-   "Gold": 3608.9,
-   "Silver": 41.955,
-   "WTI": 80.88
-  },
-  "parts": {
-   "emoji": "\ud83d\udcb8",
-   "label": "FED \u2014 leaning toward rate cuts",
-   "headline": "Trump Blasts Fed as 'Most Dangerous Enemy,' Demands Rate Cuts - Bitcoin News",
-   "src": "Bitcoin News",
-   "why": "Lower US rates mean cash pays you less, so holding gold costs you nothing in lost interest. The dollar usually weakens too, and everything priced in dollars gets cheaper for the rest of the world.",
-   "leans": [
-    {
-     "label": "GOLD",
-     "arrow": "\u2191",
-     "dir": "up",
-     "strength": 1,
-     "call": "mild long bias",
-     "reason": "cheaper money is gold's best friend (eased by self-check)",
-     "record": "NOT TESTED - no history to judge this on"
-    },
-    {
-     "label": "SILVER",
-     "arrow": "\u2191\u2191\u2191",
-     "dir": "up",
-     "strength": 3,
-     "call": "STRONG \u2014 go hunt longs",
-     "reason": "follows gold up, only harder",
-     "record": "NOT TESTED - no history to judge this on"
-    },
-    {
-     "label": "OIL",
-     "arrow": "\u2191",
-     "dir": "up",
-     "strength": 1,
-     "call": "mild long bias",
-     "reason": "weaker dollar + a bit more growth",
-     "record": "NOT TESTED - no history to judge this on"
-    }
-   ],
-   "snap": "NOW  Gold 3,609 (-1.0%)   Silver 41.95 (-1.1%)   WTI 80.88 (-0.1%)   DXY 106.39 (+0.3%)   US10Y 5.03 (+0.0%)",
-   "reality": "",
-   "flip": "a hot inflation print would kill the cut hopes"
   }
  }
 ]
