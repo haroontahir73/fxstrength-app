@@ -1,5 +1,57 @@
 [
  {
+  "when": "31 Dec 05:45 UTC",
+  "iso": "2026-12-31T05:45:19.292212+00:00",
+  "cat": "geo_escalation",
+  "title": "OIL STRONG LONG | GEOPOLITICS - escalation",
+  "body": "\ud83d\udea8 GEOPOLITICS \u2014 escalation\n\nIsraeli Military on High Alert Amid Possible US Strike on Iran... - www.jordannews.jo  (www.jordannews.jo)\n\nWHY: War scares people into buying safety, and it threatens the supply of oil coming out of the region.\n\nGOLD   \u2193    mild short bias - FLIPPED - see the reality check below\n        [often right (61% of 83) but the move is tiny]\nSILVER \u2192    no clean read - no measurable edge - it is half an industrial metal\nOIL    \u2191\u2191\u2191  STRONG \u2014 go hunt longs - supply at risk = price up fast\n        [CONFIDENT - right 63% of 83 past cases]\n\nNOW  DXY 107.03 (+0.0%)   US10Y 5.06 (-0.2%)\n\nREALITY CHECK: gold is FALLING while yields and oil RISE. The market is trading oil -> inflation -> rates stay high, NOT safety. Right now scary news pushes gold DOWN, not up.\n\nFLIP: any hint of a ceasefire and the whole premium comes straight out",
+  "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPLVVURUp4X0lKRWdWaURVUjE5ZTRyNF9lNXRHMjRHdl9RNHhNcjA3UThKU3NWWUJDUkphbjljYXhNMVJJY3RQc3JaNm9ValMyUEdpVEQwUE9fc0x1cmRROFhPU21kSWFNVTNxcFJ2UUJhZDE5WXZiY0lLNGtvN0VLVnoweWZuNGxhVE9QNWpkWFVTV3N4c0RwVEs5SlpQWEN4TXJlaEd2b1BjeEFBUUlrSzZqVVo5WEJJ?oc=5",
+  "talk": false,
+  "pushed": true,
+  "queued_for_retry": false,
+  "push_error": "",
+  "px": {},
+  "parts": {
+   "emoji": "\ud83d\udea8",
+   "label": "GEOPOLITICS \u2014 escalation",
+   "headline": "Israeli Military on High Alert Amid Possible US Strike on Iran... - www.jordannews.jo",
+   "src": "www.jordannews.jo",
+   "why": "War scares people into buying safety, and it threatens the supply of oil coming out of the region.",
+   "leans": [
+    {
+     "label": "GOLD",
+     "arrow": "\u2193",
+     "dir": "down",
+     "strength": 1,
+     "call": "mild short bias",
+     "reason": "FLIPPED - see the reality check below",
+     "record": "often right (61% of 83) but the move is tiny"
+    },
+    {
+     "label": "SILVER",
+     "arrow": "\u2192",
+     "dir": "flat",
+     "strength": 0,
+     "call": "no clean read",
+     "reason": "no measurable edge - it is half an industrial metal",
+     "record": ""
+    },
+    {
+     "label": "OIL",
+     "arrow": "\u2191\u2191\u2191",
+     "dir": "up",
+     "strength": 3,
+     "call": "STRONG \u2014 go hunt longs",
+     "reason": "supply at risk = price up fast",
+     "record": "CONFIDENT - right 63% of 83 past cases"
+    }
+   ],
+   "snap": "NOW  DXY 107.03 (+0.0%)   US10Y 5.06 (-0.2%)",
+   "reality": "REALITY CHECK: gold is FALLING while yields and oil RISE. The market is trading oil -> inflation -> rates stay high, NOT safety. Right now scary news pushes gold DOWN, not up.",
+   "flip": "any hint of a ceasefire and the whole premium comes straight out"
+  }
+ },
+ {
   "when": "31 Dec 04:52 UTC",
   "iso": "2026-12-31T04:52:43.987657+00:00",
   "cat": "rates_up",
@@ -3245,62 +3297,6 @@
    "snap": "NOW  Gold 3,613 (-0.9%)   Silver 41.92 (-1.2%)   WTI 81.21 (+0.3%)   DXY 106.31 (+0.2%)   US10Y 5.03 (+0.0%)",
    "reality": "",
    "flip": "a weak US jobs or inflation number takes this straight back off"
-  }
- },
- {
-  "when": "28 Dec 09:21 UTC",
-  "iso": "2026-12-28T09:21:00.354664+00:00",
-  "cat": "geo_escalation",
-  "title": "TALK | OIL LONG | GEOPOLITICS - escalation",
-  "body": "\ud83d\udea8 GEOPOLITICS \u2014 escalation\n\nFinancialJuice: Trump: Cuba is \u2018ready to talk\u2019 following US military strikes - Politico\n\n^ This is TALK, not something that has happened yet. Conviction cut one notch.\n\nWHY: War scares people into buying safety, and it threatens the supply of oil coming out of the region.\n\nGOLD   \u2191    mild long bias - the classic panic buy\n        [often right (61% of 83) but the move is tiny]\nSILVER \u2192    no clean read - no measurable edge - it is half an industrial metal\nOIL    \u2191\u2191   look for longs - supply at risk = price up fast (talk, not action yet)\n        [CONFIDENT - right 63% of 83 past cases]\n\nNOW  Gold 3,614 (-0.9%)   Silver 41.93 (-1.2%)   WTI 81.18 (+0.3%)   DXY 106.43 (+0.3%)   US10Y 5.03 (+0.0%)\n\nFLIP: any hint of a ceasefire and the whole premium comes straight out",
-  "link": "https://www.financialjuice.com/News/9909052/Trump-Cuba-is-ready-to-talk-following-US-military-strikes---Politico.aspx?xy=rss",
-  "talk": true,
-  "pushed": true,
-  "queued_for_retry": false,
-  "push_error": "",
-  "px": {
-   "Gold": 3613.6,
-   "Silver": 41.93,
-   "WTI": 81.18
-  },
-  "parts": {
-   "emoji": "\ud83d\udea8",
-   "label": "GEOPOLITICS \u2014 escalation",
-   "headline": "FinancialJuice: Trump: Cuba is \u2018ready to talk\u2019 following US military strikes - Politico",
-   "src": "",
-   "why": "War scares people into buying safety, and it threatens the supply of oil coming out of the region.",
-   "leans": [
-    {
-     "label": "GOLD",
-     "arrow": "\u2191",
-     "dir": "up",
-     "strength": 1,
-     "call": "mild long bias",
-     "reason": "the classic panic buy",
-     "record": "often right (61% of 83) but the move is tiny"
-    },
-    {
-     "label": "SILVER",
-     "arrow": "\u2192",
-     "dir": "flat",
-     "strength": 0,
-     "call": "no clean read",
-     "reason": "no measurable edge - it is half an industrial metal",
-     "record": ""
-    },
-    {
-     "label": "OIL",
-     "arrow": "\u2191\u2191",
-     "dir": "up",
-     "strength": 2,
-     "call": "look for longs",
-     "reason": "supply at risk = price up fast (talk, not action yet)",
-     "record": "CONFIDENT - right 63% of 83 past cases"
-    }
-   ],
-   "snap": "NOW  Gold 3,614 (-0.9%)   Silver 41.93 (-1.2%)   WTI 81.18 (+0.3%)   DXY 106.43 (+0.3%)   US10Y 5.03 (+0.0%)",
-   "reality": "",
-   "flip": "any hint of a ceasefire and the whole premium comes straight out"
   }
  }
 ]
