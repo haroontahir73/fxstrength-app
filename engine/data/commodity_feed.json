@@ -1,5 +1,57 @@
 [
  {
+  "when": "31 Dec 03:07 UTC",
+  "iso": "2026-12-31T03:07:19.739631+00:00",
+  "cat": "rates_up",
+  "title": "GOLD STRONG SHORT | FED - leaning toward higher rates",
+  "body": "\ud83d\udcb5 FED \u2014 leaning toward higher rates\n\nFed Minutes Signal Further Rate Hikes in 2027; Hong Kong Gold Stocks Under Pressure in Early Trading, Tongguan Gold Falls More Than 3% at One Point - BigGo Finance  (BigGo Finance)\n\nWHY: Higher US rates make cash and bonds pay more. Gold pays you nothing to hold it, so it becomes less attractive and money leaves it.\n\nGOLD   \u2193\u2193\u2193  STRONG \u2014 go hunt shorts - rates up = gold's worst enemy\n        [NOT TESTED - no history to judge this on]\nSILVER \u2193    mild short bias - same hit as gold, only bigger (eased by self-check)\n        [NOT TESTED - no history to judge this on]\nOIL    \u2193    mild short bias - only indirectly, via slower growth\n        [NOT TESTED - no history to judge this on]\n\nNOW  DXY 106.97 (-0.0%)   US10Y 5.06 (-0.2%)\n\nFLIP: a weak US jobs or inflation number takes this straight back off",
+  "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBnZEVvSjZXeXhfYklaWWlqN0plVGtuVXRhOFI5cUxZNlNmUzl1TnBteTkwMExvSG4yWG1lVGk4ejFaOTUxUGZnOWM2QVNOM0hSdzJNTzJTeVk4aGYwNkx1WE1QRllKbDdETWZzVFczaFlkQmtQM3c?oc=5",
+  "talk": false,
+  "pushed": true,
+  "queued_for_retry": false,
+  "push_error": "",
+  "px": {},
+  "parts": {
+   "emoji": "\ud83d\udcb5",
+   "label": "FED \u2014 leaning toward higher rates",
+   "headline": "Fed Minutes Signal Further Rate Hikes in 2027; Hong Kong Gold Stocks Under Pressure in Early Trading, Tongguan Gold Falls More Than 3% at One Point - BigGo Finance",
+   "src": "BigGo Finance",
+   "why": "Higher US rates make cash and bonds pay more. Gold pays you nothing to hold it, so it becomes less attractive and money leaves it.",
+   "leans": [
+    {
+     "label": "GOLD",
+     "arrow": "\u2193\u2193\u2193",
+     "dir": "down",
+     "strength": 3,
+     "call": "STRONG \u2014 go hunt shorts",
+     "reason": "rates up = gold's worst enemy",
+     "record": "NOT TESTED - no history to judge this on"
+    },
+    {
+     "label": "SILVER",
+     "arrow": "\u2193",
+     "dir": "down",
+     "strength": 1,
+     "call": "mild short bias",
+     "reason": "same hit as gold, only bigger (eased by self-check)",
+     "record": "NOT TESTED - no history to judge this on"
+    },
+    {
+     "label": "OIL",
+     "arrow": "\u2193",
+     "dir": "down",
+     "strength": 1,
+     "call": "mild short bias",
+     "reason": "only indirectly, via slower growth",
+     "record": "NOT TESTED - no history to judge this on"
+    }
+   ],
+   "snap": "NOW  DXY 106.97 (-0.0%)   US10Y 5.06 (-0.2%)",
+   "reality": "",
+   "flip": "a weak US jobs or inflation number takes this straight back off"
+  }
+ },
+ {
   "when": "31 Dec 01:22 UTC",
   "iso": "2026-12-31T01:22:12.330622+00:00",
   "cat": "rates_up",
@@ -3255,62 +3307,6 @@
     }
    ],
    "snap": "NOW  Gold 3,607 (-1.1%)   Silver 41.83 (-1.4%)   WTI 81.51 (+0.7%)   DXY 106.36 (+0.3%)   US10Y 5.03 (+0.0%)",
-   "reality": "",
-   "flip": "a weak US jobs or inflation number takes this straight back off"
-  }
- },
- {
-  "when": "28 Dec 05:53 UTC",
-  "iso": "2026-12-28T05:53:33.561765+00:00",
-  "cat": "rates_up",
-  "title": "GOLD STRONG SHORT | FED - leaning toward higher rates",
-  "body": "\ud83d\udcb5 FED \u2014 leaning toward higher rates\n\nGold Prices Fall 1% as Dollar Strengthens, Rate Hike Bets Grow... - Jordan News  (Jordan News)\n\nWHY: Higher US rates make cash and bonds pay more. Gold pays you nothing to hold it, so it becomes less attractive and money leaves it.\n\nGOLD   \u2193\u2193\u2193  STRONG \u2014 go hunt shorts - rates up = gold's worst enemy\n        [NOT TESTED - no history to judge this on]\nSILVER \u2193    mild short bias - same hit as gold, only bigger (eased by self-check)\n        [NOT TESTED - no history to judge this on]\nOIL    \u2193    mild short bias - only indirectly, via slower growth\n        [NOT TESTED - no history to judge this on]\n\nNOW  Gold 3,621 (-0.7%)   Silver 42.20 (-0.5%)   WTI 81.11 (+0.2%)   DXY 106.32 (+0.2%)   US10Y 5.03 (+0.0%)\n\nFLIP: a weak US jobs or inflation number takes this straight back off",
-  "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNZkxPX1ZHb2FYWDVKWldCa0cyWW1xS1hNNkwzdVNrY3ZheDNzZW4wa1p1Y0tQNUtFRzQ5WU1wMFVsWXBJV0d2TWRfU1UzSnVEWHlPQTJXYnN3QXFGeUtiWGVTd2xBcEJ1Z2t1WHNCUkxKUm44cDJhMFFDX2Y5VGNKZ2dJNURoODl5MVlVb3lKWkVYOGJSZjdvTUNPNjVBSFNyQXM5QXlpZGZKUkFX?oc=5",
-  "talk": false,
-  "pushed": true,
-  "queued_for_retry": false,
-  "push_error": "",
-  "px": {
-   "Gold": 3620.7,
-   "Silver": 42.2,
-   "WTI": 81.11
-  },
-  "parts": {
-   "emoji": "\ud83d\udcb5",
-   "label": "FED \u2014 leaning toward higher rates",
-   "headline": "Gold Prices Fall 1% as Dollar Strengthens, Rate Hike Bets Grow... - Jordan News",
-   "src": "Jordan News",
-   "why": "Higher US rates make cash and bonds pay more. Gold pays you nothing to hold it, so it becomes less attractive and money leaves it.",
-   "leans": [
-    {
-     "label": "GOLD",
-     "arrow": "\u2193\u2193\u2193",
-     "dir": "down",
-     "strength": 3,
-     "call": "STRONG \u2014 go hunt shorts",
-     "reason": "rates up = gold's worst enemy",
-     "record": "NOT TESTED - no history to judge this on"
-    },
-    {
-     "label": "SILVER",
-     "arrow": "\u2193",
-     "dir": "down",
-     "strength": 1,
-     "call": "mild short bias",
-     "reason": "same hit as gold, only bigger (eased by self-check)",
-     "record": "NOT TESTED - no history to judge this on"
-    },
-    {
-     "label": "OIL",
-     "arrow": "\u2193",
-     "dir": "down",
-     "strength": 1,
-     "call": "mild short bias",
-     "reason": "only indirectly, via slower growth",
-     "record": "NOT TESTED - no history to judge this on"
-    }
-   ],
-   "snap": "NOW  Gold 3,621 (-0.7%)   Silver 42.20 (-0.5%)   WTI 81.11 (+0.2%)   DXY 106.32 (+0.2%)   US10Y 5.03 (+0.0%)",
    "reality": "",
    "flip": "a weak US jobs or inflation number takes this straight back off"
   }
