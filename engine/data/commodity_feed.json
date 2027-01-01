@@ -1,5 +1,57 @@
 [
  {
+  "when": "01 Jan 01:22 UTC",
+  "iso": "2027-01-01T01:22:44.249924+00:00",
+  "cat": "geo_escalation",
+  "title": "OIL STRONG LONG | GEOPOLITICS - escalation",
+  "body": "\ud83d\udea8 GEOPOLITICS \u2014 escalation\n\nOil jumps 7% as Trump weighs new Iran strikes and Tehran says it is \"ready for war\" - CEO Economy  (CEO Economy)\n\nWHY: War scares people into buying safety, and it threatens the supply of oil coming out of the region.\n\nGOLD   \u2193    mild short bias - FLIPPED - see the reality check below\n        [often right (61% of 83) but the move is tiny]\nSILVER \u2192    no clean read - no measurable edge - it is half an industrial metal\nOIL    \u2191\u2191\u2191  STRONG \u2014 go hunt longs - supply at risk = price up fast\n        [CONFIDENT - right 63% of 83 past cases]\n\nNOW  DXY 107.45 (+0.4%)   US10Y 5.20 (+2.8%)\n\nREALITY CHECK: gold is FALLING while yields and oil RISE. The market is trading oil -> inflation -> rates stay high, NOT safety. Right now scary news pushes gold DOWN, not up.\n\nFLIP: any hint of a ceasefire and the whole premium comes straight out",
+  "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOSmZlRkUxeUhCYnh3SUdHNXBfekZNYm5lbDN3ZmZWYjlrNnJBTEo2NWdqRk1kWHV4akltVGM5bGUxNGpxZEdlWlp1dDIyM1hYUWdSNVVxMDhiUzNNX0NyQTBPS3NKMDVNTkkxaTZYSmNGODhwckFRSjMwVi1weUVoNzJZYzU1Z3dwTUFqVVlTS1FMX0NaaEdtVGlFcURoZXJod19J?oc=5",
+  "talk": false,
+  "pushed": true,
+  "queued_for_retry": false,
+  "push_error": "",
+  "px": {},
+  "parts": {
+   "emoji": "\ud83d\udea8",
+   "label": "GEOPOLITICS \u2014 escalation",
+   "headline": "Oil jumps 7% as Trump weighs new Iran strikes and Tehran says it is \"ready for war\" - CEO Economy",
+   "src": "CEO Economy",
+   "why": "War scares people into buying safety, and it threatens the supply of oil coming out of the region.",
+   "leans": [
+    {
+     "label": "GOLD",
+     "arrow": "\u2193",
+     "dir": "down",
+     "strength": 1,
+     "call": "mild short bias",
+     "reason": "FLIPPED - see the reality check below",
+     "record": "often right (61% of 83) but the move is tiny"
+    },
+    {
+     "label": "SILVER",
+     "arrow": "\u2192",
+     "dir": "flat",
+     "strength": 0,
+     "call": "no clean read",
+     "reason": "no measurable edge - it is half an industrial metal",
+     "record": ""
+    },
+    {
+     "label": "OIL",
+     "arrow": "\u2191\u2191\u2191",
+     "dir": "up",
+     "strength": 3,
+     "call": "STRONG \u2014 go hunt longs",
+     "reason": "supply at risk = price up fast",
+     "record": "CONFIDENT - right 63% of 83 past cases"
+    }
+   ],
+   "snap": "NOW  DXY 107.45 (+0.4%)   US10Y 5.20 (+2.8%)",
+   "reality": "REALITY CHECK: gold is FALLING while yields and oil RISE. The market is trading oil -> inflation -> rates stay high, NOT safety. Right now scary news pushes gold DOWN, not up.",
+   "flip": "any hint of a ceasefire and the whole premium comes straight out"
+  }
+ },
+ {
   "when": "01 Jan 00:30 UTC",
   "iso": "2027-01-01T00:30:34.315631+00:00",
   "cat": "geo_deescalation",
@@ -3185,62 +3237,6 @@
    "snap": "NOW  Gold 3,623 (+0.6%)   Silver 42.67 (+2.7%)   WTI 80.93 (+1.3%)   DXY 106.44 (+0.0%)   US10Y 5.04 (+0.2%)",
    "reality": "",
    "flip": "a weak US jobs or inflation number takes this straight back off"
-  }
- },
- {
-  "when": "29 Dec 03:03 UTC",
-  "iso": "2026-12-29T03:03:22.310529+00:00",
-  "cat": "oil_supply_tight",
-  "title": "OIL STRONG LONG | OIL - supply getting tighter",
-  "body": "\ud83d\udee2 OIL \u2014 supply getting tighter\n\nCrude Oil Edges Higher but Gains Capped as Strait of Hormuz Risk Vies With Rising US Inventories - BigGo Finance  (BigGo Finance)\n\nWHY: Fewer barrels reaching the market than people expected. Buyers chase what is left, so the price goes up.\n\nGOLD   \u2192    no clean read - the inflation-hedge step does not hold up in the data\nSILVER \u2192    no clean read - measured against the call\nOIL    \u2191\u2191\u2191  STRONG \u2014 go hunt longs - the direct hit\n        [CONFIDENT - right 63% of 54 past cases]\n\nNOW  Gold 3,622 (+0.5%)   Silver 42.45 (+2.1%)   WTI 80.76 (+1.1%)   DXY 106.39 (-0.0%)   US10Y 5.04 (+0.2%)\n\nFLIP: if the disruption turns out to be small or short, it fades within days",
-  "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9wM09UeEg4bnBoX0JyU3d0U09zdzVReDh3cGVpUzAtSGM2TzVvX1JIc2VseFAyRVVqLUk2c1Z3T2d5RjNiUlhHYzJfeUc1MV9fQ1A5ckdHRjVTSUo1SF9ZeWFNSG14YlljWVRtYkdRYUlXQVpkT1E?oc=5",
-  "talk": false,
-  "pushed": true,
-  "queued_for_retry": false,
-  "push_error": "",
-  "px": {
-   "Gold": 3622.5,
-   "Silver": 42.445,
-   "WTI": 80.76
-  },
-  "parts": {
-   "emoji": "\ud83d\udee2",
-   "label": "OIL \u2014 supply getting tighter",
-   "headline": "Crude Oil Edges Higher but Gains Capped as Strait of Hormuz Risk Vies With Rising US Inventories - BigGo Finance",
-   "src": "BigGo Finance",
-   "why": "Fewer barrels reaching the market than people expected. Buyers chase what is left, so the price goes up.",
-   "leans": [
-    {
-     "label": "GOLD",
-     "arrow": "\u2192",
-     "dir": "flat",
-     "strength": 0,
-     "call": "no clean read",
-     "reason": "the inflation-hedge step does not hold up in the data",
-     "record": ""
-    },
-    {
-     "label": "SILVER",
-     "arrow": "\u2192",
-     "dir": "flat",
-     "strength": 0,
-     "call": "no clean read",
-     "reason": "measured against the call",
-     "record": ""
-    },
-    {
-     "label": "OIL",
-     "arrow": "\u2191\u2191\u2191",
-     "dir": "up",
-     "strength": 3,
-     "call": "STRONG \u2014 go hunt longs",
-     "reason": "the direct hit",
-     "record": "CONFIDENT - right 63% of 54 past cases"
-    }
-   ],
-   "snap": "NOW  Gold 3,622 (+0.5%)   Silver 42.45 (+2.1%)   WTI 80.76 (+1.1%)   DXY 106.39 (-0.0%)   US10Y 5.04 (+0.2%)",
-   "reality": "",
-   "flip": "if the disruption turns out to be small or short, it fades within days"
   }
  }
 ]
