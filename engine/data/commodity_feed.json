@@ -1,5 +1,57 @@
 [
  {
+  "when": "02 Jan 15:51 UTC",
+  "iso": "2027-01-02T15:51:38.209395+00:00",
+  "cat": "geo_escalation",
+  "title": "TALK | OIL LONG | GEOPOLITICS - escalation",
+  "body": "\ud83d\udea8 GEOPOLITICS \u2014 escalation\n\nTrump Says He Had \"An Absolute Duty\" To Strike Iran - SRN News  (SRN News)\n\n^ This is TALK, not something that has happened yet. Conviction cut one notch.\n\nWHY: War scares people into buying safety, and it threatens the supply of oil coming out of the region.\n\nGOLD   \u2193    mild short bias - FLIPPED - see the reality check below\n        [often right (61% of 83) but the move is tiny]\nSILVER \u2192    no clean read - no measurable edge - it is half an industrial metal\nOIL    \u2191\u2191   look for longs - supply at risk = price up fast (talk, not action yet)\n        [CONFIDENT - right 63% of 83 past cases]\n\nNOW  DXY 107.45 (+0.4%)   US10Y 5.20 (+2.8%)\n^ MARKETS ARE SHUT - that is the last close, not a live price. Expect a gap in this direction when they reopen Sunday 22:00 UTC.\n\nREALITY CHECK: gold is FALLING while yields and oil RISE. The market is trading oil -> inflation -> rates stay high, NOT safety. Right now scary news pushes gold DOWN, not up.\n\nFLIP: any hint of a ceasefire and the whole premium comes straight out",
+  "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTFAtd0JJeTM2S29CNkd4cEhxYzJwc3puU0d3NDJQd3FrYkhnWkliMURZZnZzbzJfUEhneWFfamtoaXBJSHI2Y1dTU1ZPZE5oN2trUWZrdGUzemNyck1UWUctajhyclBuM3FYZ1ZiOU1WZ3E2S3dNYlgtNDNB?oc=5",
+  "talk": true,
+  "pushed": true,
+  "queued_for_retry": false,
+  "push_error": "",
+  "px": {},
+  "parts": {
+   "emoji": "\ud83d\udea8",
+   "label": "GEOPOLITICS \u2014 escalation",
+   "headline": "Trump Says He Had \"An Absolute Duty\" To Strike Iran - SRN News",
+   "src": "SRN News",
+   "why": "War scares people into buying safety, and it threatens the supply of oil coming out of the region.",
+   "leans": [
+    {
+     "label": "GOLD",
+     "arrow": "\u2193",
+     "dir": "down",
+     "strength": 1,
+     "call": "mild short bias",
+     "reason": "FLIPPED - see the reality check below",
+     "record": "often right (61% of 83) but the move is tiny"
+    },
+    {
+     "label": "SILVER",
+     "arrow": "\u2192",
+     "dir": "flat",
+     "strength": 0,
+     "call": "no clean read",
+     "reason": "no measurable edge - it is half an industrial metal",
+     "record": ""
+    },
+    {
+     "label": "OIL",
+     "arrow": "\u2191\u2191",
+     "dir": "up",
+     "strength": 2,
+     "call": "look for longs",
+     "reason": "supply at risk = price up fast (talk, not action yet)",
+     "record": "CONFIDENT - right 63% of 83 past cases"
+    }
+   ],
+   "snap": "NOW  DXY 107.45 (+0.4%)   US10Y 5.20 (+2.8%)",
+   "reality": "REALITY CHECK: gold is FALLING while yields and oil RISE. The market is trading oil -> inflation -> rates stay high, NOT safety. Right now scary news pushes gold DOWN, not up.",
+   "flip": "any hint of a ceasefire and the whole premium comes straight out"
+  }
+ },
+ {
   "when": "02 Jan 13:28 UTC",
   "iso": "2027-01-02T13:28:44.663826+00:00",
   "cat": "geo_escalation",
@@ -3093,62 +3145,6 @@
    "snap": "NOW  Gold 3,565 (+0.0%)   Silver 41.44 (+0.7%)   WTI 78.18 (-1.0%)   DXY 106.88 (+0.1%)   US10Y 5.06 (+0.6%)",
    "reality": "",
    "flip": "a weak US jobs or inflation number takes this straight back off"
-  }
- },
- {
-  "when": "30 Dec 08:46 UTC",
-  "iso": "2026-12-30T08:46:15.811698+00:00",
-  "cat": "oil_supply_tight",
-  "title": "OIL STRONG LONG | OIL - supply getting tighter",
-  "body": "\ud83d\udee2 OIL \u2014 supply getting tighter\n\nIran\u2019s Revolutionary Guard Navy says 2 tankers caught fire in Strait of Hormuz - Anadolu Ajans\u0131  (Anadolu Ajans\u0131)\n\nWHY: Fewer barrels reaching the market than people expected. Buyers chase what is left, so the price goes up.\n\nGOLD   \u2192    no clean read - the inflation-hedge step does not hold up in the data\nSILVER \u2192    no clean read - measured against the call\nOIL    \u2191\u2191\u2191  STRONG \u2014 go hunt longs - the direct hit\n        [CONFIDENT - right 63% of 54 past cases]\n\nNOW  Gold 3,567 (+0.1%)   Silver 41.44 (+0.7%)   WTI 77.81 (-1.4%)   DXY 106.92 (+0.1%)   US10Y 5.06 (+0.6%)\n\nFLIP: if the disruption turns out to be small or short, it fades within days",
-  "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNVG42QlJMclhBVVFadlhRb1NtZFk1LTNVWm9QeTlENnlST3F5LTc1QWpZQ1RHRHdKOWpiYnJuTkxiWGNVNTJUV01SXzRfSzl3WU5IZ19fTDZ2VE85NkxwZng1dlpyNFZoNkJoekoyb096NnJwQmIybUxyaUJvTEpURnhKbTFqRlM5RVp1Qm9CbTc3SHl0T0h1aWp3b2hxZkVmc3V2MUZUMW9QY19RRk9HWlNSOUlvTkMxdWg3Qw?oc=5",
-  "talk": false,
-  "pushed": true,
-  "queued_for_retry": false,
-  "push_error": "",
-  "px": {
-   "Gold": 3566.9,
-   "Silver": 41.435,
-   "WTI": 77.81
-  },
-  "parts": {
-   "emoji": "\ud83d\udee2",
-   "label": "OIL \u2014 supply getting tighter",
-   "headline": "Iran\u2019s Revolutionary Guard Navy says 2 tankers caught fire in Strait of Hormuz - Anadolu Ajans\u0131",
-   "src": "Anadolu Ajans\u0131",
-   "why": "Fewer barrels reaching the market than people expected. Buyers chase what is left, so the price goes up.",
-   "leans": [
-    {
-     "label": "GOLD",
-     "arrow": "\u2192",
-     "dir": "flat",
-     "strength": 0,
-     "call": "no clean read",
-     "reason": "the inflation-hedge step does not hold up in the data",
-     "record": ""
-    },
-    {
-     "label": "SILVER",
-     "arrow": "\u2192",
-     "dir": "flat",
-     "strength": 0,
-     "call": "no clean read",
-     "reason": "measured against the call",
-     "record": ""
-    },
-    {
-     "label": "OIL",
-     "arrow": "\u2191\u2191\u2191",
-     "dir": "up",
-     "strength": 3,
-     "call": "STRONG \u2014 go hunt longs",
-     "reason": "the direct hit",
-     "record": "CONFIDENT - right 63% of 54 past cases"
-    }
-   ],
-   "snap": "NOW  Gold 3,567 (+0.1%)   Silver 41.44 (+0.7%)   WTI 77.81 (-1.4%)   DXY 106.92 (+0.1%)   US10Y 5.06 (+0.6%)",
-   "reality": "",
-   "flip": "if the disruption turns out to be small or short, it fades within days"
   }
  }
 ]
