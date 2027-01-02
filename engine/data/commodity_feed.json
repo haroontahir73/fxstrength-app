@@ -1,5 +1,57 @@
 [
  {
+  "when": "02 Jan 16:11 UTC",
+  "iso": "2027-01-02T16:11:18.662852+00:00",
+  "cat": "geo_escalation",
+  "title": "OIL STRONG LONG | GEOPOLITICS - escalation",
+  "body": "\ud83d\udea8 GEOPOLITICS \u2014 escalation\n\nIran Retaliates After Widespread U.S.-Israeli Strikes - The New York Times  (The New York Times)\n\nWHY: War scares people into buying safety, and it threatens the supply of oil coming out of the region.\n\nGOLD   \u2193    mild short bias - FLIPPED - see the reality check below\n        [often right (61% of 83) but the move is tiny]\nSILVER \u2192    no clean read - no measurable edge - it is half an industrial metal\nOIL    \u2191\u2191\u2191  STRONG \u2014 go hunt longs - supply at risk = price up fast\n        [CONFIDENT - right 63% of 83 past cases]\n\nNOW  DXY 107.45 (+0.4%)   US10Y 5.20 (+2.8%)\n^ MARKETS ARE SHUT - that is the last close, not a live price. Expect a gap in this direction when they reopen Sunday 22:00 UTC.\n\nREALITY CHECK: gold is FALLING while yields and oil RISE. The market is trading oil -> inflation -> rates stay high, NOT safety. Right now scary news pushes gold DOWN, not up.\n\nFLIP: any hint of a ceasefire and the whole premium comes straight out",
+  "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1wQVFpSXpfTW43WmFuMXJhRVdzOEZ3YngyZ2ROMjVhYzcyN3ltYTI3Q1Y3S1VEakR1aS1LaXFMRjk1WUw5aVBWZnNYV2pyYVR6UldGX0VTVUk3cWQ4YWFVd2Ixakt1TmFkY2UyenR0NlJ1RUs0ZVVV?oc=5",
+  "talk": false,
+  "pushed": true,
+  "queued_for_retry": false,
+  "push_error": "",
+  "px": {},
+  "parts": {
+   "emoji": "\ud83d\udea8",
+   "label": "GEOPOLITICS \u2014 escalation",
+   "headline": "Iran Retaliates After Widespread U.S.-Israeli Strikes - The New York Times",
+   "src": "The New York Times",
+   "why": "War scares people into buying safety, and it threatens the supply of oil coming out of the region.",
+   "leans": [
+    {
+     "label": "GOLD",
+     "arrow": "\u2193",
+     "dir": "down",
+     "strength": 1,
+     "call": "mild short bias",
+     "reason": "FLIPPED - see the reality check below",
+     "record": "often right (61% of 83) but the move is tiny"
+    },
+    {
+     "label": "SILVER",
+     "arrow": "\u2192",
+     "dir": "flat",
+     "strength": 0,
+     "call": "no clean read",
+     "reason": "no measurable edge - it is half an industrial metal",
+     "record": ""
+    },
+    {
+     "label": "OIL",
+     "arrow": "\u2191\u2191\u2191",
+     "dir": "up",
+     "strength": 3,
+     "call": "STRONG \u2014 go hunt longs",
+     "reason": "supply at risk = price up fast",
+     "record": "CONFIDENT - right 63% of 83 past cases"
+    }
+   ],
+   "snap": "NOW  DXY 107.45 (+0.4%)   US10Y 5.20 (+2.8%)",
+   "reality": "REALITY CHECK: gold is FALLING while yields and oil RISE. The market is trading oil -> inflation -> rates stay high, NOT safety. Right now scary news pushes gold DOWN, not up.",
+   "flip": "any hint of a ceasefire and the whole premium comes straight out"
+  }
+ },
+ {
   "when": "02 Jan 15:51 UTC",
   "iso": "2027-01-02T15:51:38.209395+00:00",
   "cat": "geo_escalation",
@@ -3089,62 +3141,6 @@
    "snap": "NOW  Gold 3,560 (-0.1%)   Silver 41.31 (+0.4%)   WTI 77.66 (-1.6%)   DXY 106.89 (+0.1%)   US10Y 5.06 (+0.6%)",
    "reality": "",
    "flip": "any hint of a ceasefire and the whole premium comes straight out"
-  }
- },
- {
-  "when": "30 Dec 09:05 UTC",
-  "iso": "2026-12-30T09:05:48.909458+00:00",
-  "cat": "rates_up",
-  "title": "GOLD STRONG SHORT | FED - leaning toward higher rates",
-  "body": "\ud83d\udcb5 FED \u2014 leaning toward higher rates\n\nUS FOMC Minutes Today: Bitcoin Faces Final Fed Test of 2026 as Rate Hike Bets Intensify - Coinpedia  (Coinpedia)\n\nWHY: Higher US rates make cash and bonds pay more. Gold pays you nothing to hold it, so it becomes less attractive and money leaves it.\n\nGOLD   \u2193\u2193\u2193  STRONG \u2014 go hunt shorts - rates up = gold's worst enemy\n        [NOT TESTED - no history to judge this on]\nSILVER \u2193    mild short bias - same hit as gold, only bigger (eased by self-check)\n        [NOT TESTED - no history to judge this on]\nOIL    \u2193    mild short bias - only indirectly, via slower growth\n        [NOT TESTED - no history to judge this on]\n\nNOW  Gold 3,565 (+0.0%)   Silver 41.44 (+0.7%)   WTI 78.18 (-1.0%)   DXY 106.88 (+0.1%)   US10Y 5.06 (+0.6%)\n\nFLIP: a weak US jobs or inflation number takes this straight back off",
-  "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOMDdwQXlSQTNzY3NtMTRodmV5a0pObFQwTDB4bllsRWgzeHp5dHNsU29ZNW5YUEdDRUUtT1EtSzBZM3dzNktvOEdOeHlIeG04YWhkNVRZT2pFcDZKUVRUQlg1NnVBTXFKQ2czY1pHZHNyZTRMRzF4ZWtzOVVjLXZYLW5GNGZobXpMeHFxdTRxcEt2QTZfY3hmbnppemRXLU43QXVTTWl4Y1hTRjk1Y3p3R3psYlNxeGF4a2t4WFozdmJPd9IBxwFBVV95cUxPS0FtcUJJQ3pNTnRCZ2V4Wjd5YVhnUFQ0SHZEbVlCZV9FZ3lVYXFQQlJlNVNtU0VMcjBhSk1ISnlRXzlaTEJTQlVkMWtoalYyTFdUQVd4eTFyQ2p3WVdkZThFS3RwV2pJQmU4WndYRnZSaENxMWFLcVZFV0JfRzFpaUlSUHRmX0hXYVJqZGp1cUFnM01EbHFEUzVTXy1fMHM5d3l1bjNISUZQTTR3TnF4NUM2ZVdhM090anA2WmtnQ3NpUUFYTVYw?oc=5",
-  "talk": false,
-  "pushed": true,
-  "queued_for_retry": false,
-  "push_error": "",
-  "px": {
-   "Gold": 3564.8,
-   "Silver": 41.435,
-   "WTI": 78.18
-  },
-  "parts": {
-   "emoji": "\ud83d\udcb5",
-   "label": "FED \u2014 leaning toward higher rates",
-   "headline": "US FOMC Minutes Today: Bitcoin Faces Final Fed Test of 2026 as Rate Hike Bets Intensify - Coinpedia",
-   "src": "Coinpedia",
-   "why": "Higher US rates make cash and bonds pay more. Gold pays you nothing to hold it, so it becomes less attractive and money leaves it.",
-   "leans": [
-    {
-     "label": "GOLD",
-     "arrow": "\u2193\u2193\u2193",
-     "dir": "down",
-     "strength": 3,
-     "call": "STRONG \u2014 go hunt shorts",
-     "reason": "rates up = gold's worst enemy",
-     "record": "NOT TESTED - no history to judge this on"
-    },
-    {
-     "label": "SILVER",
-     "arrow": "\u2193",
-     "dir": "down",
-     "strength": 1,
-     "call": "mild short bias",
-     "reason": "same hit as gold, only bigger (eased by self-check)",
-     "record": "NOT TESTED - no history to judge this on"
-    },
-    {
-     "label": "OIL",
-     "arrow": "\u2193",
-     "dir": "down",
-     "strength": 1,
-     "call": "mild short bias",
-     "reason": "only indirectly, via slower growth",
-     "record": "NOT TESTED - no history to judge this on"
-    }
-   ],
-   "snap": "NOW  Gold 3,565 (+0.0%)   Silver 41.44 (+0.7%)   WTI 78.18 (-1.0%)   DXY 106.88 (+0.1%)   US10Y 5.06 (+0.6%)",
-   "reality": "",
-   "flip": "a weak US jobs or inflation number takes this straight back off"
   }
  }
 ]
